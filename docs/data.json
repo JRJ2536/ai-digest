@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:01:10.991Z",
+  "generatedAt": "2026-12-18T17:12:15.235Z",
   "date": "2026年12月19日星期六",
   "total": 10,
   "sections": [
@@ -12,9 +12,10 @@
           "url": "https://github.com/walidboulanouar/freefall",
           "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "source": "GitHub 新星",
-          "meta": "29623★（7 日内新建）",
+          "meta": "29655★（7 日内新建）",
           "score": 2000,
-          "summary": "开源替代OpenAI Skydive的项目，语音+屏幕代理。"
+          "titleZh": "freefall：语音操作电脑的开源助手",
+          "summary": "替代OpenAI Skydive的开源项目，语音加屏幕代理，适用于macOS"
         },
         {
           "title": "mattpocock/skills",
@@ -23,7 +24,8 @@
           "source": "GitHub Trending",
           "meta": "1,242 stars today",
           "score": 1342,
-          "summary": "工程师技能库，来自作者的个人目录。"
+          "titleZh": "Skills for Real Engineers",
+          "summary": "为真实工程师设计的技能，来自作者的.agents目录"
         },
         {
           "title": "shanraisshan/claude-code-best-practice",
@@ -32,7 +34,8 @@
           "source": "GitHub Trending",
           "meta": "1,179 stars today",
           "score": 1267,
-          "summary": "Claude代码最佳实践，从编码到代理工程。"
+          "titleZh": "claude-code-best-practice：从vibe编码到agentic工程实践",
+          "summary": "从vibe编码到agentic工程实践，练习让claude更完美"
         },
         {
           "title": "openai/plugins",
@@ -41,7 +44,8 @@
           "source": "GitHub Trending",
           "meta": "1,117 stars today",
           "score": 1213,
-          "summary": "OpenAI插件，扩展API功能。"
+          "titleZh": "OpenAI Plugins",
+          "summary": "OpenAI的插件，扩展API、SDK和模型/代理交互"
         },
         {
           "title": "Leonxlnx/cinetic",
@@ -50,7 +54,8 @@
           "source": "GitHub Trending",
           "meta": "768 stars today",
           "score": 866,
-          "summary": "代码驱动的电影和动效设计。"
+          "titleZh": "cinetic：由编码代理执导的影视启动影片和动态设计",
+          "summary": "使用代码生成影视启动影片和动态设计，由编码代理执导"
         },
         {
           "title": "commaai/openpilot",
@@ -59,7 +64,8 @@
           "source": "GitHub Trending",
           "meta": "715 stars today",
           "score": 805,
-          "summary": "开源自动驾驶系统，升级300+车型。"
+          "titleZh": "openpilot：机器人操作系统，升级300多款车型的驾驶辅助系统",
+          "summary": "为机器人设计的操作系统，升级多款车型的驾驶辅助系统"
         },
         {
           "title": "google-gemini/gemini-skills",
@@ -68,7 +74,8 @@
           "source": "GitHub Trending",
           "meta": "711 stars today",
           "score": 803,
-          "summary": "Gemini API技能，SDK和模型/代理交互。"
+          "titleZh": "gemini-skills：Gemini API、SDK和模型/代理交互的技能",
+          "summary": "为Gemini API、SDK和模型/代理交互提供的技能"
         },
         {
           "title": "obra/superpowers",
@@ -77,7 +84,8 @@
           "source": "GitHub Trending",
           "meta": "715 stars today",
           "score": 801,
-          "summary": "代理技能框架和软件开发方法论。"
+          "titleZh": "superpowers：代理技能框架和软件开发方法论",
+          "summary": "一个代理技能框架和软件开发方法论，使工作更有效"
         },
         {
           "title": "aquasecurity/trivy",
@@ -86,7 +94,8 @@
           "source": "GitHub Trending",
           "meta": "320 stars today",
           "score": 400,
-          "summary": "容器、Kubernetes等中的漏洞和配置问题检测。"
+          "titleZh": "trivy：在容器、Kubernetes、代码仓库、云等中查找漏洞、配置错误、机密和SBOM",
+          "summary": "用于在容器、Kubernetes、代码仓库、云等中查找安全漏洞和配置错误的工具"
         },
         {
           "title": "unitycatalog/unitycatalog",
@@ -95,7 +104,8 @@
           "source": "GitHub Trending",
           "meta": "112 stars today",
           "score": 196,
-          "summary": "开放的多模态数据与AI目录。"
+          "titleZh": "unitycatalog：开放、多模态数据与AI目录",
+          "summary": "一个开放、多模态的数据和AI目录"
         }
       ]
     }
