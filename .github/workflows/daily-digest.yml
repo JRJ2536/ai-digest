@@ -1,0 +1,37 @@
+name: daily-digest
+
+# 邮件通道（已搁置）：不再定时运行，仅支持手动触发。
+# 想恢复每天发邮件：把下面取消注释，并在仓库 Secrets 里配好 SMTP_* 与 TO_EMAIL。
+on:
+  # schedule:
+  #   - cron: "0 0 * * *"
+  workflow_dispatch: {}
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: digest
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: 安装依赖
+        run: npm install
+      - name: 抓取并发送邮件
+        run: node main.mjs
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          TO_EMAIL: ${{ secrets.TO_EMAIL }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          MAX_ITEMS: "10"
+          # Actions 运行器自动提供，用于 GitHub API 认证（免配置）
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
