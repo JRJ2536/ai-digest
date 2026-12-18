@@ -48,10 +48,14 @@
 
     .item { padding: 1rem 0; border-bottom: 1px solid var(--line); }
     .item:last-child { border-bottom: 0; }
-    .item-title { font-size: 1rem; font-weight: 600; line-height: 1.6; }
+    .item-title { font-size: 1.05rem; font-weight: 700; line-height: 1.55; }
     .item-title a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--seal); text-decoration-thickness: 1.5px; text-underline-offset: .25em; }
-    .item-meta { font-size: .75rem; color: var(--sub); margin-top: .15rem; }
+    .item-meta { font-size: .75rem; color: var(--sub); margin-top: .3rem; word-break: break-all; }
     .item-summary { font-size: .9rem; color: var(--sub); line-height: 1.75; margin-top: .35rem; }
+    .item-links { margin-top: .5rem; display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; }
+    .item-links a { font-size: .8rem; color: var(--seal); text-decoration: none; border: 1px solid var(--line); background: #fff; border-radius: .3rem; padding: .3em .8em; }
+    .item-links a:active { background: #EFEDE6; }
+    .item-links a:focus-visible { outline: 2px solid var(--seal); outline-offset: 2px; }
 
     .status { color: var(--sub); font-size: .8rem; text-align: center; padding: 3rem 0; }
     footer { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--sub); font-size: .75rem; line-height: 1.8; }
@@ -90,13 +94,22 @@
 
     function render(data, offline) {
       const parts = [];
+      const bili = (q) => "https://search.bilibili.com/all?keyword=" + encodeURIComponent(q);
       for (const s of data.sections || []) {
-        const items = (s.items || []).map((it) => `
+        const items = (s.items || []).map((it) => {
+          const mainTitle = it.titleZh || it.title;
+          const searchKey = it.title || mainTitle;
+          return `
           <div class="item">
-            <div class="item-title"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
-            <div class="item-meta">${esc(it.source)}${it.meta ? " · " + esc(it.meta) : ""}</div>
+            <div class="item-title"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(mainTitle)}</a></div>
+            <div class="item-meta">${esc(it.source)}${it.meta ? " · " + esc(it.meta) : ""}${it.titleZh && it.title !== mainTitle ? " · " + esc(it.title) : ""}</div>
             <div class="item-summary">${esc(it.summary)}</div>
-          </div>`).join("");
+            <div class="item-links">
+              <a href="${esc(it.url)}" target="_blank" rel="noopener">项目主页</a>
+              <a href="${esc(bili(searchKey))}" target="_blank" rel="noopener">B站搜讲解视频</a>
+            </div>
+          </div>`;
+        }).join("");
         parts.push(`
           <div class="section-title"><span class="num">${esc(s.num)}</span>${esc(s.name)}</div>
           <hr class="rule">${items}`);
