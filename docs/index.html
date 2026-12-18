@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AI 日报</title>
+  <meta name="description" content="每日 GitHub AI 资讯精选">
+  <meta name="theme-color" content="#9E3128">
+  <!-- iOS 添加到主屏幕支持 -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="AI 日报">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <style>
+    :root {
+      --paper: #F7F6F2;
+      --ink: #26241F;
+      --sub: #6E6A61;
+      --line: #DAD8CF;
+      --seal: #9E3128;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { background: var(--paper); }
+    body {
+      margin: 0;
+      border-top: 3px solid var(--seal); /* 朱丝栏顶线 */
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 16px/1.75 -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+      padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+    }
+    .page { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+
+    header { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--line); padding-bottom: 1rem; }
+    h1 { margin: 0; font-size: 1.5rem; font-weight: 700; letter-spacing: .05em; }
+    .meta { color: var(--sub); font-size: .8rem; margin-top: .3rem; }
+    .refresh {
+      flex: none; border: 1px solid var(--line); background: #fff; color: var(--ink);
+      font-size: .85rem; padding: .45em 1em; border-radius: .3rem; cursor: pointer;
+    }
+    .refresh:active { background: #EFEDE6; }
+    .refresh:focus-visible { outline: 2px solid var(--seal); outline-offset: 2px; }
+
+    .section-title { display: flex; align-items: baseline; gap: .6rem; margin: 1.75rem 0 .25rem; font-size: 1.1rem; font-weight: 700; letter-spacing: .2em; }
+    .section-title .num { color: var(--seal); font-size: .9rem; letter-spacing: 0; }
+    .rule { border: 0; border-top: 1px solid var(--line); margin: 0 0 .25rem; }
+
+    .item { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+    .item:last-child { border-bottom: 0; }
+    .item-title { font-size: 1rem; font-weight: 600; line-height: 1.6; }
+    .item-title a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--seal); text-decoration-thickness: 1.5px; text-underline-offset: .25em; }
+    .item-meta { font-size: .75rem; color: var(--sub); margin-top: .15rem; }
+    .item-summary { font-size: .9rem; color: var(--sub); line-height: 1.75; margin-top: .35rem; }
+
+    .status { color: var(--sub); font-size: .8rem; text-align: center; padding: 3rem 0; }
+    footer { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--sub); font-size: .75rem; line-height: 1.8; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div>
+        <h1>AI 日报</h1>
+        <div class="meta" id="meta">加载中…</div>
+      </div>
+      <button class="refresh" id="refresh" type="button">刷新</button>
+    </header>
+    <div id="content"><div class="status">正在获取今日资讯…</div></div>
+    <footer id="foot" hidden>
+      由你的 AI 总管家整理 · 来源：GitHub Trending / GitHub 新星 / 科技爱好者周刊<br>
+      想加板块（世界局势 / 游戏 / …）或调整条数，直接对总管家说
+    </footer>
+  </main>
+
+  <script>
+    const $meta = document.getElementById("meta");
+    const $content = document.getElementById("content");
+    const $foot = document.getElementById("foot");
+    const esc = (s) =>
+      String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+    const timeLabel = (iso) => {
+      try {
+        return new Intl.DateTimeFormat("zh-CN", {
+          timeZone: "Asia/Shanghai", hour: "2-digit", minute: "2-digit", hour12: false,
+        }).format(new Date(iso));
+      } catch { return ""; }
+    };
+
+    function render(data, offline) {
+      const parts = [];
+      for (const s of data.sections || []) {
+        const items = (s.items || []).map((it) => `
+          <div class="item">
+            <div class="item-title"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
+            <div class="item-meta">${esc(it.source)}${it.meta ? " · " + esc(it.meta) : ""}</div>
+            <div class="item-summary">${esc(it.summary)}</div>
+          </div>`).join("");
+        parts.push(`
+          <div class="section-title"><span class="num">${esc(s.num)}</span>${esc(s.name)}</div>
+          <hr class="rule">${items}`);
+      }
+      $content.innerHTML = parts.join("") ||
+        '<div class="status">今天还没有内容，明天见。</div>';
+      $meta.textContent = `${data.date || ""} · ${data.total || 0} 条` +
+        (offline ? " · 离线缓存" : "") +
+        (data.generatedAt ? ` · 更新于 ${timeLabel(data.generatedAt)}` : "");
+      $foot.hidden = false;
+    }
+
+    function showError() {
+      $content.innerHTML = '<div class="status">暂时拿不到数据。<br>请检查网络后点「刷新」重试。</div>';
+      $meta.textContent = "加载失败";
+    }
+
+    async function load() {
+      $meta.textContent = "加载中…";
+      try {
+        const r = await fetch("data.json", { cache: "no-store" });
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        const data = await r.json();
+        localStorage.setItem("digest-cache", JSON.stringify(data));
+        render(data, false);
+      } catch (e) {
+        const cached = localStorage.getItem("digest-cache");
+        if (cached) {
+          try { render(JSON.parse(cached), true); return; } catch {}
+        }
+        showError();
+      }
+    }
+
+    document.getElementById("refresh").addEventListener("click", load);
+    load();
+
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js").catch(() => {});
+    }
+  </script>
+</body>
+</html>
