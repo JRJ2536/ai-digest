@@ -1,0 +1,14 @@
+{
+  "name": "ai-digest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "每日 AI 资讯邮件：GitHub 抓取 + LLM 摘要 + SMTP 发送",
+  "scripts": {
+    "start": "node main.mjs",
+    "preview": "node main.mjs --preview preview.html"
+  },
+  "dependencies": {
+    "nodemailer": "^7.0.0"
+  }
+}
