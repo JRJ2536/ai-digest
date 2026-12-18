@@ -1,0 +1,44 @@
+name: publish-digest
+
+on:
+  schedule:
+    # UTC 00:00 = 北京时间 08:00（GitHub 定时任务可能延迟几分钟，属正常）
+    - cron: "0 0 * * *"
+  # 支持在 GitHub 网页手动触发，用于测试
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: publish
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: 生成今日数据
+        run: node generate.mjs
+        env:
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          MAX_ITEMS: "10"
+          # Actions 运行器自动提供，用于 GitHub API 认证（免配置）
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: 提交并发布（GitHub Pages 自动更新）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data.json
+          if git diff --cached --quiet; then
+            echo "数据无变化，跳过提交"
+          else
+            git commit -m "[auto] 更新今日资讯 $(date -u +%F)"
+            git push
+          fi
