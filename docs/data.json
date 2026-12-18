@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:41:14.675Z",
+  "generatedAt": "2026-12-18T16:55:30.279Z",
   "date": "2026年12月19日星期六",
   "total": 10,
   "sections": [
@@ -12,7 +12,7 @@
           "url": "https://github.com/walidboulanouar/freefall",
           "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "source": "GitHub 新星",
-          "meta": "29553★（7 日内新建）",
+          "meta": "29606★（7 日内新建）",
           "score": 2000,
           "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
         },
@@ -93,8 +93,8 @@
           "url": "https://github.com/unitycatalog/unitycatalog",
           "desc": "Open, Multi-modal Catalog for Data & AI",
           "source": "GitHub Trending",
-          "meta": "137 stars today",
-          "score": 221,
+          "meta": "112 stars today",
+          "score": 196,
           "summary": "Open, Multi-modal Catalog for Data & AI"
         }
       ]
