@@ -209,7 +209,7 @@ export async function llmSummarize(items) {
   const key = process.env.LLM_API_KEY;
   const base = (process.env.LLM_BASE_URL || "https://api.deepseek.com/v1").replace(/\/+$/, "");
   const model = process.env.LLM_MODEL || "deepseek-chat";
-  const fallback = () => items.map((it) => ({ ...it, summary: it.desc || "（无描述）" }));
+  const fallback = () => items.map((it) => ({ ...it, titleZh: it.title, summary: it.desc || "（无描述）" }));
   if (!key) {
     console.log("  [提示] 未配置 LLM_API_KEY，摘要降级为原始描述");
     return fallback();
@@ -228,7 +228,7 @@ export async function llmSummarize(items) {
           {
             role: "system",
             content:
-              "你是科技资讯编辑。为用户给出的每条 GitHub 项目/资讯写一句不超过 40 字的中文摘要，说明它是什么、为什么值得关注。只输出 JSON 字符串数组（与输入条目顺序一致），不要输出任何其他文字。示例：[\"摘要一\",\"摘要二\"]",
+              '你是科技资讯编辑，读者是不懂英文的普通中文用户。为每条 GitHub 项目/资讯输出：t = 不超过 20 字的中文标题，概括它是什么，产品英文名可保留（如 "freefall：语音操作电脑的开源助手"）；s = 不超过 40 字的中文摘要，说明它是什么、为什么值得关注。只输出 JSON 数组（与输入条目顺序一致），每项形如 {"t":"标题","s":"摘要"}，不要输出任何其他文字。',
           },
           { role: "user", content: list },
         ],
@@ -238,7 +238,15 @@ export async function llmSummarize(items) {
     const data = await r.json();
     const text = (data.choices?.[0]?.message?.content || "").replace(/```json|```/g, "").trim();
     const arr = JSON.parse(text);
-    return items.map((it, i) => ({ ...it, summary: arr[i] || it.desc || "（无描述）" }));
+    return items.map((it, i) => {
+      const v = arr[i];
+      const obj = typeof v === "string" ? { s: v } : v || {};
+      return {
+        ...it,
+        titleZh: obj.t || it.title, // 中文标题（无 LLM 或失败时回退英文原名）
+        summary: obj.s || it.desc || "（无描述）",
+      };
+    });
   } catch (e) {
     console.log(`  [警告] LLM 摘要失败（${e.message}），降级为原始描述`);
     return fallback();
