@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:13:53.787Z",
+  "generatedAt": "2026-12-19T00:29:05.196Z",
   "date": "2026年12月19日星期六",
   "total": 10,
   "sections": [
@@ -12,100 +12,100 @@
           "url": "https://github.com/walidboulanouar/freefall",
           "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "source": "GitHub 新星",
-          "meta": "29659★（7 日内新建）",
+          "meta": "30619★（7 日内新建）",
           "score": 2000,
           "titleZh": "freefall：语音操作电脑的开源助手",
-          "summary": "替代OpenAI Skydive的开源项目，通过语音和屏幕代理操作macOS"
+          "summary": "替代OpenAI Skydive的开源项目，通过语音和屏幕代理在macOS上工作"
         },
         {
           "title": "mattpocock/skills",
           "url": "https://github.com/mattpocock/skills",
           "desc": "Skills for Real Engineers. Straight from my .agents directory.",
           "source": "GitHub Trending",
-          "meta": "1,242 stars today",
-          "score": 1342,
-          "titleZh": "Skills for Real Engineers",
-          "summary": "为真实工程师设计的技能集，来自作者的.agents目录"
+          "meta": "1,243 stars today",
+          "score": 1343,
+          "titleZh": "skills：工程师技能库",
+          "summary": "为真实工程师准备的技能库，来自作者的.agents目录"
         },
         {
           "title": "shanraisshan/claude-code-best-practice",
           "url": "https://github.com/shanraisshan/claude-code-best-practice",
           "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
           "source": "GitHub Trending",
-          "meta": "1,179 stars today",
-          "score": 1267,
-          "titleZh": "claude-code-best-practice：从vibe编码到agentic工程实践",
-          "summary": "从vibe编码到agentic工程实践，实践让claude更完美"
+          "meta": "1,184 stars today",
+          "score": 1272,
+          "titleZh": "claude-code-best-practice：Claude代码最佳实践",
+          "summary": "从vibe编码到agentic工程，实践让Claude更完美"
         },
         {
           "title": "openai/plugins",
           "url": "https://github.com/openai/plugins",
           "desc": "OpenAI Plugins",
           "source": "GitHub Trending",
-          "meta": "1,117 stars today",
-          "score": 1213,
-          "titleZh": "OpenAI Plugins",
-          "summary": "OpenAI的插件，用于API、SDK和模型/代理交互"
-        },
-        {
-          "title": "Leonxlnx/cinetic",
-          "url": "https://github.com/Leonxlnx/cinetic",
-          "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-          "source": "GitHub Trending",
-          "meta": "768 stars today",
-          "score": 866,
-          "titleZh": "cinetic：由编码代理执导的影视启动影片和动态设计",
-          "summary": "使用代码创建影视启动影片和动态设计，由编码代理执导"
-        },
-        {
-          "title": "commaai/openpilot",
-          "url": "https://github.com/commaai/openpilot",
-          "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-          "source": "GitHub Trending",
-          "meta": "715 stars today",
-          "score": 805,
-          "titleZh": "openpilot：机器人操作系统，升级300多款车型的驾驶辅助系统",
-          "summary": "为机器人设计的操作系统，目前升级300多款车型的驾驶辅助系统"
+          "meta": "1,136 stars today",
+          "score": 1232,
+          "titleZh": "OpenAI Plugins：OpenAI插件",
+          "summary": "OpenAI官方插件，扩展OpenAI功能"
         },
         {
           "title": "google-gemini/gemini-skills",
           "url": "https://github.com/google-gemini/gemini-skills",
           "desc": "Skills for the Gemini API, SDK and model/agent interactions",
           "source": "GitHub Trending",
-          "meta": "711 stars today",
-          "score": 803,
-          "titleZh": "gemini-skills：Gemini API、SDK和模型/代理交互的技能集",
-          "summary": "为Gemini API、SDK和模型/代理交互提供的技能集"
+          "meta": "718 stars today",
+          "score": 810,
+          "titleZh": "gemini-skills：Gemini API技能库",
+          "summary": "为Gemini API、SDK和模型/代理交互提供技能"
+        },
+        {
+          "title": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "source": "GitHub Trending",
+          "meta": "719 stars today",
+          "score": 809,
+          "titleZh": "openpilot：自动驾驶系统开源项目",
+          "summary": "为300多款支持的车型升级驾驶辅助系统"
         },
         {
           "title": "obra/superpowers",
           "url": "https://github.com/obra/superpowers",
           "desc": "An agentic skills framework & software development methodology that works.",
           "source": "GitHub Trending",
-          "meta": "715 stars today",
-          "score": 801,
-          "titleZh": "superpowers：代理技能框架和软件开发方法论",
-          "summary": "一个代理技能框架和软件开发方法论，使工作更有效"
+          "meta": "712 stars today",
+          "score": 798,
+          "titleZh": "superpowers：技能框架与开发方法论",
+          "summary": "一个基于代理的技能框架和软件开发方法论"
+        },
+        {
+          "title": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "source": "GitHub Trending",
+          "meta": "677 stars today",
+          "score": 775,
+          "titleZh": "cinetic：代码驱动的电影和动画设计",
+          "summary": "通过编码代理创建电影启动影片和动态设计"
         },
         {
           "title": "aquasecurity/trivy",
           "url": "https://github.com/aquasecurity/trivy",
           "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
           "source": "GitHub Trending",
-          "meta": "320 stars today",
-          "score": 400,
-          "titleZh": "trivy：在容器、Kubernetes、代码仓库、云等中查找漏洞、配置错误、机密和SBOM",
-          "summary": "用于在容器、Kubernetes、代码仓库、云等中查找安全漏洞、配置错误、机密和软件物料清单（SBOM）"
+          "meta": "323 stars today",
+          "score": 403,
+          "titleZh": "trivy：容器和代码安全扫描工具",
+          "summary": "在容器、Kubernetes、代码仓库、云等中查找漏洞、配置错误、机密和SBOM"
         },
         {
-          "title": "unitycatalog/unitycatalog",
-          "url": "https://github.com/unitycatalog/unitycatalog",
-          "desc": "Open, Multi-modal Catalog for Data & AI",
-          "source": "GitHub Trending",
-          "meta": "112 stars today",
-          "score": 196,
-          "titleZh": "unitycatalog：开放、多模态数据与AI目录",
-          "summary": "一个开放、多模态的数据与人工智能目录"
+          "title": "galinabell/world-machine",
+          "url": "https://github.com/galinabell/world-machine",
+          "desc": "World Machine is a terrain generation tool used by environment artists and game studios, combining procedural erosion with a node-based workflow for building detailed landscapes on Windows.",
+          "source": "GitHub 新星",
+          "meta": "189★（7 日内新建）",
+          "score": 189,
+          "titleZh": "world-machine：世界机器地形生成工具",
+          "summary": "用于环境艺术家和游戏工作室的地形生成工具，支持Windows"
         }
       ]
     }
