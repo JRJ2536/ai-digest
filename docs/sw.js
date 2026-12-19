@@ -1,5 +1,5 @@
 // Service Worker：应用外壳缓存优先（离线可打开），data.json 网络优先（拿最新，失败回退缓存）
-const VERSION = "digest-v3";
+const VERSION = "digest-v4";
 const SHELL = [
   "./",
   "./index.html",
