@@ -14,10 +14,42 @@ const AI_KEYWORDS = [
   "深度学习", "神经网络", "智能体", "文生图", "文生视频", "语音识别",
 ];
 
-// 板块注册表：以后加「世界局势 / 游戏」等板块，在 SECTIONS 加一项、
-// 写好对应的 fetch 函数即可，邮件和 App 会同时多出这个板块。
+// 板块注册表：以后再加板块，在 SECTIONS 加一项即可（fetchRSS 可直接复用）。
+// mode: "quotes" = LLM 从新闻中筛选「人物言论」类条目并允许丢弃不相关项
 export const SECTIONS = [
-  { name: "AI 资讯", num: "一", fetchers: [fetchTrending, fetchNewRepos, fetchWeekly] },
+  {
+    name: "AI 资讯",
+    num: "一",
+    aiFilter: true, // 只在 AI 板块做关键词过滤
+    fetchers: [fetchTrending, fetchNewRepos, fetchWeekly],
+  },
+  {
+    name: "AI 大佬言论",
+    num: "二",
+    mode: "quotes",
+    fetchers: [
+      () => fetchRSS("https://techcrunch.com/category/artificial-intelligence/feed/", "TechCrunch AI", { maxAgeHours: 96, cap: 12 }),
+      () => fetchRSS("https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "The Verge AI", { maxAgeHours: 96, cap: 10 }),
+      () => fetchRSS("https://arstechnica.com/ai/feed/", "Ars Technica AI", { maxAgeHours: 96, cap: 12 }),
+    ],
+  },
+  {
+    name: "全球游戏资讯",
+    num: "三",
+    fetchers: [
+      () => fetchRSS("https://www.eurogamer.net/feed", "Eurogamer", { maxAgeHours: 36, cap: 12 }),
+      () => fetchRSS("https://www.gcores.com/rss", "机核", { maxAgeHours: 96, cap: 10 }),
+    ],
+  },
+  {
+    name: "海外政治格局",
+    num: "四",
+    mode: "world",
+    fetchers: [
+      () => fetchRSS("https://feeds.bbci.co.uk/news/world/rss.xml", "BBC 世界", { maxAgeHours: 36, cap: 12 }),
+      () => fetchRSS("https://www.theguardian.com/world/rss", "卫报世界", { maxAgeHours: 36, cap: 12 }),
+    ],
+  },
 ];
 
 // ---------- 工具 ----------
@@ -177,6 +209,54 @@ async function fetchWeekly() {
   }
 }
 
+// ---------- 通用 RSS/Atom 抓取 ----------
+// 适用于任何标准 RSS 2.0 / Atom 源；按发布时间过滤（maxAgeHours）并取最新 cap 条
+async function fetchRSS(url, source, opts = {}) {
+  const { maxAgeHours = 36, cap = 12 } = opts;
+  try {
+    const r = await get(url);
+    if (!r.ok) {
+      console.log(`  [警告] RSS ${source} HTTP ${r.status}`);
+      return [];
+    }
+    const xml = await r.text();
+    const clean = (s) => decodeEntities(String(s || "").replace(/<!\[CDATA\[|\]\]>/g, ""));
+    const out = [];
+    const blocks = xml.match(/<(?:item|entry)\b[\s\S]*?<\/(?:item|entry)>/g) || [];
+    for (const b of blocks) {
+      const title = clean(b.match(/<title[^>]*>([\s\S]*?)<\/title>/)?.[1]);
+      const link =
+        b.match(/<link[^>]*href="([^"]+)"/)?.[1] ||
+        clean(b.match(/<link[^>]*>([\s\S]*?)<\/link>/)?.[1]);
+      const dateStr =
+        b.match(/<pubDate[^>]*>([\s\S]*?)<\/pubDate>/)?.[1] ||
+        b.match(/<(?:updated|published)[^>]*>([\s\S]*?)<\/(?:updated|published)>/)?.[1] ||
+        "";
+      const desc = clean(
+        b.match(/<description[^>]*>([\s\S]*?)<\/description>/)?.[1] ||
+          b.match(/<summary[^>]*>([\s\S]*?)<\/summary>/)?.[1] ||
+          ""
+      );
+      if (!title || !link || !/^https?:\/\//.test(link)) continue;
+      const ts = dateStr ? Date.parse(dateStr) : NaN;
+      const ageH = Number.isNaN(ts) ? 9999 : (Date.now() - ts) / 36e5;
+      if (ageH > maxAgeHours) continue;
+      out.push({
+        title: title.slice(0, 120),
+        url: link,
+        desc: desc.slice(0, 300),
+        source,
+        meta: Number.isNaN(ts) ? "" : ageH < 1 ? "1 小时内" : ageH < 48 ? `${Math.round(ageH)} 小时前` : `${Math.round(ageH / 24)} 天前`,
+        score: Math.max(1, Math.round(600 - ageH * 10)),
+      });
+    }
+    return out.sort((a, b) => b.score - a.score).slice(0, cap);
+  } catch (e) {
+    console.log(`  [警告] RSS ${source} 失败: ${e.message}`);
+    return [];
+  }
+}
+
 // ---------- 汇总：去重 + 打分 + 截取 ----------
 
 export async function collectSection(section) {
@@ -198,22 +278,33 @@ export async function collectSection(section) {
       merged.push(it);
     }
   }
-  const ai = merged.filter(isAI).sort((a, b) => b.score - a.score);
-  // 没有足够 AI 条目时宁缺毋滥，不拿无关内容凑数
-  return ai.slice(0, MAX_ITEMS);
+  const pool = section.aiFilter ? merged.filter(isAI) : merged;
+  const ranked = pool.slice().sort((a, b) => b.score - a.score);
+  // 没有足够条目时宁缺毋滥，不拿无关内容凑数
+  return ranked.slice(0, MAX_ITEMS);
 }
 
 // ---------- LLM 一句话中文摘要（OpenAI 兼容接口） ----------
 
-export async function llmSummarize(items) {
+export async function llmSummarize(items, section = {}) {
   const key = process.env.LLM_API_KEY;
   const base = (process.env.LLM_BASE_URL || "https://api.deepseek.com/v1").replace(/\/+$/, "");
   const model = process.env.LLM_MODEL || "deepseek-chat";
-  const fallback = () => items.map((it) => ({ ...it, titleZh: it.title, summary: it.desc || "（无描述）" }));
+  const mode = section.mode || "default";
+  const isQuotes = mode === "quotes";
+  const isFilter = mode === "quotes" || mode === "world"; // 允许 LLM 丢弃不相关条目的板块
+  // 需要筛选的板块没有 LLM 就无法保证相关性，宁缺毋滥返回空
+  const fallback = () =>
+    isFilter ? [] : items.map((it) => ({ ...it, titleZh: it.title, summary: it.desc || "（无描述）" }));
   if (!key) {
     console.log("  [提示] 未配置 LLM_API_KEY，摘要降级为原始描述");
     return fallback();
   }
+  const system = isQuotes
+    ? '你是科技资讯编辑，读者是不懂英文的普通中文用户。逐条判断输入的新闻是否属于「AI 行业重要人物的言论/观点/惊人表态」（例如奥特曼、马斯克、黄仁勋、Karpathy、LeCun、Hassabis、Pichai、纳德拉等人物说了什么、预测了什么、批评了什么）。属于的输出 {"t":"人名（身份）+ 观点核心（≤20字）","s":"他具体说了什么、背景和为什么受关注（≤40字）"}；不属于的输出 null。只输出 JSON 数组，与输入条目顺序一致，不要输出任何其他文字。'
+    : mode === "world"
+      ? '你是时政编辑，读者是不懂英文的普通中文用户。逐条判断输入的新闻是否属于「海外政治格局」：各国政府与选举、外交与大国关系、战争与冲突、国际组织、地缘经济博弈、重大国际事件等。属于的输出 {"t":"≤20字中文标题","s":"≤40字中文摘要（发生了什么、为什么重要）"}；纯娱乐、体育、天气、社会趣闻等不属于的输出 null。只输出 JSON 数组，与输入条目顺序一致，不要输出任何其他文字。'
+      : '你是科技资讯编辑，读者是不懂英文的普通中文用户。为每条资讯输出：t = 不超过 20 字的中文标题，概括它发生了什么，产品/游戏/媒体名可保留英文名（如 "freefall：语音操作电脑的开源助手"、"塞尔达新作官宣"）；s = 不超过 40 字的中文摘要，说明关键内容和为什么值得关注。只输出 JSON 数组（与输入条目顺序一致），每项形如 {"t":"标题","s":"摘要"}，不要输出任何其他文字。';
   const list = items
     .map((it, i) => `${i + 1}. ${it.title}：${it.desc || "（无描述）"}`)
     .join("\n");
@@ -225,11 +316,7 @@ export async function llmSummarize(items) {
         model,
         temperature: 0.3,
         messages: [
-          {
-            role: "system",
-            content:
-              '你是科技资讯编辑，读者是不懂英文的普通中文用户。为每条 GitHub 项目/资讯输出：t = 不超过 20 字的中文标题，概括它是什么，产品英文名可保留（如 "freefall：语音操作电脑的开源助手"）；s = 不超过 40 字的中文摘要，说明它是什么、为什么值得关注。只输出 JSON 数组（与输入条目顺序一致），每项形如 {"t":"标题","s":"摘要"}，不要输出任何其他文字。',
-          },
+          { role: "system", content: system },
           { role: "user", content: list },
         ],
       }),
@@ -238,15 +325,18 @@ export async function llmSummarize(items) {
     const data = await r.json();
     const text = (data.choices?.[0]?.message?.content || "").replace(/```json|```/g, "").trim();
     const arr = JSON.parse(text);
-    return items.map((it, i) => {
-      const v = arr[i];
-      const obj = typeof v === "string" ? { s: v } : v || {};
-      return {
-        ...it,
-        titleZh: obj.t || it.title, // 中文标题（无 LLM 或失败时回退英文原名）
-        summary: obj.s || it.desc || "（无描述）",
-      };
-    });
+    return items
+      .map((it, i) => {
+        const v = arr[i];
+        if (v == null) return isFilter ? null : { ...it, titleZh: it.title, summary: it.desc || "（无描述）" };
+        const obj = typeof v === "string" ? { s: v } : v;
+        return {
+          ...it,
+          titleZh: obj.t || it.title, // 中文标题（失败时回退原名）
+          summary: obj.s || it.desc || "（无描述）",
+        };
+      })
+      .filter(Boolean);
   } catch (e) {
     console.log(`  [警告] LLM 摘要失败（${e.message}），降级为原始描述`);
     return fallback();
