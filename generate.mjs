@@ -22,7 +22,7 @@ async function main() {
     console.log(`  去重筛选后 ${picked.length} 条`);
     const summarized = await llmSummarize(picked, section);
     if (summarized.length > 0) {
-      sections.push({ name: section.name, num: section.num, items: summarized });
+      sections.push({ name: section.name, num: section.num, short: section.short || section.name.slice(0, 4), items: summarized });
     } else {
       console.log(`  [提示] ${section.name} 今日无有效内容，跳过该板块`);
     }
