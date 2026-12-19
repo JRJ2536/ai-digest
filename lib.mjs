@@ -20,12 +20,14 @@ export const SECTIONS = [
   {
     name: "AI 资讯",
     num: "一",
+    short: "AI", // 导航栏短名
     aiFilter: true, // 只在 AI 板块做关键词过滤
     fetchers: [fetchTrending, fetchNewRepos, fetchWeekly],
   },
   {
     name: "AI 大佬言论",
     num: "二",
+    short: "大佬言论",
     mode: "quotes",
     fetchers: [
       () => fetchRSS("https://techcrunch.com/category/artificial-intelligence/feed/", "TechCrunch AI", { maxAgeHours: 96, cap: 12 }),
@@ -36,6 +38,7 @@ export const SECTIONS = [
   {
     name: "全球游戏资讯",
     num: "三",
+    short: "游戏",
     fetchers: [
       () => fetchRSS("https://www.eurogamer.net/feed", "Eurogamer", { maxAgeHours: 36, cap: 12 }),
       () => fetchRSS("https://www.gcores.com/rss", "机核", { maxAgeHours: 96, cap: 10 }),
@@ -44,6 +47,7 @@ export const SECTIONS = [
   {
     name: "海外政治格局",
     num: "四",
+    short: "时政",
     mode: "world",
     fetchers: [
       () => fetchRSS("https://feeds.bbci.co.uk/news/world/rss.xml", "BBC 世界", { maxAgeHours: 36, cap: 12 }),
