@@ -19,9 +19,13 @@ async function main() {
   for (const section of SECTIONS) {
     console.log(`[板块] ${section.name}：抓取中…`);
     const picked = await collectSection(section);
-    console.log(`  去重后 AI 相关 ${picked.length} 条`);
-    const summarized = await llmSummarize(picked);
-    sections.push({ name: section.name, num: section.num, items: summarized });
+    console.log(`  去重筛选后 ${picked.length} 条`);
+    const summarized = await llmSummarize(picked, section);
+    if (summarized.length > 0) {
+      sections.push({ name: section.name, num: section.num, items: summarized });
+    } else {
+      console.log(`  [提示] ${section.name} 今日无有效内容，跳过该板块`);
+    }
   }
 
   const total = sections.reduce((n, s) => n + s.items.length, 0);
