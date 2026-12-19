@@ -1,5 +1,5 @@
-// Service Worker：应用外壳缓存优先（离线可打开），data.json 网络优先（拿最新，失败回退缓存）
-const VERSION = "digest-v4";
+// Service Worker：页面与 data.json 网络优先（更新即时可见），静态资源缓存优先；离线回退缓存
+const VERSION = "digest-v5";
 const SHELL = [
   "./",
   "./index.html",
@@ -23,8 +23,7 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
-  if (url.pathname.endsWith("data.json")) {
-    // 数据：网络优先
+  const networkFirst = (fallback) =>
     event.respondWith(
       fetch(event.request)
         .then((r) => {
@@ -32,11 +31,19 @@ self.addEventListener("fetch", (event) => {
           caches.open(VERSION).then((c) => c.put(event.request, copy));
           return r;
         })
-        .catch(() => caches.match(event.request))
+        .catch(() => fallback())
     );
+  if (url.pathname.endsWith("data.json")) {
+    // 数据：网络优先
+    networkFirst(() => caches.match(event.request));
     return;
   }
-  // 外壳：缓存优先
+  if (event.request.mode === "navigate") {
+    // 页面本身：网络优先，保证新版立即生效；离线回退缓存
+    networkFirst(() => caches.match(event.request).then((m) => m || caches.match("./")));
+    return;
+  }
+  // 静态资源：缓存优先
   event.respondWith(
     caches.match(event.request).then((hit) => hit || fetch(event.request))
   );
