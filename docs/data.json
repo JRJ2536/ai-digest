@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T12:54:02.156Z",
+  "generatedAt": "2026-12-19T12:55:31.580Z",
   "date": "2026年12月19日星期六",
-  "total": 31,
+  "total": 28,
   "sections": [
     {
       "name": "AI 资讯",
@@ -12,10 +12,10 @@
           "url": "https://github.com/walidboulanouar/freefall",
           "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "source": "GitHub 新星",
-          "meta": "32385★（7 日内新建）",
+          "meta": "32396★（7 日内新建）",
           "score": 2000,
-          "titleZh": "开源语音助手freefall发布",
-          "summary": "替代OpenAI Skydive的开源语音操作电脑助手"
+          "titleZh": "freefall：开源语音助手发布",
+          "summary": "开源语音操作电脑助手，支持多种模型"
         },
         {
           "title": "Leonxlnx/cinetic",
@@ -24,8 +24,8 @@
           "source": "GitHub Trending",
           "meta": "1,319 stars today",
           "score": 1417,
-          "titleZh": "代码生成电影cinetic发布",
-          "summary": "通过代码生成电影和动态设计的开源工具"
+          "titleZh": "cinetic：代码驱动的电影制作工具",
+          "summary": "通过代码制作电影和动态设计，由编码代理指导"
         },
         {
           "title": "mattpocock/skills",
@@ -34,8 +34,8 @@
           "source": "GitHub Trending",
           "meta": "1,170 stars today",
           "score": 1262,
-          "titleZh": "工程师技能库skills发布",
-          "summary": "来自开发者个人的工程师技能库"
+          "titleZh": "skills：工程师技能库发布",
+          "summary": "工程师技能库，来自个人代理目录"
         },
         {
           "title": "0x4m4/hexstrike-ai",
@@ -44,8 +44,8 @@
           "source": "GitHub Trending",
           "meta": "654 stars today",
           "score": 736,
-          "titleZh": "AI安全工具hexstrike-ai发布",
-          "summary": "AI自动化网络安全工具集成平台"
+          "titleZh": "hexstrike-ai：AI安全工具自动化平台",
+          "summary": "AI自动化安全测试和漏洞发现，无缝连接LLM与安全能力"
         },
         {
           "title": "fastrepl/anarlog",
@@ -54,8 +54,8 @@
           "source": "GitHub Trending",
           "meta": "598 stars today",
           "score": 686,
-          "titleZh": "开源AI笔记应用anarlog发布",
-          "summary": "本地优先的AI笔记应用，替代Granola"
+          "titleZh": "anarlog：本地AI笔记应用发布",
+          "summary": "本地AI笔记应用，替代Granola，支持SQLite和Rust/GPUI"
         },
         {
           "title": "google-gemini/gemini-skills",
@@ -64,8 +64,8 @@
           "source": "GitHub Trending",
           "meta": "464 stars today",
           "score": 540,
-          "titleZh": "Gemini API技能库发布",
-          "summary": "为Gemini API、SDK和模型交互提供技能库"
+          "titleZh": "gemini-skills：Gemini API技能库发布",
+          "summary": "Gemini API、SDK和模型/代理交互的技能库"
         },
         {
           "title": "commaai/openpilot",
@@ -74,8 +74,8 @@
           "source": "GitHub Trending",
           "meta": "383 stars today",
           "score": 473,
-          "titleZh": "自动驾驶系统openpilot更新",
-          "summary": "升级300多款车型驾驶员辅助系统"
+          "titleZh": "openpilot：自动驾驶辅助系统升级",
+          "summary": "升级300多款车型驾驶员辅助系统，支持机器人操作系统"
         },
         {
           "title": "NVIDIA/physicsnemo",
@@ -84,8 +84,8 @@
           "source": "GitHub Trending",
           "meta": "305 stars today",
           "score": 391,
-          "titleZh": "物理AI框架PhysicsNeMo发布",
-          "summary": "用于研究、实现、训练和部署物理AI模型的框架"
+          "titleZh": "PhysicsNeMo：物理AI模型框架发布",
+          "summary": "开源框架，用于研究、实现、训练和部署先进的物理AI模型"
         },
         {
           "title": "seemoo-lab/openhaystack",
@@ -94,8 +94,8 @@
           "source": "GitHub Trending",
           "meta": "245 stars today",
           "score": 325,
-          "titleZh": "个人蓝牙设备追踪框架openhaystack发布",
-          "summary": "基于Apple Find My网络的个人蓝牙设备追踪框架"
+          "titleZh": "openhaystack：个人蓝牙设备追踪框架",
+          "summary": "构建个人蓝牙设备追踪系统，利用Apple Find My网络"
         },
         {
           "title": "galinabell/world-machine",
@@ -104,8 +104,8 @@
           "source": "GitHub 新星",
           "meta": "189★（7 日内新建）",
           "score": 189,
-          "titleZh": "地形生成工具World Machine发布",
-          "summary": "用于创建详细景观的Windows平台地形生成工具"
+          "titleZh": "world-machine：地形生成工具发布",
+          "summary": "用于环境艺术家和游戏工作室的地形生成工具，支持Windows"
         }
       ]
     },
@@ -121,7 +121,7 @@
           "meta": "13 小时前",
           "score": 468,
           "titleZh": "Martin Casado 观点",
-          "summary": "他认为AI安全不会引发末日，因为他关注的问题中不包括网络安全。"
+          "summary": "认为AI安全不会引发末日，背景是他作为Andreessen Horowitz的AI投资者，对AI的担忧列表中不包括网络安全。"
         },
         {
           "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -131,7 +131,7 @@
           "meta": "16 小时前",
           "score": 439,
           "titleZh": "Anthropic CEO 观点",
-          "summary": "Anthropic希望放慢AI发展步伐，而华尔街却预测其将带来万亿级收入。"
+          "summary": "希望控制AI发展速度，而华尔街预计其将带来万亿级收入。"
         },
         {
           "title": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -141,17 +141,7 @@
           "meta": "20 小时前",
           "score": 401,
           "titleZh": "Anthropic CEO 观点",
-          "summary": "Anthropic计划用10亿美元资助由Claude生成的生物学猜想研究。"
-        },
-        {
-          "title": "OpenAI adds live video chat to ChatGPT",
-          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-          "desc": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-          "source": "TechCrunch AI",
-          "meta": "21 小时前",
-          "score": 391,
-          "titleZh": "OpenAI CEO 观点",
-          "summary": "OpenAI将实时视频聊天功能加入ChatGPT，用户可通过手机摄像头展示周围环境获取答案。"
+          "summary": "推出新项目，提供高达1亿美元资金，用于研究由Claude生成的生物学猜想。"
         }
       ]
     },
@@ -166,8 +156,8 @@
           "source": "Eurogamer",
           "meta": "1 小时内",
           "score": 592,
-          "titleZh": "《逃生》电影新进展：游戏编剧执笔剧本",
-          "summary": "《逃生》电影由游戏编剧JT Petty执笔，再次启动制作。"
+          "titleZh": "《Outlast》电影再启动",
+          "summary": "游戏编剧JT Petty将撰写电影剧本"
         },
         {
           "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
@@ -175,9 +165,9 @@
           "desc": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left. Read more",
           "source": "Eurogamer",
           "meta": "1 小时前",
-          "score": 587,
-          "titleZh": "《如龙》系列不会因女性粉丝增加而改变方向",
-          "summary": "RGG Studio表示不会因《如龙》系列女性粉丝增加而调整游戏，即使她们全部离开也“没关系”。"
+          "score": 586,
+          "titleZh": "《如龙》系列不惧女性粉丝流失",
+          "summary": "RGG Studio表示不会为女性粉丝改变系列方向"
         },
         {
           "title": "What we've been playing - \"I liked the talking frogs\"",
@@ -185,9 +175,9 @@
           "desc": "Hello and welcome back to our regular feature where we get together for a natter about the games we've been playing this week. Read more",
           "source": "Eurogamer",
           "meta": "2 小时前",
-          "score": 578,
-          "titleZh": "本周游戏盘点：我喜欢会说话的青蛙",
-          "summary": "回顾本周我们讨论过的游戏，包括一些有趣的体验。"
+          "score": 577,
+          "titleZh": "本周游戏谈：我喜欢会说话的青蛙",
+          "summary": "回顾本周我们讨论的游戏"
         },
         {
           "title": "《魔兽争霸》影视剧及《光环》电影正式官宣",
@@ -195,9 +185,9 @@
           "desc": "Xbox 和 Skydance 于今日宣布了全新的《魔兽争霸》影视剧及《光环》电影企划。据悉，《魔兽争霸》剧集将同时取材于该系列的即时战略游戏和网络角色扮演游戏，而《光环》电影会在 Skydance 由双方团队合作构思。\nKilter Films的乔纳森·诺兰、丽莎·乔伊和 Athena Wickham 将担任《魔兽争霸》剧集的执行制片人，这三人此前也曾出任《辐射》电视改编剧的同一职务。两个项目的导演、编剧、演员阵容和发布时间均有待进一步揭晓。",
           "source": "机核",
           "meta": "3 小时前",
-          "score": 569,
-          "titleZh": "《魔兽争霸》影视剧及《光环》电影正式官宣",
-          "summary": "Xbox和Skydance宣布了《魔兽争霸》影视剧及《光环》电影项目，详情待定。"
+          "score": 568,
+          "titleZh": "《魔兽争霸》影视剧及《光环》电影官宣",
+          "summary": "Xbox和Skydance宣布新项目，详情待定"
         },
         {
           "title": "不做美少女改做历史名将？和制作组聊聊《卫青传》【视频播客音频版】",
@@ -206,8 +196,8 @@
           "source": "机核",
           "meta": "9 小时前",
           "score": 511,
-          "titleZh": "《卫青传》制作组谈游戏开发：从美少女到历史名将",
-          "summary": "异美工作室谈《海沙风云》、《梦灯花》及新游戏《卫青传》的开发。"
+          "titleZh": "《卫青传》制作组谈游戏开发",
+          "summary": "异美工作室谈新游戏《卫青传》的开发过程"
         },
         {
           "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in t",
@@ -216,8 +206,8 @@
           "source": "Eurogamer",
           "meta": "17 小时前",
           "score": 431,
-          "titleZh": "《生化奇兵》联合创作者认为AI可简化游戏开发，但对创意应用兴趣不大",
-          "summary": "Ken Levine认为AI可以简化游戏开发中的繁琐步骤，但对创意应用兴趣不大。"
+          "titleZh": "《生化奇兵》共创者谈AI在游戏开发中的应用",
+          "summary": "Ken Levine认为AI可简化开发流程，但对创意应用兴趣不大"
         },
         {
           "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
@@ -226,8 +216,8 @@
           "source": "Eurogamer",
           "meta": "18 小时前",
           "score": 417,
-          "titleZh": "《吸血鬼幸存者》开发者推出新游戏：扔石头派对，免费限时",
-          "summary": "《吸血鬼幸存者》开发者poncle推出新游戏《吸血鬼派对》，免费限时。"
+          "titleZh": "《吸血鬼幸存者》推出新派对游戏，《Vampire Party》免费提供",
+          "summary": "poncle推出新游戏《Vampire Party》，限时免费"
         },
         {
           "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, ",
@@ -236,8 +226,8 @@
           "source": "Eurogamer",
           "meta": "19 小时前",
           "score": 410,
-          "titleZh": "PlayStation不急于发布PS6，因为PS5销量强劲",
-          "summary": "由于PS5销量强劲，索尼不急于推出下一代PlayStation游戏机。"
+          "titleZh": "PlayStation不急于发布PS6，PS5销量强劲",
+          "summary": "索尼因内存价格波动和PS5销量强劲，不急于推出新主机"
         },
         {
           "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan ba",
@@ -246,8 +236,8 @@
           "source": "Eurogamer",
           "meta": "20 小时前",
           "score": 400,
-          "titleZh": "《十字军之王》开发商Paradox Interactive强制开发者使用生成式AI",
-          "summary": "Paradox Interactive要求开发者使用生成式AI，尽管粉丝对近期DLC中的使用表示不满。"
+          "titleZh": "《十字军之王》开发商引入生成式AI要求",
+          "summary": "Paradox Interactive要求开发者使用生成式AI进行未来开发"
         },
         {
           "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
@@ -255,9 +245,9 @@
           "desc": "If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be worth taking a look at. Read more",
           "source": "Eurogamer",
           "meta": "21 小时前",
-          "score": 393,
-          "titleZh": "《空战英豪8》前四关免费试玩：新演示版发布",
-          "summary": "《空战英豪8》新演示版发布，前四关免费试玩。"
+          "score": 392,
+          "titleZh": "《空战精英8》前四关免费试玩",
+          "summary": "新demo提供前四关免费试玩，适合假期体验"
         }
       ]
     },
@@ -272,28 +262,18 @@
           "source": "BBC 世界",
           "meta": "1 小时内",
           "score": 597,
-          "titleZh": "《沙丘》首映取消，中国多地影院撤回预告片",
-          "summary": "电影《沙丘》在中国首映取消，多城影院撤回预告片，设计师言论引发争议。"
-        },
-        {
-          "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
-          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
-          "desc": "<p>Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus</p><p>• <a href=\"https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords\">Can the House of Lords be abolished?</a></p><p>Andy Burnham “welc",
-          "source": "卫报世界",
-          "meta": "3 小时前",
-          "score": 573,
-          "titleZh": "英国大臣欢迎国王关于废除上议院的建议",
-          "summary": "英国首相表示需要就宫殿提出的合理观点进行辩论，并达成共识。"
+          "titleZh": "《沙丘》首映取消，中国多地影院撤场",
+          "summary": "电影《沙丘》在中国首映取消，多城影院撤场，设计师言论引发争议。"
         },
         {
           "title": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
           "url": "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
           "desc": "<p>Showing of Operation Recomply, which follows families of pro-Palestine prisoners, in Derby was cancelled after department intervened</p><p>The Home Office has been accused of “intimidation tactics” after the screening of a film following families of pro-Palestine prisoners was cancelled following",
           "source": "卫报世界",
-          "meta": "4 小时前",
+          "meta": "5 小时前",
           "score": 555,
           "titleZh": "英国内政部因巴勒斯坦行动电影放映被指控‘恐吓’",
-          "summary": "内政部干预后，一部关于巴勒斯坦囚犯家人的电影在德比放映被取消。"
+          "summary": "内政部干预巴勒斯坦支持者家庭电影放映，引发指控。"
         },
         {
           "title": "US says thousands of Somali refugees could be deported",
@@ -301,9 +281,9 @@
           "desc": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
           "source": "BBC 世界",
           "meta": "5 小时前",
-          "score": 546,
+          "score": 545,
           "titleZh": "美国称数千索马里难民可能被遣返",
-          "summary": "美国国务院声称索马里难民对美国构成持续的恐怖主义威胁。"
+          "summary": "美国称索马里难民对美国构成持续恐怖威胁，可能被遣返。"
         },
         {
           "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
@@ -312,18 +292,8 @@
           "source": "卫报世界",
           "meta": "6 小时前",
           "score": 539,
-          "titleZh": "秘鲁山体滑坡造成21人死亡，厄瓜多尔和巴拉圭发生洪水",
-          "summary": "秘鲁山体滑坡造成21人死亡，厄瓜多尔和巴拉圭发生洪水，造成大量家庭流离失所。"
-        },
-        {
-          "title": "British man deported from Sweden ended up sleeping rough in UK",
-          "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-          "desc": "<p>Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home</p><p>A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home.</p><p>Although born in Britain, Charles, an onl",
-          "source": "卫报世界",
-          "meta": "7 小时前",
-          "score": 531,
-          "titleZh": "英国男子从瑞典遣返回国后无家可归",
-          "summary": "65岁的英国男子在瑞典生活近十年后，被遣返回国，被迫与妻子和家园分离。"
+          "titleZh": "秘鲁山体滑坡致21死，拉美受厄尔尼诺影响严重",
+          "summary": "秘鲁山体滑坡造成21人死亡，厄尔尼诺现象导致拉美多国受灾。"
         },
         {
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -332,8 +302,8 @@
           "source": "BBC 世界",
           "meta": "8 小时前",
           "score": 523,
-          "titleZh": "乌克兰袭击克里米亚大桥，俄罗斯回应",
-          "summary": "乌克兰袭击克里米亚大桥，俄罗斯表示火车服务暂时中断，但损害程度尚不清楚。"
+          "titleZh": "乌克兰袭击克里米亚大桥，俄罗斯称：列车服务暂时中断",
+          "summary": "乌克兰袭击克里米亚大桥，俄罗斯表示列车服务暂时中断，损害程度不明。"
         }
       ]
     }
