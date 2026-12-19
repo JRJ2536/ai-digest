@@ -21,7 +21,7 @@
       --seal: #9E3128;
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-    html { background: var(--paper); }
+    html { background: var(--paper); scroll-behavior: smooth; }
     body {
       margin: 0;
       border-top: 3px solid var(--seal); /* 朱丝栏顶线 */
@@ -41,6 +41,59 @@
     }
     .refresh:active { background: #EFEDE6; }
     .refresh:focus-visible { outline: 2px solid var(--seal); outline-offset: 2px; }
+
+    /* —— 顶部导航栏：粘性吸顶 + 横向滑动，板块多时自动扩展 —— */
+    .nav {
+      position: sticky;
+      top: env(safe-area-inset-top, 0);
+      z-index: 10;
+      display: flex;
+      gap: .5rem;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+      /* 抵消 .page 的左右内边距，让导航通栏 */
+      margin: 0 -1.25rem;
+      padding: .65rem 1.25rem;
+    }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav a {
+      flex: none;
+      font-size: .85rem;
+      color: var(--sub);
+      text-decoration: none;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 2rem;
+      padding: .38em 1.05em;
+      line-height: 1.5;
+      transition: color .15s, background .15s;
+    }
+    .nav a.active { color: var(--paper); background: var(--seal); border-color: var(--seal); }
+    .nav a:focus-visible { outline: 2px solid var(--seal); outline-offset: 2px; }
+
+    .sec { scroll-margin-top: 4.25rem; } /* 锚点跳转时给吸顶导航留出空间 */
+
+    /* —— 回到顶部悬浮按钮 —— */
+    .top-btn {
+      position: fixed;
+      right: 1.1rem;
+      bottom: calc(1.3rem + env(safe-area-inset-bottom, 0px));
+      width: 2.7rem;
+      height: 2.7rem;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--seal);
+      font-size: 1.15rem;
+      line-height: 1;
+      box-shadow: 0 1px 6px rgba(38, 36, 31, .14);
+      cursor: pointer;
+      z-index: 20;
+    }
+    .top-btn:active { background: #EFEDE6; }
 
     .section-title { display: flex; align-items: baseline; gap: .6rem; margin: 1.75rem 0 .25rem; font-size: 1.1rem; font-weight: 700; letter-spacing: .2em; }
     .section-title .num { color: var(--seal); font-size: .9rem; letter-spacing: 0; }
@@ -70,7 +123,9 @@
       </div>
       <button class="refresh" id="refresh" type="button">刷新</button>
     </header>
+    <nav class="nav" id="nav" aria-label="板块导航"></nav>
     <div id="content"><div class="status">正在获取今日资讯…</div></div>
+    <button class="top-btn" id="topBtn" type="button" aria-label="回到顶部" hidden>↑</button>
     <footer id="foot" hidden>
       由你的 AI 总管家整理 · 来源：GitHub、TechCrunch、The Verge、Ars Technica、Eurogamer、机核、BBC、卫报等<br>
       想加板块（世界局势 / 游戏 / …）或调整条数，直接对总管家说
@@ -81,6 +136,7 @@
     const $meta = document.getElementById("meta");
     const $content = document.getElementById("content");
     const $foot = document.getElementById("foot");
+    const $nav = document.getElementById("nav");
     const esc = (s) =>
       String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
@@ -92,10 +148,28 @@
       } catch { return ""; }
     };
 
+    let spy = null; // 滚动监听（每次渲染重建）
+
+    function setActiveSection(i) {
+      const chips = document.querySelectorAll("#nav a");
+      chips.forEach((a, k) => {
+        a.classList.toggle("active", k === i);
+        if (k === i && $nav.scrollWidth > $nav.clientWidth) {
+          // 导航溢出时让当前芯片滚动到可视区
+          $nav.scrollTo({ left: Math.max(0, a.offsetLeft - $nav.clientWidth / 2 + a.offsetWidth / 2), behavior: "smooth" });
+        }
+      });
+    }
+
     function render(data, offline) {
-      const parts = [];
+      const secs = data.sections || [];
       const bili = (q) => "https://search.bilibili.com/all?keyword=" + encodeURIComponent(q);
-      for (const s of data.sections || []) {
+      // 顶部导航：短名芯片
+      document.getElementById("nav").innerHTML = secs
+        .map((s, i) => `<a href="#sec-${i}">${esc(s.short || s.name.slice(0, 4))}</a>`)
+        .join("");
+      // 内容
+      const parts = secs.map((s, i) => {
         const items = (s.items || []).map((it) => {
           const mainTitle = it.titleZh || it.title;
           const searchKey = it.title || mainTitle;
@@ -110,16 +184,30 @@
             </div>
           </div>`;
         }).join("");
-        parts.push(`
-          <div class="section-title"><span class="num">${esc(s.num)}</span>${esc(s.name)}</div>
-          <hr class="rule">${items}`);
-      }
+        return `
+          <section class="sec" id="sec-${i}">
+            <div class="section-title"><span class="num">${esc(s.num)}</span>${esc(s.name)}</div>
+            <hr class="rule">${items}
+          </section>`;
+      });
       $content.innerHTML = parts.join("") ||
         '<div class="status">今天还没有内容，明天见。</div>';
       $meta.textContent = `${data.date || ""} · ${data.total || 0} 条` +
         (offline ? " · 离线缓存" : "") +
         (data.generatedAt ? ` · 更新于 ${timeLabel(data.generatedAt)}` : "");
       $foot.hidden = false;
+      // 滚动监听：当前视口里的板块在导航中高亮
+      if (spy) spy.disconnect();
+      spy = new IntersectionObserver((entries) => {
+        for (const en of entries) {
+          if (en.isIntersecting) {
+            const i = Number(en.target.id.replace("sec-", ""));
+            setActiveSection(i);
+          }
+        }
+      }, { rootMargin: "-25% 0px -65% 0px" });
+      document.querySelectorAll(".sec").forEach((el) => spy.observe(el));
+      setActiveSection(0);
     }
 
     function showError() {
@@ -145,6 +233,13 @@
     }
 
     document.getElementById("refresh").addEventListener("click", load);
+    const $topBtn = document.getElementById("topBtn");
+    $topBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+    window.addEventListener(
+      "scroll",
+      () => { $topBtn.hidden = window.scrollY < 700; },
+      { passive: true }
+    );
     load();
 
     if ("serviceWorker" in navigator) {
