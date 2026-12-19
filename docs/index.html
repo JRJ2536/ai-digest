@@ -244,6 +244,13 @@
 
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register("sw.js").catch(() => {});
+      // 新版 Service Worker 接管时自动刷新一次页面，确保更新立即可见
+      let reloaded = false;
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (reloaded) return;
+        reloaded = true;
+        location.reload();
+      });
     }
   </script>
 </body>
