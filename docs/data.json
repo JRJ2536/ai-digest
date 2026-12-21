@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T00:20:21.540Z",
-  "date": "2026年12月20日星期日",
+  "generatedAt": "2026-12-21T00:38:55.207Z",
+  "date": "2026年12月21日星期一",
   "total": 23,
   "sections": [
     {
@@ -13,100 +13,100 @@
           "url": "https://github.com/walidboulanouar/freefall",
           "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "source": "GitHub 新星",
-          "meta": "33788★（7 日内新建）",
+          "meta": "36124★（7 日内新建）",
           "score": 2000,
-          "titleZh": "freefall：开源语音操作助手发布",
-          "summary": "开源替代OpenAI Skydive，支持语音和屏幕操作"
+          "titleZh": "freefall：语音操作电脑的开源助手",
+          "summary": "开源项目，语音控制电脑，支持多种模型。"
         },
         {
           "title": "Leonxlnx/cinetic",
           "url": "https://github.com/Leonxlnx/cinetic",
           "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
           "source": "GitHub Trending",
-          "meta": "1,319 stars today",
-          "score": 1417,
-          "titleZh": "cinetic：代码驱动的电影级动画制作",
-          "summary": "通过代码生成电影级动画和特效"
+          "meta": "1,369 stars today",
+          "score": 1465,
+          "titleZh": "cinetic：代码生成电影和动效设计",
+          "summary": "通过代码实现电影级启动影片和动态设计。"
         },
         {
-          "title": "mattpocock/skills",
-          "url": "https://github.com/mattpocock/skills",
-          "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+          "title": "Sudhendra/pretrain-index",
+          "url": "https://github.com/Sudhendra/pretrain-index",
+          "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+          "source": "GitHub 新星",
+          "meta": "834★（7 日内新建）",
+          "score": 834,
+          "titleZh": "pretrain-index：Markdown预训练知识库",
+          "summary": "基于Markdown的预训练知识库，提供多种API和服务。"
+        },
+        {
+          "title": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
           "source": "GitHub Trending",
-          "meta": "1,170 stars today",
-          "score": 1262,
-          "titleZh": "skills：工程师技能库发布",
-          "summary": "工程师技能库，来自个人代理目录"
+          "meta": "613 stars today",
+          "score": 701,
+          "titleZh": "agentic-awesome-skills：AI技能库",
+          "summary": "为多个AI工具提供技能库，支持本地发现和预览。"
         },
         {
           "title": "fastrepl/anarlog",
           "url": "https://github.com/fastrepl/anarlog",
           "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
           "source": "GitHub Trending",
-          "meta": "595 stars today",
-          "score": 683,
-          "titleZh": "anarlog：开源AI笔记软件发布",
-          "summary": "本地优先的AI笔记，替代Granola"
+          "meta": "533 stars today",
+          "score": 615,
+          "titleZh": "anarlog：本地AI笔记软件",
+          "summary": "开源的本地AI笔记应用，替代Granola。"
         },
         {
-          "title": "google-gemini/gemini-skills",
-          "url": "https://github.com/google-gemini/gemini-skills",
-          "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+          "title": "AIduoduo Community Edition 首页与年付倒挂案例",
+          "url": "https://raw.githubusercontent.com/RogueAI2077/aiduoduo/main/assets/home-desktop.png",
+          "desc": "!AIduoduo Community Edition 首页与年付倒挂案例",
+          "source": "科技爱好者周刊",
+          "meta": "【工具自荐】AIduoduo：多地区 AI 订阅官方价核验、API 固定负载估算与本机 HTTP/SSE 检测 CLI",
+          "score": 600,
+          "titleZh": "AIduoduo社区版倒挂案例",
+          "summary": "AIduoduo社区版首页和年付倒挂案例分享。"
+        },
+        {
+          "title": "openhackai/OpenHack",
+          "url": "https://github.com/openhackai/OpenHack",
+          "desc": "The #1 Open Source Pentest Harness",
           "source": "GitHub Trending",
-          "meta": "464 stars today",
-          "score": 540,
-          "titleZh": "gemini-skills：Gemini API技能库发布",
-          "summary": "为Gemini API提供技能库和SDK支持"
+          "meta": "511 stars today",
+          "score": 589,
+          "titleZh": "OpenHack：开源渗透测试工具集",
+          "summary": "排名第一的开源渗透测试工具集。"
         },
         {
-          "title": "commaai/openpilot",
-          "url": "https://github.com/commaai/openpilot",
-          "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "title": "HiveForensics-AI/knolo-core",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
           "source": "GitHub Trending",
-          "meta": "382 stars today",
-          "score": 472,
-          "titleZh": "openpilot：升级汽车驾驶辅助系统",
-          "summary": "为300多款车型提供驾驶辅助系统升级"
+          "meta": "327 stars today",
+          "score": 425,
+          "titleZh": "knolo-core：AI知识共享框架",
+          "summary": "AI代理间知识共享框架，支持知识图像打包和验证。"
         },
         {
-          "title": "NVIDIA/physicsnemo",
-          "url": "https://github.com/NVIDIA/physicsnemo",
-          "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+          "title": "1jehuang/jcode",
+          "url": "https://github.com/1jehuang/jcode",
+          "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
           "source": "GitHub Trending",
-          "meta": "304 stars today",
-          "score": 390,
-          "titleZh": "PhysicsNeMo：开源物理AI框架发布",
-          "summary": "用于研究和部署前沿物理AI模型"
+          "meta": "180 stars today",
+          "score": 272,
+          "titleZh": "jcode：高性能编码代理工具",
+          "summary": "用Rust编写的高性能编码代理工具，适用于多代理开发。"
         },
         {
-          "title": "0x4m4/hexstrike-ai",
-          "url": "https://github.com/0x4m4/hexstrike-ai",
-          "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+          "title": "SnailSploit/Claude-Red",
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
           "source": "GitHub Trending",
-          "meta": "299 stars today",
-          "score": 381,
-          "titleZh": "hexstrike-ai：AI安全工具自动化平台发布",
-          "summary": "AI自动化安全测试和漏洞发现"
-        },
-        {
-          "title": "seemoo-lab/openhaystack",
-          "url": "https://github.com/seemoo-lab/openhaystack",
-          "desc": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-          "source": "GitHub Trending",
-          "meta": "128 stars today",
-          "score": 208,
-          "titleZh": "openhaystack：个人蓝牙设备追踪框架发布",
-          "summary": "构建个人蓝牙设备追踪系统，利用Apple Find My网络"
-        },
-        {
-          "title": "yyexee/stocks-agent",
-          "url": "https://github.com/yyexee/stocks-agent",
-          "desc": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
-          "source": "GitHub 新星",
-          "meta": "200★（7 日内新建）",
-          "score": 200,
-          "titleZh": "stocks-agent：LLM股票交易基准发布",
-          "summary": "LLM在美股市交易基准和排行榜"
+          "meta": "188 stars today",
+          "score": 272,
+          "titleZh": "Claude-Red：攻击安全技能库",
+          "summary": "为Claude系统提供针对特定攻击面的技能库。"
         }
       ]
     },
@@ -116,34 +116,34 @@
       "short": "大佬言论",
       "items": [
         {
-          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-          "desc": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+          "desc": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
           "source": "TechCrunch AI",
-          "meta": "4 小时前",
-          "score": 558,
-          "titleZh": "Anthropic 观点",
-          "summary": "Anthropic 表示对安全限制措施可能不受欢迎"
-        },
-        {
-          "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
-          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-          "desc": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-          "source": "TechCrunch AI",
-          "meta": "25 小时前",
-          "score": 354,
+          "meta": "8 小时前",
+          "score": 515,
           "titleZh": "Martin Casado 观点",
-          "summary": "Andreessen Horowitz 的 AI 投资者认为 AI 安全问题不可怕"
+          "summary": "Casado 对AI投入巨大，正在打造受《西部世界》启发的持久世界"
         },
         {
-          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-          "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "desc": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
           "source": "TechCrunch AI",
-          "meta": "26 小时前",
-          "score": 340,
-          "titleZh": "EFF 行动",
-          "summary": "电子前沿基金会呼吁谷歌允许用户关闭搜索中的 AI，并推出 AI 移除扩展"
+          "meta": "28 小时前",
+          "score": 321,
+          "titleZh": "OpenAI 成就",
+          "summary": "OpenAI 解决数学难题，为AI领域突破性成就增添新例"
+        },
+        {
+          "title": "Our favorite Installer things of 2026",
+          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "desc": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone ",
+          "source": "The Verge AI",
+          "meta": "30 小时前",
+          "score": 301,
+          "titleZh": "Anthropic 观点",
+          "summary": "Anthropic 对限制AI研究表示，此方法可能不受欢迎"
         }
       ]
     },
@@ -153,104 +153,104 @@
       "short": "游戏",
       "items": [
         {
+          "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+          "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+          "desc": "Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more",
+          "source": "Eurogamer",
+          "meta": "7 小时前",
+          "score": 527,
+          "titleZh": "2026年Steam新游戏占比仅10%",
+          "summary": "玩家更偏爱旧游戏，新游戏吸引力下降"
+        },
+        {
+          "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his au",
+          "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+          "desc": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more",
+          "source": "Eurogamer",
+          "meta": "9 小时前",
+          "score": 507,
+          "titleZh": "Megabonk开发者实为YouTuber Dani",
+          "summary": "开发者身份曝光，曾制作病毒级游戏"
+        },
+        {
+          "title": "以“取悦所有人”为目标的商业IP维持方法，还行得通吗？G君从《复联5》说起",
+          "url": "https://www.gcores.com/radios/223432",
+          "desc": "本期时间轴制作：西楼随着《复联5》的上映和《不能说6》在《能不说2026》上满载而归，我有了一个疑问：看似顺理成章的商业IP维护与发展，以及一个文化符号的铸造与形成，如何影响我们的观点和表达？它在未来的空间会有多大呢？带着这样的问题， 我找到了G君，请他为我解答这些困惑。当然，G君又不可免俗地提到了贝塞斯达和黑曜石，这就是另一回事了。",
+          "source": "机核",
+          "meta": "10 小时前",
+          "score": 504,
+          "titleZh": "商业IP维持方法探讨",
+          "summary": "从《复联5》看商业IP维护与发展的影响"
+        },
+        {
+          "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ cro",
+          "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+          "desc": "Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's chief creative officer as \"the low IQ crowd\". Read more",
+          "source": "Eurogamer",
+          "meta": "11 小时前",
+          "score": 493,
+          "titleZh": "Tim Sweeney批评Kotaku AI建议",
+          "summary": "Epic CEO认为AI建议将导致开发者失败"
+        },
+        {
+          "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+          "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+          "desc": "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch. Read more",
+          "source": "Eurogamer",
+          "meta": "12 小时前",
+          "score": 479,
+          "titleZh": "独立游戏《Queen's Domain》销量突破50万份",
+          "summary": "两个月内售出50万份，表现亮眼"
+        },
+        {
+          "title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
+          "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+          "desc": "RGG Studio head Masayoshi Yokoyama has apologised to fans who were upset by his recent comments about Like a Dragon's female players, while reaffirming that the series will keep targeting \"grown men\". Read more",
+          "source": "Eurogamer",
+          "meta": "13 小时前",
+          "score": 473,
+          "titleZh": "《如龙》系列制作人致歉粉丝",
+          "summary": "针对女性玩家的评论引发争议，但系列将继续针对成年男性"
+        },
+        {
           "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
           "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
           "desc": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards. Read more",
           "source": "Eurogamer",
-          "meta": "8 小时前",
-          "score": 522,
-          "titleZh": "《生化奇兵》重制版一周内突破百万愿望单",
-          "summary": "《生化奇兵》重制版在游戏大奖揭晓后一周内达到百万愿望单，备受关注。"
+          "meta": "32 小时前",
+          "score": 279,
+          "titleZh": "《生化奇兵》重制版愿望单突破百万",
+          "summary": "一周内愿望单人数超过百万，备受期待"
         },
         {
           "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
           "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
           "desc": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more",
           "source": "Eurogamer",
-          "meta": "9 小时前",
-          "score": 510,
-          "titleZh": "《使命召唤：现代战争4》本周末免费游玩",
-          "summary": "《使命召唤：现代战争4》本周末免费开放游玩，包括DMZ模式。"
+          "meta": "33 小时前",
+          "score": 267,
+          "titleZh": "《使命召唤：现代战争4》免费周末活动",
+          "summary": "包括DMZ模式，限时免费"
         },
         {
           "title": "黑不提白不提，核周报 12.19",
           "url": "https://www.gcores.com/radios/223431",
           "desc": "本期时间轴制作：西楼本期要闻：2026 年度中国游戏产业年会上海举行；《流放之路2》1.0 正式版上线；《雷顿教授与蒸汽新世界》首日全球破 50 万份；任天堂更新eShop开发者门户《内容规范》；拉瑞安将在PAX East公布《神界》首个实机演示；Falcom 正式公布《英雄传说：界之轨迹2》及《英雄传说 空之轨迹 the 3rd》、《英雄传说 零之轨迹》重制版等。",
           "source": "机核",
-          "meta": "9 小时前",
-          "score": 507,
-          "titleZh": "核周报：中国游戏产业年会举行，《流放之路2》上线，《雷顿教授》首日销量破50万",
-          "summary": "本周游戏产业动态，包括中国游戏产业年会、新游戏上线及销量情况。"
+          "meta": "34 小时前",
+          "score": 264,
+          "titleZh": "核周报：游戏产业动态汇总",
+          "summary": "包括年度游戏产业年会、新游戏发布等"
         },
         {
           "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance d",
           "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
           "desc": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more",
           "source": "Eurogamer",
-          "meta": "11 小时前",
-          "score": 487,
-          "titleZh": "《光环》将拍电影，《辐射》制作团队打造《魔兽争霸》电视剧",
-          "summary": "Xbox与Skydance合作，将《光环》改编为电影，并制作《魔兽争霸》电视剧。"
-        },
-        {
-          "title": "An Outlast movie is once again in the works",
-          "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
-          "desc": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more",
-          "source": "Eurogamer",
-          "meta": "12 小时前",
-          "score": 478,
-          "titleZh": "《逃生》电影再次启动制作",
-          "summary": "《逃生》电影项目再次启动，由游戏编剧参与剧本创作。"
-        },
-        {
-          "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-          "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-          "desc": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left. Read more",
-          "source": "Eurogamer",
-          "meta": "13 小时前",
-          "score": 472,
-          "titleZh": "《如龙》系列制作人表示不担心女性粉丝减少",
-          "summary": "《如龙》系列制作人表示不会为增加的女性粉丝改变游戏，即使她们全部离开也无所谓。"
-        },
-        {
-          "title": "What we've been playing - \"I liked the talking frogs\"",
-          "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs",
-          "desc": "Hello and welcome back to our regular feature where we get together for a natter about the games we've been playing this week. Read more",
-          "source": "Eurogamer",
-          "meta": "14 小时前",
-          "score": 463,
-          "titleZh": "本周游戏话题：我喜欢会说话的青蛙",
-          "summary": "本周游戏话题讨论，分享玩家们近期游玩的游戏体验。"
-        },
-        {
-          "title": "《魔兽争霸》影视剧及《光环》电影正式官宣",
-          "url": "https://www.gcores.com/articles/223750",
-          "desc": "Xbox 和 Skydance 于今日宣布了全新的《魔兽争霸》影视剧及《光环》电影企划。据悉，《魔兽争霸》剧集将同时取材于该系列的即时战略游戏和网络角色扮演游戏，而《光环》电影会在 Skydance 由双方团队合作构思。\nKilter Films的乔纳森·诺兰、丽莎·乔伊和 Athena Wickham 将担任《魔兽争霸》剧集的执行制片人，这三人此前也曾出任《辐射》电视改编剧的同一职务。两个项目的导演、编剧、演员阵容和发布时间均有待进一步揭晓。",
-          "source": "机核",
-          "meta": "15 小时前",
-          "score": 454,
-          "titleZh": "《魔兽争霸》影视剧及《光环》电影正式官宣",
-          "summary": "Xbox和Skydance宣布《魔兽争霸》影视剧及《光环》电影项目，详情待定。"
-        },
-        {
-          "title": "不做美少女改做历史名将？和制作组聊聊《卫青传》【视频播客音频版】",
-          "url": "https://www.gcores.com/radios/223703",
-          "desc": "欢迎回到“核电波”！今天我们邀请到了异美工作室的谣和昊宇，跟他们聊聊《海沙风云》、《梦灯花》以及他们的新游戏《卫青传》。  本期主播：Nadya / Ryoma \n本期嘉宾：《卫青传》主策划 谣 \n                  《卫青传》执行制作人 昊宇",
-          "source": "机核",
-          "meta": "20 小时前",
-          "score": 397,
-          "titleZh": "《卫青传》制作组访谈：从美少女到历史名将",
-          "summary": "异美工作室制作人访谈，探讨从美少女游戏到历史名将游戏的转变。"
-        },
-        {
-          "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in t",
-          "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
-          "desc": "Original BioShock co-creator and Judas director Ken Levine has chimed in on the AI debate, explaining that the tech can be useful for bypassing the \"incredibly tedious\" parts of game development, though he seems less enthusiastic about using AI for anything creative. Read more",
-          "source": "Eurogamer",
-          "meta": "28 小时前",
-          "score": 317,
-          "titleZh": "《生化奇兵》创作者认为AI可简化游戏开发步骤，但对创意应用兴趣不大",
-          "summary": "《生化奇兵》创作者Ken Levine讨论AI在游戏开发中的应用，认为AI可简化繁琐步骤，但对创意应用兴趣不大。"
+          "meta": "36 小时前",
+          "score": 244,
+          "titleZh": "《光环》电影及《魔兽》电视剧开发中",
+          "summary": "Xbox与Skydance合作扩展内容"
         }
       ]
     }
