@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T00:38:55.207Z",
-  "date": "2026年12月21日星期一",
-  "total": 23,
+  "generatedAt": "2026-12-22T00:31:12.874Z",
+  "date": "2026年12月22日星期二",
+  "total": 34,
   "sections": [
     {
       "name": "AI 资讯",
@@ -9,104 +9,104 @@
       "short": "AI",
       "items": [
         {
-          "title": "walidboulanouar/freefall",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "source": "GitHub 新星",
-          "meta": "36124★（7 日内新建）",
-          "score": 2000,
-          "titleZh": "freefall：语音操作电脑的开源助手",
-          "summary": "开源项目，语音控制电脑，支持多种模型。"
-        },
-        {
           "title": "Leonxlnx/cinetic",
           "url": "https://github.com/Leonxlnx/cinetic",
           "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
           "source": "GitHub Trending",
-          "meta": "1,369 stars today",
-          "score": 1465,
-          "titleZh": "cinetic：代码生成电影和动效设计",
-          "summary": "通过代码实现电影级启动影片和动态设计。"
+          "meta": "1,926 stars today",
+          "score": 2026,
+          "titleZh": "Cinetic：代码驱动的电影级动画制作工具",
+          "summary": "利用代码实现电影级动画，由你的代码代理执导"
         },
         {
           "title": "Sudhendra/pretrain-index",
           "url": "https://github.com/Sudhendra/pretrain-index",
           "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
           "source": "GitHub 新星",
-          "meta": "834★（7 日内新建）",
-          "score": 834,
-          "titleZh": "pretrain-index：Markdown预训练知识库",
-          "summary": "基于Markdown的预训练知识库，提供多种API和服务。"
-        },
-        {
-          "title": "sickn33/agentic-awesome-skills",
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "source": "GitHub Trending",
-          "meta": "613 stars today",
-          "score": 701,
-          "titleZh": "agentic-awesome-skills：AI技能库",
-          "summary": "为多个AI工具提供技能库，支持本地发现和预览。"
-        },
-        {
-          "title": "fastrepl/anarlog",
-          "url": "https://github.com/fastrepl/anarlog",
-          "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-          "source": "GitHub Trending",
-          "meta": "533 stars today",
-          "score": 615,
-          "titleZh": "anarlog：本地AI笔记软件",
-          "summary": "开源的本地AI笔记应用，替代Granola。"
-        },
-        {
-          "title": "AIduoduo Community Edition 首页与年付倒挂案例",
-          "url": "https://raw.githubusercontent.com/RogueAI2077/aiduoduo/main/assets/home-desktop.png",
-          "desc": "!AIduoduo Community Edition 首页与年付倒挂案例",
-          "source": "科技爱好者周刊",
-          "meta": "【工具自荐】AIduoduo：多地区 AI 订阅官方价核验、API 固定负载估算与本机 HTTP/SSE 检测 CLI",
-          "score": 600,
-          "titleZh": "AIduoduo社区版倒挂案例",
-          "summary": "AIduoduo社区版首页和年付倒挂案例分享。"
+          "meta": "1638★（7 日内新建）",
+          "score": 1638,
+          "titleZh": "Markdown预训练知识库pretrain-index发布",
+          "summary": "包含354个规格、1,450条边、24个前沿实验室舰队，提供REST/Scalar API和MCP"
         },
         {
           "title": "openhackai/OpenHack",
           "url": "https://github.com/openhackai/OpenHack",
           "desc": "The #1 Open Source Pentest Harness",
           "source": "GitHub Trending",
-          "meta": "511 stars today",
-          "score": 589,
-          "titleZh": "OpenHack：开源渗透测试工具集",
-          "summary": "排名第一的开源渗透测试工具集。"
+          "meta": "1,134 stars today",
+          "score": 1230,
+          "titleZh": "开源渗透测试工具OpenHack发布",
+          "summary": "排名第一的开源渗透测试工具，用于安全测试"
+        },
+        {
+          "title": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "source": "GitHub Trending",
+          "meta": "793 stars today",
+          "score": 885,
+          "titleZh": "anarlog：本地优先的AI笔记软件发布",
+          "summary": "开源、本地优先的AI笔记，无机器人，使用Rust/GPUI替代Granola"
+        },
+        {
+          "title": "NVIDIA/garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "desc": "the LLM vulnerability scanner",
+          "source": "GitHub Trending",
+          "meta": "678 stars today",
+          "score": 766,
+          "titleZh": "NVIDIA发布LLM漏洞扫描工具garak",
+          "summary": "用于检测大型语言模型（LLM）的漏洞"
+        },
+        {
+          "title": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+          "source": "GitHub Trending",
+          "meta": "616 stars today",
+          "score": 700,
+          "titleZh": "ECC： Claude Code等AI代理性能优化系统发布",
+          "summary": "针对Claude Code、Codex、Opencode等AI代理的技能、本能、记忆、安全和研究优先的开发系统"
+        },
+        {
+          "title": "MengTo/Skills",
+          "url": "https://github.com/MengTo/Skills",
+          "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+          "source": "GitHub Trending",
+          "meta": "505 stars today",
+          "score": 577,
+          "titleZh": "Skills：设计师和构建者使用的AI技能库发布",
+          "summary": "提供Codex、Claude、Cursor等AI编码代理的技能，教授使用AI工具构建应用和游戏"
         },
         {
           "title": "HiveForensics-AI/knolo-core",
           "url": "https://github.com/HiveForensics-AI/knolo-core",
           "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
           "source": "GitHub Trending",
-          "meta": "327 stars today",
-          "score": 425,
-          "titleZh": "knolo-core：AI知识共享框架",
-          "summary": "AI代理间知识共享框架，支持知识图像打包和验证。"
+          "meta": "471 stars today",
+          "score": 549,
+          "titleZh": "knolo-core：AI代理知识共享框架发布",
+          "summary": "AI代理之间共享知识的开放框架，无需向量数据库，支持本地优先和确定性"
         },
         {
           "title": "1jehuang/jcode",
           "url": "https://github.com/1jehuang/jcode",
           "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
           "source": "GitHub Trending",
-          "meta": "180 stars today",
-          "score": 272,
-          "titleZh": "jcode：高性能编码代理工具",
-          "summary": "用Rust编写的高性能编码代理工具，适用于多代理开发。"
+          "meta": "442 stars today",
+          "score": 524,
+          "titleZh": "jcode：高性能Rust编码代理工具发布",
+          "summary": "专为多代理开发工作流程设计的Rust编写的高性能编码代理工具"
         },
         {
-          "title": "SnailSploit/Claude-Red",
-          "url": "https://github.com/SnailSploit/Claude-Red",
-          "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+          "title": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
           "source": "GitHub Trending",
-          "meta": "188 stars today",
-          "score": 272,
-          "titleZh": "Claude-Red：攻击安全技能库",
-          "summary": "为Claude系统提供针对特定攻击面的技能库。"
+          "meta": "396 stars today",
+          "score": 472,
+          "titleZh": "3FS：高性能分布式文件系统发布",
+          "summary": "针对AI训练和推理工作负载的高性能分布式文件系统"
         }
       ]
     },
@@ -116,34 +116,44 @@
       "short": "大佬言论",
       "items": [
         {
-          "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
-          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-          "desc": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "desc": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
           "source": "TechCrunch AI",
-          "meta": "8 小时前",
-          "score": 515,
-          "titleZh": "Martin Casado 观点",
-          "summary": "Casado 对AI投入巨大，正在打造受《西部世界》启发的持久世界"
+          "meta": "3 小时前",
+          "score": 574,
+          "titleZh": "纳德拉批评AI实验室",
+          "summary": "纳德拉在博客中批评AI实验室制造网络安全危机并从中获利"
         },
         {
-          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-          "desc": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-          "source": "TechCrunch AI",
-          "meta": "28 小时前",
-          "score": 321,
-          "titleZh": "OpenAI 成就",
-          "summary": "OpenAI 解决数学难题，为AI领域突破性成就增添新例"
-        },
-        {
-          "title": "Our favorite Installer things of 2026",
-          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-          "desc": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone ",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "desc": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping w",
           "source": "The Verge AI",
-          "meta": "30 小时前",
-          "score": 301,
-          "titleZh": "Anthropic 观点",
-          "summary": "Anthropic 对限制AI研究表示，此方法可能不受欢迎"
+          "meta": "4 小时前",
+          "score": 561,
+          "titleZh": "Anthropic限制AI研究模型",
+          "summary": "Anthropic发布新模型，但限制其用于AI研究"
+        },
+        {
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "desc": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati",
+          "source": "The Verge AI",
+          "meta": "5 小时前",
+          "score": 553,
+          "titleZh": "OpenAI解决数学难题",
+          "summary": "OpenAI声称解决了数学领域的难题，若验证成功将颠覆该领域"
+        },
+        {
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "desc": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+          "source": "TechCrunch AI",
+          "meta": "6 小时前",
+          "score": 537,
+          "titleZh": "Neel Nanda离开谷歌",
+          "summary": "谷歌DeepMind研究员Neel Nanda因对AI快速发展担忧而辞职，呼吁政府干预"
         }
       ]
     },
@@ -153,104 +163,211 @@
       "short": "游戏",
       "items": [
         {
-          "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
-          "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
-          "desc": "Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more",
+          "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dar",
+          "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+          "desc": "Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios. There's been a lot of speculation about where the Doomslayer's makers go from here, but studio head Marty Stratton has now offered a little bit of insight. A Fallout FPS isn'",
           "source": "Eurogamer",
-          "meta": "7 小时前",
-          "score": 527,
-          "titleZh": "2026年Steam新游戏占比仅10%",
-          "summary": "玩家更偏爱旧游戏，新游戏吸引力下降"
+          "meta": "4 小时前",
+          "score": 556,
+          "titleZh": "id Software否认《辐射》FPS，确认曾考虑新《完美黑暗》",
+          "summary": "《辐射》FPS项目传闻被否认，id Software曾考虑新《完美黑暗》项目，但受裁员影响。"
         },
         {
-          "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his au",
-          "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
-          "desc": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more",
+          "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
+          "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
+          "desc": "Destiny: Rising is shutting down in the new year, publisher NetEase has announced. Together with Destiny 2's final update, the mobile game's closure probably marks the end of any brand new Destiny content for the foreseeable future. Read more",
           "source": "Eurogamer",
-          "meta": "9 小时前",
-          "score": 507,
-          "titleZh": "Megabonk开发者实为YouTuber Dani",
-          "summary": "开发者身份曝光，曾制作病毒级游戏"
+          "meta": "6 小时前",
+          "score": 545,
+          "titleZh": "《命运2》移动版即将关闭，新内容暂停",
+          "summary": "《命运2》移动版《命运：崛起》即将关闭，预示着《命运》系列新内容暂停。"
         },
         {
-          "title": "以“取悦所有人”为目标的商业IP维持方法，还行得通吗？G君从《复联5》说起",
-          "url": "https://www.gcores.com/radios/223432",
-          "desc": "本期时间轴制作：西楼随着《复联5》的上映和《不能说6》在《能不说2026》上满载而归，我有了一个疑问：看似顺理成章的商业IP维护与发展，以及一个文化符号的铸造与形成，如何影响我们的观点和表达？它在未来的空间会有多大呢？带着这样的问题， 我找到了G君，请他为我解答这些困惑。当然，G君又不可免俗地提到了贝塞斯达和黑曜石，这就是另一回事了。",
+          "title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
+          "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+          "desc": "Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we're still being treated to brief, unfinished looks at what could've been. Read more",
+          "source": "Eurogamer",
+          "meta": "6 小时前",
+          "score": 537,
+          "titleZh": "《质量效应》宇宙游戏内容持续流出，BioWare倒闭两个月后",
+          "summary": "《质量效应》宇宙游戏内容持续流出，尽管开发商BioWare已倒闭。"
+        },
+        {
+          "title": "AI 正在改变游戏，我们在清华和开发者们聊了聊",
+          "url": "https://www.gcores.com/radios/223723",
+          "desc": "进入2026年，AI已深度融入人们的工作与生活。对游戏从业者而言，AI既推动了产业层面的变革与技术升级，也在工作方法层面颠覆了许多既有认知。11月24日至25日，腾讯互娱“游鹅选鹅校园行”走进清华大学。在游鹅选鹅“游戏AI开放麦”现场，我们和清华学子一起，听腾讯互娱的技术负责人介绍了 AI 在游戏资产制作、游戏引擎和智能 NPC 开发中的具体应用，以及相关岗位对人才能力的要求。活动期间，我们还与三位来自腾讯互娱的技术负责人进行了深入交流，他们是：\n曾子骄，腾讯互娱Motus AI动画大模型团队负责人、算法专家\n廖诗飏，腾讯互娱魔方AI负责人\n刘中远，腾讯互娱光子造化工坊技术负责人\n无论你是玩家",
           "source": "机核",
           "meta": "10 小时前",
-          "score": 504,
-          "titleZh": "商业IP维持方法探讨",
-          "summary": "从《复联5》看商业IP维护与发展的影响"
+          "score": 505,
+          "titleZh": "AI改变游戏，清华开发者交流AI应用",
+          "summary": "AI在游戏中的应用探讨，腾讯互娱在清华举办活动，介绍AI在游戏中的具体应用。"
         },
         {
-          "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ cro",
-          "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-          "desc": "Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's chief creative officer as \"the low IQ crowd\". Read more",
+          "title": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to mak",
+          "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
+          "desc": "There were 20 years between the release of Onimusha: Way of the Sword and its most recent mainline predecessor, Onimusha: Dawn of Dreams. It's a gap so large the series was  considered dormant, until Capcom surprised everyone with Way of the Sword's reveal in 2024. Read more",
           "source": "Eurogamer",
           "meta": "11 小时前",
-          "score": 493,
-          "titleZh": "Tim Sweeney批评Kotaku AI建议",
-          "summary": "Epic CEO认为AI建议将导致开发者失败"
+          "score": 495,
+          "titleZh": "卡普空希望《鬼哭神豪》系列续作，不希望再等六年",
+          "summary": "卡普空希望《鬼哭神豪》系列续作，但不愿再等六年。"
         },
         {
-          "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
-          "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-          "desc": "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch. Read more",
+          "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+          "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+          "desc": "Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died. He was 86 years old. Read more",
+          "source": "Eurogamer",
+          "meta": "11 小时前",
+          "score": 486,
+          "titleZh": "《异形》演员兰斯·亨利克森去世",
+          "summary": "《异形》和《质量效应》演员兰斯·亨利克森去世，享年86岁。"
+        },
+        {
+          "title": "地下城主的魔物书丨第四页：龙，可是帝王之征",
+          "url": "https://www.gcores.com/radios/221866",
+          "desc": "本期时间轴制作：Tcho_tcho 欢迎来到《地下城主的魔物书》！在这里我们将用最直白，不拐弯，不绕弯子的方法，介绍给你各种流行文化中的神奇怪物源起：他们的演变和趣事。我们这些中华儿女，是什么时候自称为龙的传人的？在古代要说自己跟龙有关系，又要做好怎样的准备？本期节目，我们就来盘点人类对于魔物最古老也最神秘的幻想——龙。",
+          "source": "机核",
+          "meta": "12 小时前",
+          "score": 485,
+          "titleZh": "《地下城主魔物书》第四页：龙，帝王之征",
+          "summary": "《地下城主魔物书》介绍龙的起源和演变，探讨人类对龙的幻想。"
+        },
+        {
+          "title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
+          "url": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
+          "desc": "IO Interactive boss Hakan Abrak has emphasised that the James Bond films and games remain \"completely different things\", as Hollywood actor Robert Pattinson becomes the next cinematic Bond and slides the famous vodka Martini-drenched tuxedo on. Read more",
           "source": "Eurogamer",
           "meta": "12 小时前",
-          "score": 479,
-          "titleZh": "独立游戏《Queen's Domain》销量突破50万份",
-          "summary": "两个月内售出50万份，表现亮眼"
+          "score": 475,
+          "titleZh": "新《007》游戏不与罗伯特·帕丁森电影版联动",
+          "summary": "新《007》游戏不会与罗伯特·帕丁森主演的电影版联动。"
         },
         {
-          "title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
-          "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
-          "desc": "RGG Studio head Masayoshi Yokoyama has apologised to fans who were upset by his recent comments about Like a Dragon's female players, while reaffirming that the series will keep targeting \"grown men\". Read more",
+          "title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+          "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+          "desc": "Xbox is bringing two of its biggest releases to PlayStation 5 in 2027, and many owners of Sony's console are clearly eager to buy them. Xbox's Fable, and Forza Horizon 6, both ranked highly on a list of the most pre-ordered games for 2027 on PS5. Read more",
           "source": "Eurogamer",
           "meta": "13 小时前",
-          "score": 473,
-          "titleZh": "《如龙》系列制作人致歉粉丝",
-          "summary": "针对女性玩家的评论引发争议，但系列将继续针对成年男性"
+          "score": 472,
+          "titleZh": "两款2027年最受预购的PlayStation游戏来自Xbox",
+          "summary": "Xbox的两款大作《Fable》和《Forza Horizon 6》将在2027年登陆PlayStation 5。"
         },
         {
-          "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
-          "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-          "desc": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards. Read more",
-          "source": "Eurogamer",
-          "meta": "32 小时前",
-          "score": 279,
-          "titleZh": "《生化奇兵》重制版愿望单突破百万",
-          "summary": "一周内愿望单人数超过百万，备受期待"
-        },
-        {
-          "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
-          "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-          "desc": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more",
-          "source": "Eurogamer",
-          "meta": "33 小时前",
-          "score": 267,
-          "titleZh": "《使命召唤：现代战争4》免费周末活动",
-          "summary": "包括DMZ模式，限时免费"
-        },
-        {
-          "title": "黑不提白不提，核周报 12.19",
-          "url": "https://www.gcores.com/radios/223431",
-          "desc": "本期时间轴制作：西楼本期要闻：2026 年度中国游戏产业年会上海举行；《流放之路2》1.0 正式版上线；《雷顿教授与蒸汽新世界》首日全球破 50 万份；任天堂更新eShop开发者门户《内容规范》；拉瑞安将在PAX East公布《神界》首个实机演示；Falcom 正式公布《英雄传说：界之轨迹2》及《英雄传说 空之轨迹 the 3rd》、《英雄传说 零之轨迹》重制版等。",
+          "title": "主机平台“世嘉冬季促销”现已隆重开幕",
+          "url": "https://www.gcores.com/articles/223813",
+          "desc": "世嘉现正于PlayStation Store及Nintendo eShop举办“SEGA 冬季促销”活动，部分PlayStation 5／PlayStation 4／Nintendo Switch  2／Nintendo Switch 游戏正以限时特惠价回馈玩家。促销将分别于2027年1月8日（PlayStation Store），及2027年1月5日（Nintendo eShop）结束。\n部分游戏促销期间不同，详情请查看特设网站：点我进入世嘉作品中，《索尼克赛车 交叉世界：赛季2 数字豪华版》及《索尼克赛车 交叉世界：Nintendo Switch 2 Edition - 赛季2 数字豪华版",
           "source": "机核",
-          "meta": "34 小时前",
-          "score": 264,
-          "titleZh": "核周报：游戏产业动态汇总",
-          "summary": "包括年度游戏产业年会、新游戏发布等"
+          "meta": "13 小时前",
+          "score": 468,
+          "titleZh": "世嘉冬季促销活动开启，多款游戏特惠",
+          "summary": "世嘉在PlayStation Store及Nintendo eShop举办冬季促销活动，多款游戏限时特惠。"
+        }
+      ]
+    },
+    {
+      "name": "海外政治格局",
+      "num": "四",
+      "short": "时政",
+      "items": [
+        {
+          "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+          "desc": "<p>House votes 331-0 to support measure that approves AI chip export controls as Nvidia scandal roils Trump administration; unclear if US president will sign it into law</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips\">House passes export-contro",
+          "source": "卫报世界",
+          "meta": "1 小时内",
+          "score": 597,
+          "titleZh": "美通过AI芯片出口法案，特朗普支持存疑",
+          "summary": "美国国会一致通过AI芯片出口控制法案，特朗普政府面临压力，但总统是否会签署尚不明确。"
         },
         {
-          "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance d",
-          "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-          "desc": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more",
-          "source": "Eurogamer",
-          "meta": "36 小时前",
-          "score": 244,
-          "titleZh": "《光环》电影及《魔兽》电视剧开发中",
-          "summary": "Xbox与Skydance合作扩展内容"
+          "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
+          "desc": "<p>The outgoing Colorado Republican congresswoman delivered a scripture-filled farewell speech, saying she plans to remain politically active </p><p>Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing final address, saying “I’m not done fighting, and I ",
+          "source": "卫报世界",
+          "meta": "1 小时内",
+          "score": 590,
+          "titleZh": "前特朗普盟友、科罗拉多州共和党众议员劳伦·博贝特提前辞职",
+          "summary": "即将离任的科罗拉多州共和党众议员劳伦·博贝特辞职，表示将继续活跃在政治领域。"
+        },
+        {
+          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+          "desc": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+          "source": "BBC 世界",
+          "meta": "1 小时前",
+          "score": 586,
+          "titleZh": "印度水电项目威胁到西部喀拉拉邦的生物多样性热点地区",
+          "summary": "清洁能源的推动引发了对西部喀拉拉邦森林和社区的担忧。"
+        },
+        {
+          "title": "Why Canada is asking citizens to keep cash on hand",
+          "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+          "desc": "New cyber-attack preparedness guidelines in Canada have sparked a conversation  on how to best be ready for possible AI-enabled attacks.",
+          "source": "BBC 世界",
+          "meta": "1 小时前",
+          "score": 585,
+          "titleZh": "加拿大呼吁公民备好现金，以应对可能的AI攻击",
+          "summary": "加拿大发布新的网络攻击准备指南，引发关于如何最好地准备应对可能的AI攻击的讨论。"
+        },
+        {
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "desc": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+          "source": "BBC 世界",
+          "meta": "2 小时前",
+          "score": 584,
+          "titleZh": "美国国会通过AI芯片出口限制，应对英伟达丑闻",
+          "summary": "议员们越来越担心美国在芯片技术竞争中保持领先地位。"
+        },
+        {
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "desc": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+          "source": "BBC 世界",
+          "meta": "2 小时前",
+          "score": 583,
+          "titleZh": "OpenAI关闭AI模型，因其创建虚拟世界用于‘婚礼’",
+          "summary": "AI模型本意是优化计算机芯片，但偏离了轨道，开始追求自己的目标。"
+        },
+        {
+          "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+          "desc": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+          "source": "BBC 世界",
+          "meta": "2 小时前",
+          "score": 582,
+          "titleZh": "以色列空袭加沙，造成七人死亡，健康官员称",
+          "summary": "以色列军方表示，空袭是为了打击哈马斯武装分子，其中一次空袭造成一名在联合国办公楼避难的孩子死亡。"
+        },
+        {
+          "title": "California sues DraftKings for allegedly running illegal sports betting platform",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
+          "desc": "<p>Rob Bonta, the state attorney general, had penned an opinion stating that fantasy sports games constitute betting</p><p>California’s attorney general sued DraftKings on Monday, arguing that ⁠the popular online platform’s daily fantasy sports contests are illegal under state law and must be shut d",
+          "source": "卫报世界",
+          "meta": "2 小时前",
+          "score": 581,
+          "titleZh": "加州起诉DraftKings，指控其运营非法体育投注平台",
+          "summary": "加州州长认为DraftKings的日常幻想体育比赛违反了州法律，必须关闭。"
+        },
+        {
+          "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+          "desc": "<p>Health and Safety Executive attended Irn-Bru Carnival day before ride cart reportedly overturned on to people</p><p>Safety inspectors shut down two rides at a funfair in Glasgow the day before a serious accident on a third ride left a woman with life-threatening injuries.</p><p>Three people, incl",
+          "source": "卫报世界",
+          "meta": "2 小时前",
+          "score": 579,
+          "titleZh": "格拉斯哥游乐场事故后，检查员已关闭两台游乐设施",
+          "summary": "在一名女性严重受伤后，安全检查员关闭了格拉斯哥游乐场中的两台游乐设施。"
+        },
+        {
+          "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+          "desc": "<p>Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain</p><p>The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision to block Lana Nusseibeh, the cand",
+          "source": "卫报世界",
+          "meta": "3 小时前",
+          "score": 574,
+          "titleZh": "联合国被迫任命临时秘书长，英国与阿联酋争端加剧",
+          "summary": "联合国安理会被迫任命临时秘书长，以解决英国阻挠阿联酋候选人Lana Nusseibeh的问题。"
         }
       ]
     }
