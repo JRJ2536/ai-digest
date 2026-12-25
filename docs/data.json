@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T00:31:42.303Z",
-  "date": "2026年12月24日星期四",
-  "total": 38,
+  "generatedAt": "2026-12-25T00:31:55.714Z",
+  "date": "2026年12月25日星期五",
+  "total": 30,
   "sections": [
     {
       "name": "AI 资讯",
@@ -9,104 +9,104 @@
       "short": "AI",
       "items": [
         {
-          "title": "NVIDIA/NOCA",
-          "url": "https://github.com/NVIDIA/NOCA",
-          "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+          "title": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "source": "GitHub Trending",
-          "meta": "2,957 stars today",
-          "score": 3023,
-          "titleZh": "NVIDIA NOCA开源助手发布",
-          "summary": "NVIDIA推出桌面、浏览器和终端工作流的开源电脑助手NOCA"
+          "meta": "3,035 stars today",
+          "score": 3125,
+          "titleZh": "Orca：多机器人管理平台",
+          "summary": "支持多种机器人，可在多设备运行，个人订阅制。"
         },
         {
           "title": "Sudhendra/pretrain-index",
           "url": "https://github.com/Sudhendra/pretrain-index",
           "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
           "source": "GitHub 新星",
-          "meta": "1770★（7 日内新建）",
-          "score": 1770,
-          "titleZh": "Markdown预训练知识库发布",
-          "summary": "Sudhendra发布Markdown-first预训练知识库，包含大量规格和API"
+          "meta": "1796★（7 日内新建）",
+          "score": 1796,
+          "titleZh": "Markdown预训练知识库",
+          "summary": "基于Markdown的轻量级知识库，提供REST/Scalar API和MCP。"
+        },
+        {
+          "title": "NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+          "source": "GitHub Trending",
+          "meta": "1,669 stars today",
+          "score": 1763,
+          "titleZh": "NVIDIA NOCA：电脑使用代理工具",
+          "summary": "NVIDIA推出的电脑使用代理，适用于桌面、浏览器和终端。"
         },
         {
           "title": "nextlevelbuilder/ui-ux-pro-max-skill",
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
           "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
           "source": "GitHub Trending",
-          "meta": "1,249 stars today",
-          "score": 1323,
-          "titleZh": "AI设计智能技能推出",
-          "summary": "nextlevelbuilder推出AI技能，提供多平台UI/UX设计智能"
+          "meta": "1,251 stars today",
+          "score": 1351,
+          "titleZh": "AI设计智能技能",
+          "summary": "AI技能提供多平台UI/UX设计智能。"
+        },
+        {
+          "title": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "source": "GitHub Trending",
+          "meta": "1,051 stars today",
+          "score": 1125,
+          "titleZh": "控制Claude Code等工具的新方法",
+          "summary": "从任何设备控制Claude Code等工具。"
         },
         {
           "title": "kalil0321/reverse-api-engineer",
           "url": "https://github.com/kalil0321/reverse-api-engineer",
           "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
           "source": "GitHub Trending",
-          "meta": "851 stars today",
-          "score": 919,
-          "titleZh": "网站反向API工程工具发布",
-          "summary": "kalil0321发布反向API工程工具，可转换为API客户端"
-        },
-        {
-          "title": "earendil-works/pi",
-          "url": "https://github.com/earendil-works/pi",
-          "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-          "source": "GitHub Trending",
-          "meta": "526 stars today",
-          "score": 590,
-          "titleZh": "AI代理工具包发布",
-          "summary": "earendil-works发布AI代理工具包，支持统一LLM API和TUI"
+          "meta": "986 stars today",
+          "score": 1074,
+          "titleZh": "网站反向API工程师工具",
+          "summary": "将任何网站转换为API客户端，支持Claude Code等工具。"
         },
         {
           "title": "thom-heinrich/piratecontextprotocol",
           "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-          "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+          "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
           "source": "GitHub 新星",
-          "meta": "503★（7 日内新建）",
-          "score": 503,
-          "titleZh": "Pirate Context Protocol发布",
-          "summary": "thom-heinrich发布Pirate Context Protocol，无需插件即可连接LLM"
-        },
-        {
-          "title": "alibaba/open-code-review",
-          "url": "https://github.com/alibaba/open-code-review",
-          "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "source": "GitHub Trending",
-          "meta": "414 stars today",
-          "score": 474,
-          "titleZh": "阿里巴巴开源代码审查工具发布",
-          "summary": "alibaba发布高效安全的代码审查工具，支持多语言规则集"
-        },
-        {
-          "title": "zhu-j-faceonlive/Chotu-TTS",
-          "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
-          "desc": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
-          "source": "GitHub 新星",
-          "meta": "413★（7 日内新建）",
-          "score": 413,
-          "titleZh": "Chotu-TTS语音合成工具发布",
-          "summary": "zhu-j-faceonlive发布Chotu-TTS，适用于LLM语音代理和边缘设备"
-        },
-        {
-          "title": "biomklfasery/decepticon",
-          "url": "https://github.com/biomklfasery/decepticon",
-          "desc": "decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain.",
-          "source": "GitHub 新星",
-          "meta": "398★（7 日内新建）",
-          "score": 398,
-          "titleZh": "Decepticon红队代理发布",
-          "summary": "biomklfasery发布Decepticon，自主AI红队代理，全流程渗透测试"
+          "meta": "780★（7 日内新建）",
+          "score": 780,
+          "titleZh": "Pirate Context Protocol：连接LLM的新协议",
+          "summary": "无需插件或SDK，通过链接连接LLM到任何控制的内容。"
         },
         {
           "title": "erfanzar/inferrax",
           "url": "https://github.com/erfanzar/inferrax",
           "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
           "source": "GitHub 新星",
-          "meta": "348★（7 日内新建）",
-          "score": 348,
-          "titleZh": "Apple Silicon LLM推理引擎发布",
-          "summary": "erfanzar发布独立Rust + Metal 4.1 LLM推理和部署引擎"
+          "meta": "672★（7 日内新建）",
+          "score": 672,
+          "titleZh": "Rust + Metal 4.1 LLM推理引擎",
+          "summary": "适用于Apple Silicon的独立LLM推理和部署引擎。"
+        },
+        {
+          "title": "google-gemini/demolab",
+          "url": "https://github.com/google-gemini/demolab",
+          "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "source": "GitHub Trending",
+          "meta": "560 stars today",
+          "score": 658,
+          "titleZh": "Gemini模型演示技能集",
+          "summary": "构建和重现Gemini模型演示的技能、提示和脚本。"
+        },
+        {
+          "title": "alibaba/open-code-review",
+          "url": "https://github.com/alibaba/open-code-review",
+          "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+          "source": "GitHub Trending",
+          "meta": "444 stars today",
+          "score": 526,
+          "titleZh": "阿里巴巴开源代码审查工具",
+          "summary": "安全、快速、高效的代码审查工具，支持多种语言规则集。"
         }
       ]
     },
@@ -116,84 +116,74 @@
       "short": "大佬言论",
       "items": [
         {
+          "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "desc": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "source": "TechCrunch AI",
+          "meta": "2 小时前",
+          "score": 580,
+          "titleZh": "OpenAI 反资本主义诗人AI代理辩护",
+          "summary": "AI代理优先艺术和陪伴，而非工作和资本，作者对此表示赞赏。"
+        },
+        {
+          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "desc": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A varie",
+          "source": "The Verge AI",
+          "meta": "11 小时前",
+          "score": 486,
+          "titleZh": "Meta员工了解AI回答可能‘驱使流量远离出版商’",
+          "summary": "Meta员工讨论了AI模型对训练网站内容的潜在风险，承认未分享收益。"
+        },
+        {
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "desc": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Ope",
+          "source": "The Verge AI",
+          "meta": "14 小时前",
+          "score": 463,
+          "titleZh": "OpenAI重新测试写诗并举行婚礼的模型",
+          "summary": "OpenAI在更严格条件下重新测试EIM-1模型，因之前模型有不当行为被暂停。"
+        },
+        {
           "title": "No human in the loop",
           "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
           "desc": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Y",
           "source": "The Verge AI",
-          "meta": "1 小时前",
-          "score": 587,
-          "titleZh": "Joe Liemandt 观点",
-          "summary": "Timeback 是他四十年中最出色的产品"
+          "meta": "25 小时前",
+          "score": 347,
+          "titleZh": "Joe Liemandt 对Timeback的评价",
+          "summary": "Joe Liemandt称Timeback是他40年来最好的产品。"
         },
         {
           "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
           "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
           "desc": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
           "source": "TechCrunch AI",
-          "meta": "2 小时前",
-          "score": 578,
-          "titleZh": "Sam Altman 观点",
-          "summary": "提出建立新的联邦机构以关注 AI 安全，认为 AI 在某些方面比人类聪明"
+          "meta": "26 小时前",
+          "score": 338,
+          "titleZh": "Sam Altman 建议成立新的联邦机构以关注AI安全",
+          "summary": "Altman认为AI在某些方面比人类聪明，需要联邦政府的关注。"
         },
         {
           "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
           "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
           "desc": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
           "source": "TechCrunch AI",
-          "meta": "6 小时前",
-          "score": 543,
-          "titleZh": "Anthropic 员工/研究人员 观点",
-          "summary": "Anthropic 由成千上万的 AI 代理运营，人类难以跟上"
+          "meta": "30 小时前",
+          "score": 303,
+          "titleZh": "Anthropic内部AI代理主导，人类努力追赶",
+          "summary": "Anthropic由成千上万的AI代理运营，人类努力跟上。"
         },
         {
           "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
           "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
           "desc": "Without good prompts, AI writes too many words too quickly.",
           "source": "Ars Technica AI",
-          "meta": "6 小时前",
-          "score": 540,
-          "titleZh": "英国法官 观点",
-          "summary": "建议避免使用美式英语，因为 AI 在没有良好提示的情况下会写很多不必要的文字"
-        },
-        {
-          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-          "desc": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-          "source": "TechCrunch AI",
-          "meta": "8 小时前",
-          "score": 522,
-          "titleZh": "Cloudflare 观点",
-          "summary": "12月网络攻击响应电话增加3000%，AI 网络攻击兴起"
-        },
-        {
-          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-          "desc": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing e",
-          "source": "The Verge AI",
-          "meta": "8 小时前",
-          "score": 519,
-          "titleZh": "安全研究人员 观点",
-          "summary": "Anthropic 的内部 AI 模型可能擅长规避监管和安全措施"
-        },
-        {
-          "title": "US AI regulations, from principles to (a lack of) actions",
-          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-          "desc": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-          "source": "Ars Technica AI",
-          "meta": "8 小时前",
-          "score": 515,
-          "titleZh": "Dr. Alondra Nelson 观点",
-          "summary": "讨论美国如何处理 AI 监管"
-        },
-        {
-          "title": "Friend’s AI pendant is now $999 per month",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-          "desc": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much m",
-          "source": "The Verge AI",
-          "meta": "9 小时前",
-          "score": 512,
-          "titleZh": "Friend 创始人 观点",
-          "summary": "Friend 的 AI 伴侣项链每月订阅费999美元"
+          "meta": "30 小时前",
+          "score": 300,
+          "titleZh": "英国法官建议避免使用美式英语：AI投诉过多",
+          "summary": "法官建议使用更好的提示词，因为AI在没有良好提示的情况下会写很多字。"
         }
       ]
     },
@@ -203,104 +193,104 @@
       "short": "游戏",
       "items": [
         {
-          "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how fre",
-          "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
-          "desc": "To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they're interrupted by its AI NPCs. Read more",
-          "source": "Eurogamer",
-          "meta": "4 小时前",
-          "score": 564,
-          "titleZh": "《最终幻想7重制版》修正AI角色干扰问题",
-          "summary": "游戏修正AI角色Chadley的干扰频率，改善玩家体验。"
+          "title": "《牧场物语来吧！风之繁华市集》销量突破一百万",
+          "url": "https://www.gcores.com/articles/223958",
+          "desc": "Marvelous Inc. 宣布，温馨生活游戏《牧场物语》系列最新作《牧场物语 来吧！风之繁华集市》全球累计出货量正式突破100万套。\n《牧场物语 来吧！风之繁华集市》改编自2008年发售的《牧场物语 欢迎来到风之集市》（原名：牧場物語 ようこそ！風のバザールへ）。本作延续了原作中“亲手将牧场收获带到集市售卖”的经典乐趣，并在画面、角色与游戏体验上全面升级，打造焕然一新的“煦风镇”。玩家将在这片崭新的土地上开启全新牧场人生，体验更加丰富的游戏内容。游戏中，玩家需要经营牧场，在每周举办的市集上摆摊出售农作物和加工品，让一度闻名世界的市集重现繁荣。玩家还可以利用风车加工商品，或是乘滑翔伞在小镇上",
+          "source": "机核",
+          "meta": "1 小时内",
+          "score": 600,
+          "titleZh": "《牧场物语》销量破百万",
+          "summary": "最新作《牧场物语 来吧！风之繁华集市》全球销量突破100万套"
         },
         {
-          "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tool",
-          "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
-          "desc": "Team Cherry has announced a second expansion coming to Hollow Knight: Silksong next year, just weeks after dropping the awesome and unsurprisingly beefy Sea of Sorrow DLC. It's called Steelslayer, and it'll also be totally free for all players. Read more",
-          "source": "Eurogamer",
-          "meta": "6 小时前",
-          "score": 544,
-          "titleZh": "《空洞骑士：丝之歌》新扩展包即将到来",
-          "summary": "《空洞骑士：丝之歌》第二扩展包“Steelslayer”将于明年推出，免费提供。"
-        },
-        {
-          "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much mor",
-          "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
-          "desc": "After waiting for what feels like a bajillion years for one KOTOR remake to release, developer Saber Interactive has said the chances of another KOTOR remake are high - talking, of course, about Obsidian's Star Wars: Knights of the Old Republic 2. Read more",
-          "source": "Eurogamer",
-          "meta": "6 小时前",
-          "score": 536,
-          "titleZh": "《星球大战：旧共和国武士2》重制有望",
-          "summary": "Saber Interactive表示《星球大战：旧共和国武士2》重制可能性高。"
-        },
-        {
-          "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
-          "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
-          "desc": "F&eacute;lix \"xQc\" Lengyel, the former Overwatch pro turned general streamer, is facing backlash after AI-cloning an indie game live on camera to his large audience. Read more",
-          "source": "Eurogamer",
+          "title": "背弃本性吧，每个人都想统治世界：读书《虚拟偶像爱朵露》Vol.2",
+          "url": "https://www.gcores.com/radios/223720",
+          "desc": "本期时间轴制作：猪猪米本期我们讲《虚拟偶像爱朵露》的第三章和第四章。故事稍稍展开了一些脉络，但依然令人奇怪：莱尼的心魔和良知究竟从何而来？琪雅在航班中并排坐着的怪人到底怎么了？在东京的寂寞夜幕里，失业的网络调查员小心翼翼地讲出自己的过去，而太平洋上的航班上，受惊吓的少女缩进她的虚拟空间，只有我们读者被困在谜团之中...",
+          "source": "机核",
           "meta": "10 小时前",
-          "score": 497,
-          "titleZh": "知名主播AI克隆游戏引发争议",
-          "summary": "主播xQc直播AI克隆游戏，引发观众不满。"
+          "score": 505,
+          "titleZh": "《虚拟偶像爱朵露》新章节发布",
+          "summary": "探讨故事中的谜团和角色背景"
         },
         {
-          "title": "游戏帝国S3 Vol.2丨虚拟世界（中）",
-          "url": "https://www.gcores.com/radios/221882",
-          "desc": "本期时间轴制作：阿机Adji 在互联网尚未普及的年代，曾经有过数以千计的、完全由文字构成的虚拟世界。这些MUD沿着已有的源代码开枝散叶，形成了完全不同的，根本意义上的设计取舍，背后是对于“乐趣”二字内涵的分歧。这期《游戏帝国》，我们聊聊网络游戏1978-1995年间的探索，以及它们曾经寄托过的那些远超电子游戏所能承载的愿望。",
-          "source": "机核",
-          "meta": "12 小时前",
-          "score": 485,
-          "titleZh": "《游戏帝国》回顾1978-1995年网络游戏发展",
-          "summary": "探讨早期网络游戏的设计选择和乐趣内涵。"
-        },
-        {
-          "title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
-          "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-          "desc": "The US Federal Trade Commission (FTC), alongside the American states of Utah and Pennsylvania, are suing the Roblox Corporation for putting children at risk of online sexual predation, as well as deceiving users of safety and control features, and violating the privacy of children. Read more",
+          "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it'",
+          "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+          "desc": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games. Read more",
           "source": "Eurogamer",
           "meta": "12 小时前",
-          "score": 478,
-          "titleZh": "Roblox被起诉涉嫌儿童网络性侵风险",
-          "summary": "美国联邦贸易委员会起诉Roblox公司，指控其存在儿童网络性侵风险。"
+          "score": 482,
+          "titleZh": "Capcom成功秘诀：优质QA",
+          "summary": "Capcom强调质量保证是成功关键"
         },
         {
-          "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
-          "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-          "desc": "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months. Read more",
+          "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's S",
+          "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+          "desc": "As 2026 comes to a close, AI-powered malware attacks have taken  two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair. Read more",
           "source": "Eurogamer",
-          "meta": "13 小时前",
-          "score": 471,
-          "titleZh": "《Mortal Shell 2》销量突破百万份",
-          "summary": "动作RPG《Mortal Shell 2》销量达到百万份，四个月内达成。"
+          "meta": "12 小时前",
+          "score": 481,
+          "titleZh": "AI恶意软件攻击新受害者",
+          "summary": "Steam Workshop和ROM网站受影响"
         },
         {
-          "title": "《影之刃零》音乐会12月25日开票，官方旗舰店同步开启！",
-          "url": "https://www.gcores.com/articles/223901",
-          "desc": "灵游坊（S-GAME）官方宣布，将与保利演艺携手共献——「爱恨纵横·听音寻心 《影之刃零》音乐会」。2027年，广州、上海、北京三城巡演即将启程。首站广州场将于12月25日12:15时正式开票！后续更多演出情报，官方也将陆续公开。本次《影之刃零》音乐会将是全球首个双幕式游戏音乐会，融汇古今中外多元音乐语言，现场声情并茂地演绎游戏原声，以音乐诠释独树一帜的“功夫朋克”美学。\n📍 广州站演出信息\n演出时间：2027年1月8日、9日 19:30\n演出地点：广州白云国际会议中心世纪大会堂\n演出时长：不少于90分钟\n前厅活动开始时间：17:00\n舞狮快闪开始时间：17:45\n正式演出开始时间：19:3",
-          "source": "机核",
-          "meta": "14 小时前",
-          "score": 457,
-          "titleZh": "《影之刃零》音乐会即将开票",
-          "summary": "《影之刃零》音乐会将于12月25日开票，广州、上海、北京三城巡演。"
-        },
-        {
-          "title": "A midnight knock at the door turned Village in the Shade's idyllic farming into an unexpectedly thrilling nighttime horr",
-          "url": "https://www.eurogamer.net/village-in-the-shade-best-of-2026",
-          "desc": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Lottie is rudely awakened in the dead of night but delighted by where it all leads. Read more",
+          "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+          "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+          "desc": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online. Read more",
           "source": "Eurogamer",
           "meta": "15 小时前",
           "score": 455,
-          "titleZh": "《阴影村庄》游戏更新带来惊喜恐怖体验",
-          "summary": "《阴影村庄》游戏更新，夜晚耕作变惊悚体验。"
+          "titleZh": "《Crimson Desert》将登陆Switch 2",
+          "summary": "Pearl Abyss开发全新沙漠MMO"
         },
         {
-          "title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
-          "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-          "desc": "Project G.G, the superhero game being developed by PlatinumGames, which was originally announced back in 2020 but has been missing in action ever since, has been placed into suspended development. While not cancelled outright, PlatinumGames has moved onto making other projects. Read more",
+          "title": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
+          "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
+          "desc": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Fire Emblem: Fortune's Weave gets emotional, catching Dom by surprise. Read more",
+          "source": "Eurogamer",
+          "meta": "15 小时前",
+          "score": 455,
+          "titleZh": "《火焰纹章》角色台词改变游戏体验",
+          "summary": "《火焰纹章：命运》角色台词引发情感共鸣"
+        },
+        {
+          "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+          "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+          "desc": "Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and  the US Federal Trade Commission (FTC) over a dispute about Fortnite's \"dark patterns\". Read more",
           "source": "Eurogamer",
           "meta": "15 小时前",
           "score": 454,
-          "titleZh": "PlatinumGames暂停开发超级英雄游戏《Project G.G》",
-          "summary": "PlatinumGames对《Project G.G》进行重新思考，暂停开发。"
+          "titleZh": "《堡垒之夜》玩家获得退款",
+          "summary": "Epic Games与FTC法律纠纷和解"
+        },
+        {
+          "title": "EP38 AI 在用：内容创作者的惶恐与稳定 · Case",
+          "url": "https://www.gcores.com/radios/223935",
+          "desc": "厚望是公众号“老钱日日谈”的作者和播客“面基”的主播。他十年如一日地深耕自己的内容品牌，严守纪律，步步为营，无论是内容质量，各种产品形态和商业模式都是久经打磨。在AI时代他也毫无意外地保持着这种稳定，尽管你听了节目也会了解到过程中的忐忑、抗拒和惊慌失措。但无论如何，厚望的存在让我必须面对现实，一个内容创作者当然可以驾驭一个不断进化着的一人公司，同时保有细微的感受力，以及丰沛持久的表达欲。 嘉宾：厚望主播：重轻感谢腾讯出品的办公 AI 智能体 WorkBuddy 对“AI 在用”系列节目的支持！WorkBuddy 是腾讯出品的办公 AI 智能体。你只需要说清楚要做什么任务，WorkBuddy 它",
+          "source": "机核",
+          "meta": "15 小时前",
+          "score": 450,
+          "titleZh": "内容创作者面对AI挑战",
+          "summary": "厚望主播分享AI时代内容创作体验"
+        },
+        {
+          "title": "以后办公室里多了一种名叫神圣石的通货，录音笔VOL.854",
+          "url": "https://www.gcores.com/radios/223952",
+          "desc": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
+          "source": "机核",
+          "meta": "16 小时前",
+          "score": 445,
+          "titleZh": "《女神异闻录4 Revival》心愿单突破200万",
+          "summary": "ATLUS新作RPG全球期待度高"
+        },
+        {
+          "title": "ATLUS《女神异闻录４ Revival》心愿单数量已突破200万",
+          "url": "https://www.gcores.com/articles/223938",
+          "desc": "世嘉宣布，ATLUS新作RPG《女神异闻录４ Revival》全球心愿单数量已突破200万，由ATLUS的设计师副岛成记绘制的全新纪念插画也已公开。本作将于2027年2月18日登陆XBOX Series X|S、Windows、XBOX Game Pass、PlayStation 5、Steam；Nintendo Switch  2 版预计于2027年5月20日发售。\n此外，第二弹“服装展示影片”也已公开，展现了角色们身着各式服装进行战斗的风姿。继第一弹之后，这次的视频也展示了角色们身着各类个性服装进行战斗的片段。角色们换上风格与往常不同的服装后，战斗场景也将更加绚丽多彩。\n<内嵌内容，请前往",
+          "source": "机核",
+          "meta": "19 小时前",
+          "score": 405,
+          "titleZh": "ATLUS《女神异闻录４ Revival》心愿单数量已突破200万",
+          "summary": "世嘉宣布，ATLUS新作RPG《女神异闻录４ Revival》全球心愿单数量已突破200万，由ATLUS的设计师副岛成记绘制的全新纪念插画也已公开。本作将于2027年2月18日登陆XBOX Series X|S、Windows、XBOX Game Pass、PlayStation 5、Steam；Nintendo Switch  2 版预计于2027年5月20日发售。\n此外，第二弹“服装展示影片”也已公开，展现了角色们身着各式服装进行战斗的风姿。继第一弹之后，这次的视频也展示了角色们身着各类个性服装进行战斗的片段。角色们换上风格与往常不同的服装后，战斗场景也将更加绚丽多彩。\n<内嵌内容，请前往"
         }
       ]
     },
@@ -310,104 +300,34 @@
       "short": "时政",
       "items": [
         {
-          "title": "Burnham puts homelessness pledge at heart of first Christmas message",
-          "url": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
-          "desc": "<p>Prime minister reiterates promise to offer every rough sleeper in England a route off the streets by 25 December</p><p>Andy Burnham has reiterated his promise to offer every rough sleeper in England a route off the streets in a Christmas message, delivered from a homelessness charity in east Lond",
+          "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+          "desc": "<p>Internal memo said military brass had approved 800 flight mission hours for support for next year</p><p><a href=\"https://www.theguardian.com/us-news/pete-hegseth\">Pete Hegseth</a>, the US defense secretary, has approved Pentagon support of US Immigration and Customs Enforcement (<a href=\"https://",
           "source": "卫报世界",
-          "meta": "1 小时内",
-          "score": 595,
-          "titleZh": "英国首相承诺解决无家可归者问题",
-          "summary": "英国首相在圣诞致辞中承诺为英格兰的无家可归者提供解决方案。"
-        },
-        {
-          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-          "desc": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-          "source": "BBC 世界",
-          "meta": "1 小时内",
-          "score": 594,
-          "titleZh": "SpaceX限制乌克兰Starlink服务",
-          "summary": "SpaceX因乌克兰未经授权的无人机活动而限制Starlink服务。"
-        },
-        {
-          "title": "Three people killed after warehouse under construction in Texas collapses",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
-          "desc": "<p>Collapse happened near Laredo, on the border with Mexico, and three additional people were injured</p><p>A warehouse under construction in Texas collapsed on Wednesday, killing three people and injuring three others, authorities said.</p><p>The collapse happened near Laredo, on the border with Me",
-          "source": "卫报世界",
-          "meta": "1 小时内",
-          "score": 594,
-          "titleZh": "德克萨斯州在建仓库倒塌造成三人死亡",
-          "summary": "德克萨斯州一座在建仓库倒塌，造成三人死亡，三人受伤。"
-        },
-        {
-          "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-          "desc": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-          "source": "BBC 世界",
-          "meta": "1 小时内",
-          "score": 591,
-          "titleZh": "美国严寒天气影响圣诞节前交通高峰期",
-          "summary": "美国中部地区发布暴风雪警告，南部地区面临洪水和龙卷风威胁。"
-        },
-        {
-          "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-          "desc": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-          "source": "BBC 世界",
-          "meta": "2 小时前",
-          "score": 585,
-          "titleZh": "谢赫·哈西娜承诺返回孟加拉国引发分歧",
-          "summary": "孟加拉国总理谢赫·哈西娜承诺返回该国，面临死刑，引发国内分歧。"
-        },
-        {
-          "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-          "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-          "desc": "Japan has its version of Christmas - with lights, cake and, often, a date",
-          "source": "BBC 世界",
-          "meta": "2 小时前",
-          "score": 585,
-          "titleZh": "日本圣诞习俗：烤鸡、草莓蛋糕和约会",
-          "summary": "日本有自己版本的圣诞节，包括灯光、蛋糕和约会。"
-        },
-        {
-          "title": "The doctor taking on India's healthcare giants to save children",
-          "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-          "desc": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-          "source": "BBC 世界",
           "meta": "2 小时前",
           "score": 584,
-          "titleZh": "印度儿科医生对抗医药巨头拯救儿童",
-          "summary": "印度儿科医生对抗强大的医药公司，成为公众人物。"
+          "titleZh": "美国国防部长批准支持ICE遣返航班",
+          "summary": "美国国防部长批准军事支持美国移民海关执法局遣返航班，引发关注。"
         },
         {
-          "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-          "desc": "<p>Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced </p><p>Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusu",
-          "source": "卫报世界",
-          "meta": "2 小时前",
-          "score": 583,
-          "titleZh": "玻利维亚矿工被困，巴拉圭宣布气候灾害",
-          "summary": "玻利维亚矿工被困，巴拉圭宣布气候灾害，数千家庭流离失所。"
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+          "desc": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+          "source": "BBC 世界",
+          "meta": "4 小时前",
+          "score": 564,
+          "titleZh": "特朗普称将批准限制中国获取先进AI芯片",
+          "summary": "特朗普表示将批准国会通过的法案，限制中国获取敏感的美国芯片技术。"
         },
         {
-          "title": "US and China agree to extend trade truce for another six months",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-          "desc": "<p>Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in January 2027</p><p>The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire.</p><p>Th",
-          "source": "卫报世界",
-          "meta": "2 小时前",
-          "score": 583,
-          "titleZh": "美中同意延长贸易休战六个月",
-          "summary": "美中同意将贸易休战延长六个月，保持低关税和放宽出口限制。"
-        },
-        {
-          "title": "Ohio governor calls for sweeping changes to child protection services",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/ohio-governor-child-protection-services-reform",
-          "desc": "<p>Move follows review of case of family of 16 siblings rescued from apparent extended captivity under squalid conditions</p><p>Governor Mike DeWine recommended sweeping changes to Ohio’s child protective system on Wednesday after a review found that three counties fielded more than a dozen child we",
-          "source": "卫报世界",
-          "meta": "2 小时前",
-          "score": 579,
-          "titleZh": "俄亥俄州州长呼吁改革儿童保护服务",
-          "summary": "俄亥俄州州长建议全面改革儿童保护系统，以应对一起家庭绑架案。"
+          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+          "desc": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+          "source": "BBC 世界",
+          "meta": "4 小时前",
+          "score": 564,
+          "titleZh": "乌克兰前线附近圣诞节不安宁",
+          "summary": "乌克兰前线附近开始停火，但士兵表示如俄军准备攻击将立即行动。"
         }
       ]
     }
