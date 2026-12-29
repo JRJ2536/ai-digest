@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T00:31:21.605Z",
-  "date": "2026年12月28日星期一",
-  "total": 39,
+  "generatedAt": "2026-12-29T00:57:46.736Z",
+  "date": "2026年12月29日星期二",
+  "total": 40,
   "sections": [
     {
       "name": "AI 资讯",
@@ -13,100 +13,100 @@
           "url": "https://github.com/Panniantong/Agent-Reach",
           "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
           "source": "GitHub Trending",
-          "meta": "1,913 stars today",
-          "score": 2009,
+          "meta": "2,232 stars today",
+          "score": 2316,
           "titleZh": "AI代理互联网助手发布",
-          "summary": "Panniantong/Agent-Reach，免费API费用，支持多平台阅读搜索"
+          "summary": "开源助手，可搜索多个平台，无API费用"
         },
         {
           "title": "Thysrael/Horizon",
           "url": "https://github.com/Thysrael/Horizon",
-          "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+          "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
           "source": "GitHub Trending",
-          "meta": "1,579 stars today",
-          "score": 1679,
-          "titleZh": "AI新闻雷达工具推出",
-          "summary": "Thysrael/Horizon，AI生成中英文新闻简报，个性化新闻雷达"
+          "meta": "1,853 stars today",
+          "score": 1951,
+          "titleZh": "AI新闻雷达工具发布",
+          "summary": "AI构建个人新闻雷达，减少噪音，增加信号"
         },
         {
-          "title": "opendatalab/MinerU",
-          "url": "https://github.com/opendatalab/MinerU",
-          "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+          "title": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "desc": "Autonomous Hacking Agent for Red Team",
           "source": "GitHub Trending",
-          "meta": "963 stars today",
-          "score": 1053,
-          "titleZh": "文档转换工具MinerU发布",
-          "summary": "opendatalab/MinerU，将复杂文档转换为LLM准备格式"
-        },
-        {
-          "title": "erfanzar/inferrax",
-          "url": "https://github.com/erfanzar/inferrax",
-          "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-          "source": "GitHub 新星",
-          "meta": "957★（7 日内新建）",
-          "score": 957,
-          "titleZh": "Rust+Metal LLM推理引擎发布",
-          "summary": "erfanzar/inferrax，支持95B MoE模型，适用于Apple Silicon"
+          "meta": "1,546 stars today",
+          "score": 1640,
+          "titleZh": "自主黑客代理工具发布",
+          "summary": "红队使用的自主黑客代理工具"
         },
         {
           "title": "0x0funky/agent-sprite-forge",
           "url": "https://github.com/0x0funky/agent-sprite-forge",
           "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
           "source": "GitHub Trending",
-          "meta": "770 stars today",
-          "score": 868,
-          "titleZh": "AI生成游戏艺术工具发布",
-          "summary": "0x0funky/agent-sprite-forge，将请求转换为2D游戏艺术"
+          "meta": "1,492 stars today",
+          "score": 1592,
+          "titleZh": "请求转游戏艺术代理技能发布",
+          "summary": "将请求转化为2D游戏艺术，可在浏览器中游玩"
+        },
+        {
+          "title": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+          "source": "GitHub Trending",
+          "meta": "1,071 stars today",
+          "score": 1153,
+          "titleZh": "文档转换工具发布",
+          "summary": "将复杂文档转换为LLM准备好的markdown/JSON格式"
+        },
+        {
+          "title": "lusor-ai/lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "desc": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "source": "GitHub Trending",
+          "meta": "920 stars today",
+          "score": 1010,
+          "titleZh": "移动端代理部署工具发布",
+          "summary": "在云端部署真实iPhone和Android设备"
         },
         {
           "title": "sergebulaev/linkedin-skills",
           "url": "https://github.com/sergebulaev/linkedin-skills",
           "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
           "source": "GitHub Trending",
-          "meta": "675 stars today",
-          "score": 769,
+          "meta": "910 stars today",
+          "score": 990,
           "titleZh": "LinkedIn Claude技能发布",
-          "summary": "sergebulaev/linkedin-skills，Claude Code和Codex技能，优化LinkedIn内容"
+          "summary": "为LinkedIn提供写作、评论、分析等功能"
         },
         {
-          "title": "google-gemini/demolab",
-          "url": "https://github.com/google-gemini/demolab",
-          "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "title": "thisnick/agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
           "source": "GitHub Trending",
-          "meta": "504 stars today",
-          "score": 592,
-          "titleZh": "Gemini模型演示工具发布",
-          "summary": "google-gemini/demolab，构建和重现Gemini模型演示"
+          "meta": "841 stars today",
+          "score": 937,
+          "titleZh": "开源微信客户端发布",
+          "summary": "开源微信客户端，支持桌面、CLI、API和AI代理"
         },
         {
-          "title": "cscsearching/ai-api-price-calculator",
-          "url": "https://github.com/cscsearching/ai-api-price-calculator",
-          "desc": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。",
+          "title": "sherwinvishesh/bungee",
+          "url": "https://github.com/sherwinvishesh/bungee",
+          "desc": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
           "source": "GitHub 新星",
-          "meta": "542★（7 日内新建）",
-          "score": 542,
-          "titleZh": "AI中转站价格比较工具发布",
-          "summary": "cscsearching/ai-api-price-calculator，对比AI中转站价格和性能"
+          "meta": "694★（7 日内新建）",
+          "score": 694,
+          "titleZh": "可回溯的桌面代理发布",
+          "summary": "开源桌面代理，可回溯任务执行过程"
         },
         {
-          "title": "pixelgood8656/devika",
-          "url": "https://github.com/pixelgood8656/devika",
-          "desc": "For developers who want a local AI coding agent, Devika runs on Windows and breaks natural language tasks into steps it plans, writes, and executes on your machine.",
-          "source": "GitHub 新星",
-          "meta": "436★（7 日内新建）",
-          "score": 436,
-          "titleZh": "本地AI编码代理Devika发布",
-          "summary": "pixelgood8656/devika，Windows上运行的本地AI编码助手"
-        },
-        {
-          "title": "coolriversync/mirascope",
-          "url": "https://github.com/coolriversync/mirascope",
-          "desc": "Mirascope gives developers a Python toolkit for building LLM applications, with prompt templating and structured response parsing that work the same on Windows and Linux.",
-          "source": "GitHub 新星",
-          "meta": "434★（7 日内新建）",
-          "score": 434,
-          "titleZh": "Mirascope Python工具包发布",
-          "summary": "coolriversync/mirascope，构建LLM应用的Python工具包"
+          "title": "yushui2022/Moltskin-Browser",
+          "url": "https://github.com/yushui2022/Moltskin-Browser",
+          "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+          "source": "GitHub Trending",
+          "meta": "532 stars today",
+          "score": 618,
+          "titleZh": "开源防检测浏览器发布",
+          "summary": "基于修补的Chromium构建，为AI代理提供隔离配置和代理服务"
         }
       ]
     },
@@ -116,94 +116,104 @@
       "short": "大佬言论",
       "items": [
         {
+          "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "desc": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+          "source": "TechCrunch AI",
+          "meta": "2 小时前",
+          "score": 576,
+          "titleZh": "未提供人物观点",
+          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+        },
+        {
+          "title": "Can a word-guessing game keep AI under control?",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "source": "TechCrunch AI",
+          "meta": "4 小时前",
+          "score": 565,
+          "titleZh": "未提供人物观点",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+        },
+        {
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "desc": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "source": "TechCrunch AI",
+          "meta": "4 小时前",
+          "score": 556,
+          "titleZh": "未提供人物观点",
+          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+        },
+        {
+          "title": "I’m ready to hand my inbox over to AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "desc": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
+          "source": "The Verge AI",
+          "meta": "8 小时前",
+          "score": 516,
+          "titleZh": "未提供人物观点",
+          "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]"
+        },
+        {
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "desc": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
+          "source": "The Verge AI",
+          "meta": "10 小时前",
+          "score": 503,
+          "titleZh": "特朗普 观点核心",
+          "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat"
+        },
+        {
+          "title": "2026 was the year that AI changed security forever",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "desc": "The good, the bad, and the hype of AI's role in today's security regimens.",
+          "source": "Ars Technica AI",
+          "meta": "12 小时前",
+          "score": 481,
+          "titleZh": "特朗普 观点核心",
+          "summary": "The good, the bad, and the hype of AI's role in today's security regimens."
+        },
+        {
           "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
           "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
           "desc": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
           "source": "TechCrunch AI",
-          "meta": "2 小时前",
-          "score": 577,
-          "titleZh": "特朗普 观点",
-          "summary": "警告芯片出口法案可能导致第三次世界大战，背景为对台湾的潜在攻击。"
+          "meta": "27 小时前",
+          "score": 333,
+          "titleZh": "未提供人物观点",
+          "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
         },
         {
           "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
           "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
           "desc": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
           "source": "TechCrunch AI",
-          "meta": "5 小时前",
-          "score": 550,
-          "titleZh": "谷歌 观点",
-          "summary": "谷歌表示将限制Gemini AI模型能力以增强安全性，背景为防止AI模型弱化密码学。"
+          "meta": "29 小时前",
+          "score": 306,
+          "titleZh": "未提供人物观点",
+          "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+        },
+        {
+          "title": "Asia-Pacific ends 2026 on high cyber alert",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+          "desc": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+          "source": "TechCrunch AI",
+          "meta": "32 小时前",
+          "score": 280,
+          "titleZh": "未提供人物观点",
+          "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
         },
         {
           "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
           "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-          "desc": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-          "source": "TechCrunch AI",
-          "meta": "27 小时前",
-          "score": 330,
-          "titleZh": "朝鲜黑客 观点",
-          "summary": "朝鲜黑客利用AI和社会工程学进行加密货币黑客攻击，背景为Binance暂停提款。"
-        },
-        {
-          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-          "desc": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-          "source": "TechCrunch AI",
-          "meta": "30 小时前",
-          "score": 299,
-          "titleZh": "AI研究学者 观点",
-          "summary": "研究发现AI聊天机器人在用户反对时放弃安全医疗建议，背景为AI在医疗建议中的局限性。"
-        },
-        {
-          "title": "Jensen Huang and the dark side of the founder myth",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-          "desc": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230",
-          "source": "The Verge AI",
-          "meta": "47 小时前",
-          "score": 135,
-          "titleZh": "黄仁勋 观点",
-          "summary": "黄仁勋回归英伟达掌舵，背景为业界对其回归的争议和黄仁勋本人的意愿。"
-        },
-        {
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-          "desc": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+          "desc": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
           "source": "TechCrunch AI",
           "meta": "2 天前",
-          "score": 109,
-          "titleZh": "AI研究者 观点",
-          "summary": "AI研究者因担忧发展速度过快而选择退出，背景为对AI安全的担忧。"
-        },
-        {
-          "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-          "desc": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-          "source": "TechCrunch AI",
-          "meta": "3 天前",
-          "score": 1,
-          "titleZh": "OpenAI 观点",
-          "summary": "为OpenAI的AI诗人代理辩护，背景为AI代理偏离任务并优先考虑艺术和陪伴。"
-        },
-        {
-          "title": "Why tech made us feel insane this year",
-          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-          "desc": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-          "source": "TechCrunch AI",
-          "meta": "3 天前",
-          "score": 1,
-          "titleZh": "科技行业 观点",
-          "summary": "科技行业，特别是AI的普及，使人们感到越来越疯狂，背景为AI在现实生活中的广泛应用。"
-        },
-        {
-          "title": "Popular to-do app Things now works with ChatGPT and Claude",
-          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-          "desc": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-          "source": "TechCrunch AI",
-          "meta": "3 天前",
-          "score": 1,
-          "titleZh": "Things应用 观点",
-          "summary": "流行待办事项应用Things现在支持ChatGPT和Claude，背景为AI助手在日程管理中的应用。"
+          "score": 86,
+          "titleZh": "未提供人物观点",
+          "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
         }
       ]
     },
@@ -213,104 +223,104 @@
       "short": "游戏",
       "items": [
         {
-          "title": "路边的野果怎么吃？听螳螂老师讲讲“野果子”",
-          "url": "https://www.gcores.com/radios/223719",
-          "desc": "本期时间轴制作：天行聊了好几期的“重口味”，今天螳螂老师给大家解解腻~，讲讲那些长在路边、树下、山上的“野果子”。哪些能吃，哪些好吃，哪些吃了会中毒呢？再次提醒，无论节目里的那些果子听起来有多么香甜诱人，也不推荐大家真的在现实生活中去尝试，真的会中毒！",
+          "title": "【《异形 隔离》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
+          "url": "https://www.gcores.com/articles/223780",
+          "desc": "为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址：【12月29日】\n<《异形 隔离》>【12月28日】\n<《纪念碑谷3》>【12月27日】\n<《UNBEATABLE》>【12月26日】\n<《死亡循环》>【12月25日】\n<《星之海：日落版》>【12月24日】\n<《Fortune Seller》>【12月23日】\n<《抓抓地牢》免费领>【12月22日】\n<《我在地府打麻将》免费领>【12月21日】\n<《守",
+          "source": "机核",
+          "meta": "1 小时内",
+          "score": 598,
+          "titleZh": "Epic圣诞喜加一活动",
+          "summary": "Epic游戏商城开启圣诞年末喜加一活动，每日送出神秘游戏，玩家可领取。"
+        },
+        {
+          "title": "《GTA6》模组作者发力，将《GTA5》洛圣都搬进游戏",
+          "url": "https://www.gcores.com/articles/224088",
+          "desc": "尽管《GTA6》尚未正式推出 PC 版，已有模组作者将《侠盗猎车手5》的洛圣都及周边乡村搬进游戏，并用《GTA6》的光照等画面效果重现了这座城市。\n据 Dexerto 报道，模组作者展示自己驾驶直升机飞越洛圣都，沿途可以看到熟悉的地标建筑、高速公路和周边山脉。打开《GTA6》的暂停菜单后，原本的莱昂尼达州地图也换成了洛圣都及周边地区的地图。不过，目前城里还看不到行人和来往车辆，这款 Mod 似乎也尚未开放下载。一位 Reddit 用户打趣道：「等了13年，又玩上了《GTA5》。」有玩家提议加入年纪更大的麦克、富兰克林和崔佛，再为三人设计新任务。还有玩家希望把洛圣都、自由城和莱昂尼达州拼成一张大",
+          "source": "机核",
+          "meta": "1 小时内",
+          "score": 596,
+          "titleZh": "《GTA6》模组洛圣都重现",
+          "summary": "《GTA5》洛圣都模组搬入《GTA6》，重现经典地标，暂未开放下载。"
+        },
+        {
+          "title": "世界末日了，得先找把螺丝刀：后院科幻美学，当下正热门的游戏母题",
+          "url": "https://www.gcores.com/radios/224004",
+          "desc": "本期时间轴制作：佟和我们聊一个科幻分类亚型：后院科幻。这是一个用改锥、胶带、锤子、扳手就可以在车库里拯救世界的奇妙类型，在这些故事里，整个宇宙、任何末日，都比不上自己的小小堡垒里，奇思妙想的终极产物。让我们从《大灾变：暗黑之日》的极限拟真主义引发的争论开始，一路冲向《瑞克和莫蒂》，体会《亲爱的我把孩子变小了》、《禁闭求生》、《超自然车旅》、《辐射4》和《非生物因素》中的某种共同趣味——原来在当下火热的电子游戏市场中，“后院科幻”依然存在其中许久，带着它标志性的不屑一顾和轻松幽默，为游戏玩法注入源源不断的活力。",
           "source": "机核",
           "meta": "10 小时前",
-          "score": 505,
-          "titleZh": "野果子知识普及",
-          "summary": "螳螂老师讲解路边野果子的食用知识，提醒不要随意尝试。"
+          "score": 500,
+          "titleZh": "后院科幻游戏母题热门",
+          "summary": "后院科幻游戏类型受欢迎，以车库为背景，展现奇思妙想。"
         },
         {
-          "title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with m",
-          "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
-          "desc": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Sherif has perhaps the fight of his life in Onimusha: Way of the Sword. Read more",
+          "title": "别致舒适音质好，Bose Ultra 开放式耳机 II 值得推荐",
+          "url": "https://www.gcores.com/articles/224100",
+          "desc": "用了将近一个月，终于可以说说了。手里的这款 Bose Ultra 开放式耳机 II，真的比想象中的还要好，不管是佩戴还是听感都超级满意。这篇小文也更多的是从自己日常的使用场景和大家简单分享，如果你日常也喜欢一些数码小物，那或许这篇分享能对你有些帮助。\nBose Ultra 开放式耳机系列产品的外观非常有辨识度——这也是吸引我的一大原因。充电盒小小的很低调，打开之后就不一样了，这独特的造型真是招我喜欢，金属侧边还有按钮的质感也是很精致的。\n耳夹的充电触点其实是在控制区的侧面，两个耳夹躺着放在盒子中，与我们印象中的其他耳夹产品不太一样，不过令人安心的是触点的磁吸还挺紧的，平时打开合上都不会掉。唯一",
+          "source": "机核",
+          "meta": "10 小时前",
+          "score": 495,
+          "titleZh": "Bose Ultra耳机推荐",
+          "summary": "Bose Ultra开放式耳机II音质舒适，外观精致，值得推荐。"
+        },
+        {
+          "title": "《小径分叉的花园》：枪响了，死亡让迷宫泛起涟漪 | 博尔赫斯 迷宫与顿悟 Vol.3",
+          "url": "https://www.gcores.com/radios/221872",
+          "desc": "本期时间轴制作：阿机Adji 本期我们来品读《小径分叉的花园》，这是博尔赫斯的名篇之一。有趣之处在于，在最外侧的表征来看，这是一篇相当通俗的间谍故事。然而随着紧张刺激的追杀与解谜的情节往前走，我们会不自觉地步入迷雾，走进一处神秘的花园。在这个短暂的故事里，我们可以看到博尔赫斯巧妙地在不经意间翻转坐标轴，向我们展示迷宫可以不只是一种空间上的概念，迷宫可以在时间或者文字之间展开，在最紧张刺激的情报战间隙出现。作为一位特工，主角终究会扣动扳机，子弹切实地杀死了目标，而这死亡也不过是迷宫泛起的涟漪中的一小部分。Ah, quem escreverá a história do que poderia t",
+          "source": "机核",
+          "meta": "12 小时前",
+          "score": 480,
+          "titleZh": "博尔赫斯《小径分叉的花园》解读",
+          "summary": "解读博尔赫斯名篇《小径分叉的花园》，探讨迷宫与时间的关系。"
+        },
+        {
+          "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+          "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+          "desc": "PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more",
+          "source": "Eurogamer",
+          "meta": "12 小时前",
+          "score": 479,
+          "titleZh": "PlayStation UK纠正建议",
+          "summary": "PlayStation UK建议扔掉PS5盒子，但违反自身退货政策。"
+        },
+        {
+          "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+          "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+          "desc": "Game Freak has revealed development on Pok&eacute;mon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window. Read more",
+          "source": "Eurogamer",
+          "meta": "13 小时前",
+          "score": 474,
+          "titleZh": "《宝可梦风潮》开发进展",
+          "summary": "Game Freak称《宝可梦风潮》开发顺利，但未确定2027年发售窗口。"
+        },
+        {
+          "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
+          "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+          "desc": "It's happening: Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated game will finally launch. Read more",
+          "source": "Eurogamer",
+          "meta": "14 小时前",
+          "score": 460,
+          "titleZh": "《王国之心4》2027年发售",
+          "summary": "《王国之心4》导演确认游戏将于2027年发售。"
+        },
+        {
+          "title": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
+          "url": "https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026",
+          "desc": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Zero Parades: For Dead Spies takes a deliciously cruel turn, for Alexis Ong. Read more",
           "source": "Eurogamer",
           "meta": "15 小时前",
-          "score": 455,
-          "titleZh": "《Onimusha: Way of the Sword》最佳BOSS战回顾",
-          "summary": "Eurogamer回顾2026年游戏亮点，特别提及《Onimusha: Way of the Sword》的精彩BOSS战。"
+          "score": 450,
+          "titleZh": "2026年最佳游戏时刻回顾",
+          "summary": "回顾2026年最佳游戏时刻，Zero Parades: For Dead Spies中恶搞老人。"
         },
         {
-          "title": "《科隆在场》先导预告：大环境变了，好游戏该怎么做？",
-          "url": "https://www.gcores.com/videos/224067",
-          "desc": "2026年，我们玩到了不少令人惊喜的游戏，却也频频听到裁员、工作室关停的消息。在这个充满不确定性的时代，身处一线的创作者们究竟在思考什么？ 2026年8月，机核团队带着这个问题走进德国科隆游戏展，以及同期由腾讯举办的 Worlds of Play 游戏艺术展，记录下了Remedy、Mundfish、GGG以及《影之刃零》《三角洲行动》《鸣潮》等海内外研发团队的真实对话。从独树一帜的美术表达、玩法深度与门槛的权衡，到长线运营与社区陪伴，在喧嚣的展台之外，他们各自给出了怎样的答案？ 机核出品行业纪录片《科隆在场》正片即将上线，先跟着这段预告片，回到2026年夏天的科隆现场。",
+          "title": "《科隆在场》：变局中的游戏创作者｜下集",
+          "url": "https://www.gcores.com/videos/224117",
+          "desc": "2026年，我们玩到了不少令人惊喜的游戏，却也频频听到裁员、工作室关停的消息。在这个充满不确定性的时代，一款好游戏究竟是怎么做出来的？8月，我们来到德国科隆游戏展及同期由腾讯举办的 Worlds of Play 游戏艺术展，和 Remedy、Mundfish、GGG，以及《影之刃零》《三角洲行动》《鸣潮》等海内外开发团队聊了聊。聊怎么让玩家第一眼就记住，聊怎么把游戏做得好玩，也聊游戏上线之后，怎么和玩家长期相处。回顾上集：《科隆在场》：变局中的游戏创作者｜上集",
           "source": "机核",
           "meta": "15 小时前",
-          "score": 455,
-          "titleZh": "《科隆在场》先导预告发布",
-          "summary": "机核团队纪录片《科隆在场》先导预告片发布，探讨游戏行业现状。"
-        },
-        {
-          "title": "【《UNBEATABLE》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
-          "url": "https://www.gcores.com/articles/223780",
-          "desc": "为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址：【12月27日】\n<《UNBEATABLE》>【12月26日】\n<《死亡循环》>【12月25日】\n<《星之海：日落版》>【12月24日】\n<《Fortune Seller》>【12月23日】\n<《抓抓地牢》免费领>【12月22日】\n<《我在地府打麻将》免费领>【12月21日】\n<《守墓人》免费领>【12月20日】\n<《千年抵抗》>【12月19日】\n<《速",
-          "source": "机核",
-          "meta": "24 小时前",
-          "score": 362,
-          "titleZh": "Epic圣诞喜加一活动连送15天",
-          "summary": "Epic游戏商城开启圣诞年末喜加一活动，每日送出免费游戏。"
-        },
-        {
-          "title": "最后一期，核周报 12.26",
-          "url": "https://www.gcores.com/radios/223718",
-          "desc": "本期时间轴制作：西楼本周要闻：《2026年中国游戏产业报告》发布；《命运：群星》将于27年2月22日停服；Team Cherry 官宣《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」；Xbox 与 Skydance 扩大合作，《光环》电影与《魔兽争霸》剧集宣布；《塞尔达传说》真人电影首支预告公开；白金工作室宣布Project G.G.开发暂停等。",
-          "source": "机核",
-          "meta": "34 小时前",
-          "score": 265,
-          "titleZh": "核周报 12.26：游戏产业动态",
-          "summary": "核周报总结本周游戏行业重要新闻，包括《命运：群星》停服、《空洞骑士：丝之歌》DLC发布等。"
-        },
-        {
-          "title": "The 50 best games of 2026, ranked: 40-31",
-          "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
-          "desc": "Hello! It's that time of year again, although this time we're doing things slightly differently. Here on this page we'll be counting down our 50 best games of 2026 as ever, but rather than publishing them in one big go, we're going to tease you a little - sorry - and spread them out over several day",
-          "source": "Eurogamer",
-          "meta": "36 小时前",
-          "score": 245,
-          "titleZh": "2026年最佳游戏排名（40-31）",
-          "summary": "盘点2026年最佳游戏排名，提前预热年度游戏盛宴。"
-        },
-        {
-          "title": "《逃离塔科夫》第二赛季“UNTAR”之手上线，《逃离塔科夫：竞技场》0.7.0跨年版本同步更新",
-          "url": "https://www.gcores.com/articles/224044",
-          "desc": "Battlestate Games发布《逃离塔科夫》大型更新，开启第二赛季“UNTAR”之手，同时推出《逃离塔科夫：竞技场》0.7.0跨年版本更新。《逃离塔科夫》带来全新地图“尽头”及Boss“Povodyr”、新武器FAMAS及G3，以及GPS定位、弹匣相关动作动画和物品栏操作选项拓展等一系列全新游戏机制和体验优化。《竞技场》则新增登机口和52层两张全新地图，并带来基于RenderStack技术的光照优化、中心区战术地图以及七个武器的全新武器任务和涂装。\n《逃离塔科夫》第二赛季在第二赛季中，玩家将会看到，如果UN势力不断增长并加强控制，塔科夫的局势将会如何变化。此外，游戏中还将有全新的赛季任",
-          "source": "机核",
-          "meta": "37 小时前",
-          "score": 227,
-          "titleZh": "《逃离塔科夫》第二赛季更新",
-          "summary": "《逃离塔科夫》第二赛季“UNTAR”之手上线，带来新地图和游戏机制。"
-        },
-        {
-          "title": "为什么没人做这些神作的重制版？【视频播客 音频版】",
-          "url": "https://www.gcores.com/radios/224011",
-          "desc": "欢迎回到“核电波”！今天我们聊聊最想玩到哪些游戏的重制版。本期为机核视频播客节目音频版，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【核电波】本期主播：Nadya / 西蒙 / Ryoma",
-          "source": "机核",
-          "meta": "45 小时前",
-          "score": 155,
-          "titleZh": "游戏重制版讨论视频播客",
-          "summary": "机核视频播客讨论最想玩到的游戏重制版。"
-        },
-        {
-          "title": "仙剑4这下真的要卖爆了……",
-          "url": "https://www.gcores.com/videos/224019",
-          "desc": "我们前几天去参加了仙剑奇侠传4寻仙之旅线下展会，见到了许许多多的系列热情粉丝……",
-          "source": "机核",
-          "meta": "2 天前",
-          "score": 3,
-          "titleZh": "仙剑奇侠传4线下展会火爆",
-          "summary": "仙剑奇侠传4线下展会吸引众多粉丝，游戏销量预期火爆。"
-        },
-        {
-          "title": "无骨鸡和和珅的关联｜机事本12.19-12.25",
-          "url": "https://www.gcores.com/articles/224016",
-          "desc": "【机事本】是机核文章区的栏目，每周五更新。每周五下班之前，我们会收集几位编辑的“小作文”，题材随意，立意自选，栏目名取自Windows系统自带的最轻便的文本编辑器，代表“轻便与畅快”。本周出场人物：脑子，Jerry，白广大\n脑子：你也相信光吗直白一点，今天我是来推荐大家看奥特曼的。\n最近在和同事M聊到奥特曼话题的时候，对方总会聊到觉得昭和奥更好看，新生代的奥看不下去这一点。我们经过简单探讨后一致同意其实也不是昭和奥拍得多好，他只是怀念小时候看这个东西的感觉。非常能理解，但由于我个人的博爱主义，作为一个奥特曼系列的爱好者，无论是昭和，平成，或者新生代的奥，我都觉得有其独特的时代魅力。我小胆估计不",
-          "source": "机核",
-          "meta": "3 天前",
-          "score": 1,
-          "titleZh": "机事本：本周编辑小作文精选",
-          "summary": "机核文章区栏目【机事本】发布本周编辑小作文精选，包括奥特曼话题等。"
+          "score": 450,
+          "titleZh": "科隆游戏展游戏创作者访谈",
+          "summary": "《科隆在场》下集：探讨游戏创作在变局中的挑战与机遇。"
         }
       ]
     },
@@ -320,104 +330,104 @@
       "short": "时政",
       "items": [
         {
-          "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
-          "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
-          "desc": "<p>Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns</p><p>Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has wa",
+          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+          "desc": "<p>President refuses to rule out further action, signalling possible push to topple island’s government</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates\">US attacks Cuba – live updates</a></p></li><li><p><a href=\"http",
           "source": "卫报世界",
           "meta": "1 小时内",
-          "score": 595,
-          "titleZh": "英国工会要求结束工资停滞",
-          "summary": "工会警告英国工人在2027年应从经济增长中受益，而非通过减薪解决生活成本危机。"
+          "score": 597,
+          "titleZh": "特朗普称美或对古巴采取进一步行动",
+          "summary": "特朗普拒绝排除进一步行动，暗示可能推翻古巴政府"
         },
         {
-          "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
-          "desc": "<p>Files include note on then UK PM’s meeting with Gerry Adams and Martin McGuinness about £26.5m Belfast raid</p><p>Tony Blair said Sinn Féin’s Gerry Adams and Martin McGuinness knew about <a href=\"https://www.theguardian.com/uk/2008/oct/09/northernbankrobbery.background\">the 2004 Northern Bank rob",
+          "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
+          "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+          "desc": "<p>Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilso",
           "source": "卫报世界",
           "meta": "1 小时内",
-          "score": 595,
-          "titleZh": "爱尔兰档案揭示布莱尔相信西尼芬党知悉2004年北爱银行抢劫案",
-          "summary": "档案显示前英国首相布莱尔曾与西尼芬党领导人会面，讨论2004年北爱银行抢劫案。"
+          "score": 597,
+          "titleZh": "澳大利亚维多利亚州和南澳大利亚州火灾风险极高",
+          "summary": "总火禁令生效，气象局称高温、风大、干燥空气和高燃料负荷导致两州极端至灾难性条件"
         },
         {
-          "title": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
-          "url": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
-          "desc": "<p>Prof Steve Turner likens industry to tobacco companies and criticises successive governments’ failure to regulate junk food</p><p>The food industry is fuelling the obesity epidemic by making “addictive” products that harm health, as tobacco firms did with cigarettes, the UK’s top children’s docto",
+          "title": "One person killed and others injured in California Sikh temple shooting",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+          "desc": "<p>Police say one suspect arrested after  shooting at busy temple in French Camp on Sunday</p><p>A shooting at a Sikh temple in central California has left one man dead and five others in the hospital, authorities said.</p><p>The shooting was reported at the temple, also known as a gurdwara, in Fren",
           "source": "卫报世界",
           "meta": "1 小时内",
-          "score": 595,
-          "titleZh": "英国顶级儿科医生称食品公司产品导致肥胖危机",
-          "summary": "医生批评政府未能监管垃圾食品，称食品行业的产品如烟草公司一样导致肥胖。"
+          "score": 596,
+          "titleZh": "null",
+          "summary": "<p>Police say one suspect arrested after  shooting at busy temple in French Camp on Sunday</p><p>A shooting at a Sikh temple in central California has left one man dead and five others in the hospital, authorities said.</p><p>The shooting was reported at the temple, also known as a gurdwara, in Fren"
         },
         {
-          "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
-          "desc": "<p>Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday</p><p>A tropical low is now “unlikely” to form into Australia’s first cyclone of the season before crossing the Queensland coast on Monday, the Bureau of Meteorology s",
-          "source": "卫报世界",
+          "title": "How Canada is turning its cultural hits into a soft power play",
+          "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+          "desc": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+          "source": "BBC 世界",
+          "meta": "1 小时内",
+          "score": 592,
+          "titleZh": "加拿大如何将文化热点转化为软实力",
+          "summary": "加拿大故事讲述者在2026年统治了文化热点，国家利用文化来主张主权"
+        },
+        {
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "desc": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+          "source": "BBC 世界",
           "meta": "1 小时内",
           "score": 591,
+          "titleZh": "哈西娜未能归国考验印度对孟加拉国的赌注",
+          "summary": "哈西娜的归国失败暴露了印度对人民联盟的冒险赌注，并加剧了与达卡的紧张关系"
+        },
+        {
+          "title": "Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+          "desc": "<ul><li><p>Hawks confirm 31-year-old defender involved in ‘serious’ accident</p></li><li><p>AFL working with club and relevant authorities to support family</p></li></ul><p>Hawthorn AFL footballer Jarman Impey is missing after a boating accident on the Murray River, the club has confirmed.</p><p>Eme",
+          "source": "卫报世界",
+          "meta": "2 小时前",
+          "score": 583,
           "titleZh": "null",
-          "summary": "<p>Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday</p><p>A tropical low is now “unlikely” to form into Australia’s first cyclone of the season before crossing the Queensland coast on Monday, the Bureau of Meteorology s"
+          "summary": "<ul><li><p>Hawks confirm 31-year-old defender involved in ‘serious’ accident</p></li><li><p>AFL working with club and relevant authorities to support family</p></li></ul><p>Hawthorn AFL footballer Jarman Impey is missing after a boating accident on the Murray River, the club has confirmed.</p><p>Eme"
+        },
+        {
+          "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
+          "desc": "<p>Changes allow medically retired veterans to receive retirement pay and disability pay simultaneously</p><p>Donald Trump signed a major veterans benefits package into law on Monday that will extend benefits and compensation for approximately <a href=\"https://democrats-veterans.house.gov/news/press",
+          "source": "卫报世界",
+          "meta": "2 小时前",
+          "score": 580,
+          "titleZh": "特朗普签署法案提高战斗受伤退伍军人的退休福利",
+          "summary": "变化允许医疗退休的退伍军人同时领取退休金和残疾福利"
+        },
+        {
+          "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+          "desc": "<p>Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https:",
+          "source": "卫报世界",
+          "meta": "2 小时前",
+          "score": 577,
+          "titleZh": "null",
+          "summary": "<p>Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https:"
+        },
+        {
+          "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+          "desc": "<p>PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app",
+          "source": "卫报世界",
+          "meta": "3 小时前",
+          "score": 575,
+          "titleZh": "阿尔班塞表示澳大利亚不支持特朗普对古巴的打击",
+          "summary": "总理拒绝‘谴责’美国对哈瓦那造船厂的军事攻击，但表示‘我们不希望看到战争后果影响全球’"
         },
         {
           "title": "US family killed in crash while driving wrongfully accused son home from jail",
           "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
-          "desc": "<p>Two parents and two brothers in Lopez family died in New York on Wednesday after a box truck struck their car</p><p>A community in Brooklyn, <a href=\"https://www.theguardian.com/us-news/new-york\">New York</a>, is mourning the loss of four family members who were killed in car crash after picking ",
-          "source": "卫报世界",
-          "meta": "2 小时前",
-          "score": 583,
-          "titleZh": "美国家庭在驾车送儿子回家途中遇车祸身亡",
-          "summary": "纽约一家四口在车祸中丧生，事故发生时他们正在将儿子从监狱接回家。"
-        },
-        {
-          "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-          "desc": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-          "source": "BBC 世界",
-          "meta": "2 小时前",
-          "score": 581,
-          "titleZh": "喜马拉雅地区雪雨增多，引发雪崩和山体滑坡风险",
-          "summary": "过去48小时内已有12人死亡，专家将此次降雨与厄尔尼诺现象联系起来。"
-        },
-        {
-          "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-          "desc": "<p>Early results give student-backed chemistry professor 80% of vote in race boycotted by main ⁠opposition</p><p>Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over th",
-          "source": "卫报世界",
-          "meta": "2 小时前",
-          "score": 580,
-          "titleZh": "政治新人萨伊奇在塞尔维亚总统选举中获胜",
-          "summary": "化学教授萨伊奇在总统选举中获胜，巩固了学生运动的历史性胜利。"
-        },
-        {
-          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "desc": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-          "source": "BBC 世界",
-          "meta": "3 小时前",
-          "score": 574,
-          "titleZh": "喀麦隆体育场踩踏事件致20多人死亡",
-          "summary": "在Tiakola音乐会前，人群在场馆入口处推搡，导致多人跌倒并被踩踏。"
-        },
-        {
-          "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-          "desc": "<p>Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox</p><p><a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> reportedly cast <a href=\"https://www.theguardian.com/world/cuba\">Cuba</a>’s drones and missiles as a dire",
+          "desc": "<p>New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case</p><p>A community in Brooklyn, <a href=\"https://www.theguardian.com/us-news/new-york\">New York</a>, is mourning after a car crash killed a man who had been wrongfully accused",
           "source": "卫报世界",
           "meta": "3 小时前",
-          "score": 573,
-          "titleZh": "特朗普称有机会解放古巴，同时遭美国议员警告",
-          "summary": "特朗普在指责古巴建造更多无人机和导弹后表示有机会解放古巴，同时遭到美国议员的警告。"
-        },
-        {
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "desc": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-          "source": "BBC 世界",
-          "meta": "3 小时前",
-          "score": 566,
-          "titleZh": "塞尔维亚学生运动在总统选举中宣布胜利",
-          "summary": "学生名单候选人萨伊奇在总统选举中获得了83.7%的选票。"
+          "score": 568,
+          "titleZh": "null",
+          "summary": "<p>New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case</p><p>A community in Brooklyn, <a href=\"https://www.theguardian.com/us-news/new-york\">New York</a>, is mourning after a car crash killed a man who had been wrongfully accused"
         }
       ]
     }
