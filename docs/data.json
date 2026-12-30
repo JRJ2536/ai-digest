@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T00:57:46.736Z",
-  "date": "2026年12月29日星期二",
-  "total": 40,
+  "generatedAt": "2026-12-30T00:30:24.557Z",
+  "date": "2026年12月30日星期三",
+  "total": 31,
   "sections": [
     {
       "name": "AI 资讯",
@@ -9,104 +9,104 @@
       "short": "AI",
       "items": [
         {
-          "title": "Panniantong/Agent-Reach",
-          "url": "https://github.com/Panniantong/Agent-Reach",
-          "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-          "source": "GitHub Trending",
-          "meta": "2,232 stars today",
-          "score": 2316,
-          "titleZh": "AI代理互联网助手发布",
-          "summary": "开源助手，可搜索多个平台，无API费用"
-        },
-        {
-          "title": "Thysrael/Horizon",
-          "url": "https://github.com/Thysrael/Horizon",
-          "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-          "source": "GitHub Trending",
-          "meta": "1,853 stars today",
-          "score": 1951,
-          "titleZh": "AI新闻雷达工具发布",
-          "summary": "AI构建个人新闻雷达，减少噪音，增加信号"
-        },
-        {
           "title": "BitterSecurity/Decepticon",
           "url": "https://github.com/BitterSecurity/Decepticon",
           "desc": "Autonomous Hacking Agent for Red Team",
           "source": "GitHub Trending",
-          "meta": "1,546 stars today",
-          "score": 1640,
+          "meta": "2,508 stars today",
+          "score": 2606,
           "titleZh": "自主黑客代理工具发布",
-          "summary": "红队使用的自主黑客代理工具"
+          "summary": "BitterSecurity发布自主黑客代理工具，用于红队测试"
         },
         {
           "title": "0x0funky/agent-sprite-forge",
           "url": "https://github.com/0x0funky/agent-sprite-forge",
           "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
           "source": "GitHub Trending",
-          "meta": "1,492 stars today",
-          "score": 1592,
-          "titleZh": "请求转游戏艺术代理技能发布",
-          "summary": "将请求转化为2D游戏艺术，可在浏览器中游玩"
-        },
-        {
-          "title": "opendatalab/MinerU",
-          "url": "https://github.com/opendatalab/MinerU",
-          "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-          "source": "GitHub Trending",
-          "meta": "1,071 stars today",
-          "score": 1153,
-          "titleZh": "文档转换工具发布",
-          "summary": "将复杂文档转换为LLM准备好的markdown/JSON格式"
-        },
-        {
-          "title": "lusor-ai/lusor",
-          "url": "https://github.com/lusor-ai/lusor",
-          "desc": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-          "source": "GitHub Trending",
-          "meta": "920 stars today",
-          "score": 1010,
-          "titleZh": "移动端代理部署工具发布",
-          "summary": "在云端部署真实iPhone和Android设备"
-        },
-        {
-          "title": "sergebulaev/linkedin-skills",
-          "url": "https://github.com/sergebulaev/linkedin-skills",
-          "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-          "source": "GitHub Trending",
-          "meta": "910 stars today",
-          "score": 990,
-          "titleZh": "LinkedIn Claude技能发布",
-          "summary": "为LinkedIn提供写作、评论、分析等功能"
+          "meta": "2,086 stars today",
+          "score": 2186,
+          "titleZh": "2D游戏艺术生成工具",
+          "summary": "agent-sprite-forge将请求转换为2D游戏艺术，可在浏览器中游玩"
         },
         {
           "title": "thisnick/agent-wechat",
           "url": "https://github.com/thisnick/agent-wechat",
           "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
           "source": "GitHub Trending",
-          "meta": "841 stars today",
-          "score": 937,
-          "titleZh": "开源微信客户端发布",
-          "summary": "开源微信客户端，支持桌面、CLI、API和AI代理"
+          "meta": "1,877 stars today",
+          "score": 1971,
+          "titleZh": "开源微信客户端替代品",
+          "summary": "thisnick发布开源微信客户端替代品，支持桌面、命令行、API和AI代理"
         },
         {
-          "title": "sherwinvishesh/bungee",
-          "url": "https://github.com/sherwinvishesh/bungee",
-          "desc": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
-          "source": "GitHub 新星",
-          "meta": "694★（7 日内新建）",
-          "score": 694,
-          "titleZh": "可回溯的桌面代理发布",
-          "summary": "开源桌面代理，可回溯任务执行过程"
-        },
-        {
-          "title": "yushui2022/Moltskin-Browser",
-          "url": "https://github.com/yushui2022/Moltskin-Browser",
-          "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+          "title": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
           "source": "GitHub Trending",
-          "meta": "532 stars today",
-          "score": 618,
-          "titleZh": "开源防检测浏览器发布",
-          "summary": "基于修补的Chromium构建，为AI代理提供隔离配置和代理服务"
+          "meta": "1,676 stars today",
+          "score": 1764,
+          "titleZh": "AI代理互联网搜索引擎",
+          "summary": "Panniantong发布Agent-Reach，AI代理可查看整个互联网，支持多平台搜索"
+        },
+        {
+          "title": "Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+          "source": "GitHub Trending",
+          "meta": "1,197 stars today",
+          "score": 1293,
+          "titleZh": "AI新闻雷达工具",
+          "summary": "Thysrael的Horizon，用AI构建个人新闻雷达，减少噪音，增加信号"
+        },
+        {
+          "title": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+          "source": "GitHub Trending",
+          "meta": "1,134 stars today",
+          "score": 1220,
+          "titleZh": "工程师技能库发布",
+          "summary": "mattpocock发布工程师技能库，来自个人代理目录"
+        },
+        {
+          "title": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+          "source": "GitHub Trending",
+          "meta": "561 stars today",
+          "score": 645,
+          "titleZh": "编码代理设计词汇库",
+          "summary": "pbakaus发布impeccable，为编码代理提供设计词汇和审查工具"
+        },
+        {
+          "title": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "desc": "The agent that grows with you",
+          "source": "GitHub Trending",
+          "meta": "390 stars today",
+          "score": 470,
+          "titleZh": "成长型AI代理工具",
+          "summary": "NousResearch发布hermes-agent，AI代理随你成长"
+        },
+        {
+          "title": "alesha-pro/Tundra",
+          "url": "https://github.com/alesha-pro/Tundra",
+          "desc": "Ampere-first LLM inference engine.",
+          "source": "GitHub 新星",
+          "meta": "389★（7 日内新建）",
+          "score": 389,
+          "titleZh": "Ampere-first LLM推理引擎",
+          "summary": "alesha-pro发布Tundra，Ampere-first LLM推理引擎"
+        },
+        {
+          "title": "shinyobjectz/raea",
+          "url": "https://github.com/shinyobjectz/raea",
+          "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "source": "GitHub Trending",
+          "meta": "295 stars today",
+          "score": 387,
+          "titleZh": "渲染任何内容的引擎",
+          "summary": "shinyobjectz发布raea，AI渲染引擎，支持多种内容渲染"
         }
       ]
     },
@@ -116,104 +116,74 @@
       "short": "大佬言论",
       "items": [
         {
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "desc": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+          "source": "TechCrunch AI",
+          "meta": "1 小时内",
+          "score": 595,
+          "titleZh": "Alexandr Wang 观点",
+          "summary": "Meta AI主管Alexandr Wang认为AI将超越人类能力，预测未来AI社会人类不再工作。"
+        },
+        {
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "desc": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+          "source": "TechCrunch AI",
+          "meta": "4 小时前",
+          "score": 558,
+          "titleZh": "He Xiaopeng 观点",
+          "summary": "小鹏汽车CEO何小鹏预计，公司的人形机器人业务在未来三到四年内可能比汽车业务更有利可图。"
+        },
+        {
+          "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "desc": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "source": "TechCrunch AI",
+          "meta": "8 小时前",
+          "score": 516,
+          "titleZh": "Nvidia 投资观点",
+          "summary": "英伟达自2023年以来在AI初创公司上的最大投资，从AI实验室到机器人。"
+        },
+        {
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "desc": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+          "source": "TechCrunch AI",
+          "meta": "9 小时前",
+          "score": 513,
+          "titleZh": "AI行业预测",
+          "summary": "AI投资者和创始人预测，到2027年，AI将更便宜使用，但构建成本更高。"
+        },
+        {
+          "title": "PlayStation has been training AI on your personal data for months",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "desc": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 2",
+          "source": "The Verge AI",
+          "meta": "10 小时前",
+          "score": 497,
+          "titleZh": "PlayStation AI观点",
+          "summary": "PlayStation可能一直在使用从PlayStation账户自动收集的个人数据来训练其AI系统。"
+        },
+        {
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "desc": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, w",
+          "source": "The Verge AI",
+          "meta": "13 小时前",
+          "score": 467,
+          "titleZh": "Anthropic AI观点",
+          "summary": "Anthropic从Claude桌面应用程序中移除了一个侵入性模块，该模块被用来无声地收集一些用户设备的信息。"
+        },
+        {
           "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
           "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
           "desc": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
           "source": "TechCrunch AI",
-          "meta": "2 小时前",
-          "score": 576,
-          "titleZh": "未提供人物观点",
-          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
-        },
-        {
-          "title": "Can a word-guessing game keep AI under control?",
-          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-          "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-          "source": "TechCrunch AI",
-          "meta": "4 小时前",
-          "score": 565,
-          "titleZh": "未提供人物观点",
-          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
-        },
-        {
-          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-          "desc": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-          "source": "TechCrunch AI",
-          "meta": "4 小时前",
-          "score": 556,
-          "titleZh": "未提供人物观点",
-          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
-        },
-        {
-          "title": "I’m ready to hand my inbox over to AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-          "desc": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
-          "source": "The Verge AI",
-          "meta": "8 小时前",
-          "score": 516,
-          "titleZh": "未提供人物观点",
-          "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]"
-        },
-        {
-          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-          "desc": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
-          "source": "The Verge AI",
-          "meta": "10 小时前",
-          "score": 503,
-          "titleZh": "特朗普 观点核心",
-          "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat"
-        },
-        {
-          "title": "2026 was the year that AI changed security forever",
-          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-          "desc": "The good, the bad, and the hype of AI's role in today's security regimens.",
-          "source": "Ars Technica AI",
-          "meta": "12 小时前",
-          "score": 481,
-          "titleZh": "特朗普 观点核心",
-          "summary": "The good, the bad, and the hype of AI's role in today's security regimens."
-        },
-        {
-          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-          "desc": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-          "source": "TechCrunch AI",
-          "meta": "27 小时前",
-          "score": 333,
-          "titleZh": "未提供人物观点",
-          "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
-        },
-        {
-          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-          "desc": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-          "source": "TechCrunch AI",
-          "meta": "29 小时前",
-          "score": 306,
-          "titleZh": "未提供人物观点",
-          "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
-        },
-        {
-          "title": "Asia-Pacific ends 2026 on high cyber alert",
-          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-          "desc": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-          "source": "TechCrunch AI",
-          "meta": "32 小时前",
-          "score": 280,
-          "titleZh": "未提供人物观点",
-          "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
-        },
-        {
-          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-          "desc": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-          "source": "TechCrunch AI",
-          "meta": "2 天前",
-          "score": 86,
-          "titleZh": "未提供人物观点",
-          "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+          "meta": "26 小时前",
+          "score": 340,
+          "titleZh": "AI对工作影响观点",
+          "summary": "AI尚未带来就业末日，但它在挤压初级程序员的同时，创造了建筑工作，并可能增加对防御网络威胁人员的需求。"
         }
       ]
     },
@@ -223,104 +193,104 @@
       "short": "游戏",
       "items": [
         {
-          "title": "【《异形 隔离》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
-          "url": "https://www.gcores.com/articles/223780",
-          "desc": "为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址：【12月29日】\n<《异形 隔离》>【12月28日】\n<《纪念碑谷3》>【12月27日】\n<《UNBEATABLE》>【12月26日】\n<《死亡循环》>【12月25日】\n<《星之海：日落版》>【12月24日】\n<《Fortune Seller》>【12月23日】\n<《抓抓地牢》免费领>【12月22日】\n<《我在地府打麻将》免费领>【12月21日】\n<《守",
-          "source": "机核",
-          "meta": "1 小时内",
-          "score": 598,
-          "titleZh": "Epic圣诞喜加一活动",
-          "summary": "Epic游戏商城开启圣诞年末喜加一活动，每日送出神秘游戏，玩家可领取。"
+          "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+          "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+          "desc": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI. Read more",
+          "source": "Eurogamer",
+          "meta": "9 小时前",
+          "score": 514,
+          "titleZh": "Marbles on Stream开发者坚持使用AI工具",
+          "summary": "尽管面临玩家和主播的抵制，开发者Pixel by Pixel Studios表示不会放弃使用AI工具。"
         },
         {
-          "title": "《GTA6》模组作者发力，将《GTA5》洛圣都搬进游戏",
-          "url": "https://www.gcores.com/articles/224088",
-          "desc": "尽管《GTA6》尚未正式推出 PC 版，已有模组作者将《侠盗猎车手5》的洛圣都及周边乡村搬进游戏，并用《GTA6》的光照等画面效果重现了这座城市。\n据 Dexerto 报道，模组作者展示自己驾驶直升机飞越洛圣都，沿途可以看到熟悉的地标建筑、高速公路和周边山脉。打开《GTA6》的暂停菜单后，原本的莱昂尼达州地图也换成了洛圣都及周边地区的地图。不过，目前城里还看不到行人和来往车辆，这款 Mod 似乎也尚未开放下载。一位 Reddit 用户打趣道：「等了13年，又玩上了《GTA5》。」有玩家提议加入年纪更大的麦克、富兰克林和崔佛，再为三人设计新任务。还有玩家希望把洛圣都、自由城和莱昂尼达州拼成一张大",
-          "source": "机核",
-          "meta": "1 小时内",
-          "score": 596,
-          "titleZh": "《GTA6》模组洛圣都重现",
-          "summary": "《GTA5》洛圣都模组搬入《GTA6》，重现经典地标，暂未开放下载。"
+          "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+          "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+          "desc": "An actor who worked on GTA 6 is suing Rockstar Games, claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor. Read more",
+          "source": "Eurogamer",
+          "meta": "9 小时前",
+          "score": 507,
+          "titleZh": "GTA 6演员起诉Rockstar Games，称角色形象被误用",
+          "summary": "一名参与GTA 6制作的演员起诉Rockstar Games，称其使用了他的形象。"
         },
         {
-          "title": "世界末日了，得先找把螺丝刀：后院科幻美学，当下正热门的游戏母题",
-          "url": "https://www.gcores.com/radios/224004",
-          "desc": "本期时间轴制作：佟和我们聊一个科幻分类亚型：后院科幻。这是一个用改锥、胶带、锤子、扳手就可以在车库里拯救世界的奇妙类型，在这些故事里，整个宇宙、任何末日，都比不上自己的小小堡垒里，奇思妙想的终极产物。让我们从《大灾变：暗黑之日》的极限拟真主义引发的争论开始，一路冲向《瑞克和莫蒂》，体会《亲爱的我把孩子变小了》、《禁闭求生》、《超自然车旅》、《辐射4》和《非生物因素》中的某种共同趣味——原来在当下火热的电子游戏市场中，“后院科幻”依然存在其中许久，带着它标志性的不屑一顾和轻松幽默，为游戏玩法注入源源不断的活力。",
+          "title": "我们的年度游戏2026",
+          "url": "https://www.gcores.com/radios/224005",
+          "desc": "本期时间轴制作：猪猪米欢迎来到一年一度的《我们的年度游戏》！2026 年注定是一个不平凡的年份：有人说这是一个游戏大作交汇的时间，是一个电子游戏的大年；也有人说相比起时代的变革，游戏的事情都算不上大。总之，这是个很多人兴奋、也让很多人迷茫、让很多人焦躁、也让很多人玩得非常开心的一年。在 2026 的最后几天，各位请收下来自机核编辑部「真诚」「激动」又「温暖」的一击！",
           "source": "机核",
+          "meta": "9 小时前",
+          "score": 505,
+          "titleZh": "2026年度游戏盘点：猪猪米带你回顾游戏大年",
+          "summary": "机核编辑部回顾2026年游戏界的重要事件和作品。"
+        },
+        {
+          "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
+          "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
+          "desc": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games. Read more",
+          "source": "Eurogamer",
           "meta": "10 小时前",
           "score": 500,
-          "titleZh": "后院科幻游戏母题热门",
-          "summary": "后院科幻游戏类型受欢迎，以车库为背景，展现奇思妙想。"
+          "titleZh": "Konami计划推出更多《寂静岭》游戏，包括1代重制消息",
+          "summary": "Konami确认将推出《寂静岭》系列的更多游戏，包括1代重制计划。"
         },
         {
-          "title": "别致舒适音质好，Bose Ultra 开放式耳机 II 值得推荐",
-          "url": "https://www.gcores.com/articles/224100",
-          "desc": "用了将近一个月，终于可以说说了。手里的这款 Bose Ultra 开放式耳机 II，真的比想象中的还要好，不管是佩戴还是听感都超级满意。这篇小文也更多的是从自己日常的使用场景和大家简单分享，如果你日常也喜欢一些数码小物，那或许这篇分享能对你有些帮助。\nBose Ultra 开放式耳机系列产品的外观非常有辨识度——这也是吸引我的一大原因。充电盒小小的很低调，打开之后就不一样了，这独特的造型真是招我喜欢，金属侧边还有按钮的质感也是很精致的。\n耳夹的充电触点其实是在控制区的侧面，两个耳夹躺着放在盒子中，与我们印象中的其他耳夹产品不太一样，不过令人安心的是触点的磁吸还挺紧的，平时打开合上都不会掉。唯一",
-          "source": "机核",
-          "meta": "10 小时前",
-          "score": 495,
-          "titleZh": "Bose Ultra耳机推荐",
-          "summary": "Bose Ultra开放式耳机II音质舒适，外观精致，值得推荐。"
-        },
-        {
-          "title": "《小径分叉的花园》：枪响了，死亡让迷宫泛起涟漪 | 博尔赫斯 迷宫与顿悟 Vol.3",
-          "url": "https://www.gcores.com/radios/221872",
-          "desc": "本期时间轴制作：阿机Adji 本期我们来品读《小径分叉的花园》，这是博尔赫斯的名篇之一。有趣之处在于，在最外侧的表征来看，这是一篇相当通俗的间谍故事。然而随着紧张刺激的追杀与解谜的情节往前走，我们会不自觉地步入迷雾，走进一处神秘的花园。在这个短暂的故事里，我们可以看到博尔赫斯巧妙地在不经意间翻转坐标轴，向我们展示迷宫可以不只是一种空间上的概念，迷宫可以在时间或者文字之间展开，在最紧张刺激的情报战间隙出现。作为一位特工，主角终究会扣动扳机，子弹切实地杀死了目标，而这死亡也不过是迷宫泛起的涟漪中的一小部分。Ah, quem escreverá a história do que poderia t",
-          "source": "机核",
-          "meta": "12 小时前",
-          "score": 480,
-          "titleZh": "博尔赫斯《小径分叉的花园》解读",
-          "summary": "解读博尔赫斯名篇《小径分叉的花园》，探讨迷宫与时间的关系。"
-        },
-        {
-          "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
-          "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
-          "desc": "PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more",
-          "source": "Eurogamer",
-          "meta": "12 小时前",
-          "score": 479,
-          "titleZh": "PlayStation UK纠正建议",
-          "summary": "PlayStation UK建议扔掉PS5盒子，但违反自身退货政策。"
-        },
-        {
-          "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
-          "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
-          "desc": "Game Freak has revealed development on Pok&eacute;mon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window. Read more",
-          "source": "Eurogamer",
-          "meta": "13 小时前",
-          "score": 474,
-          "titleZh": "《宝可梦风潮》开发进展",
-          "summary": "Game Freak称《宝可梦风潮》开发顺利，但未确定2027年发售窗口。"
-        },
-        {
-          "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
-          "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
-          "desc": "It's happening: Kingdom Hearts 4 co-director Tai Yasue has confirmed that 2027 will be the year the hugely anticipated game will finally launch. Read more",
+          "title": "My favourite moment of the year was the worst part of GTA 6",
+          "url": "https://www.eurogamer.net/gta-6-best-of-2026",
+          "desc": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris defends an aftergame that made him wonderfully miserable. Read more",
           "source": "Eurogamer",
           "meta": "14 小时前",
-          "score": 460,
-          "titleZh": "《王国之心4》2027年发售",
-          "summary": "《王国之心4》导演确认游戏将于2027年发售。"
+          "score": 455,
+          "titleZh": "回顾2026年GTA 6最佳时刻：Eurogamer评选年度游戏瞬间",
+          "summary": "Eurogamer回顾2026年最受欢迎的游戏瞬间，其中包括GTA 6的某些时刻。"
         },
         {
-          "title": "My best gaming moment in 2026 was bullying a sweet old man in his home, via Zero Parades: For Dead Spies",
-          "url": "https://www.eurogamer.net/zero-parades-for-dead-spies-best-of-2026",
-          "desc": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Zero Parades: For Dead Spies takes a deliciously cruel turn, for Alexis Ong. Read more",
-          "source": "Eurogamer",
-          "meta": "15 小时前",
-          "score": 450,
-          "titleZh": "2026年最佳游戏时刻回顾",
-          "summary": "回顾2026年最佳游戏时刻，Zero Parades: For Dead Spies中恶搞老人。"
+          "title": "《原子之心：The CUBE》首支实机公布，Mundfish联合创始人谈《原子之心》的视觉特色",
+          "url": "https://www.gcores.com/videos/224163",
+          "desc": "《原子之心：The CUBE》近期公布了首支实机演示。这是一款以PvE体验优先的RPG射击游戏：不断旋转的世界、多人协作探索，以及远征之外的社交生活，让玩家看到了《原子之心》宇宙的全新玩法方向。 而这份新鲜感的底色，依然是Mundfish团队一以贯之的独特风格——那股一眼就能认出的苏联复古未来主义，曾让全球千万玩家记住了初代《原子之心》。这份特别视觉风格从何而来？Mundfish联合创始人在纪录片《科隆在场》中给出了答案：团队从童年熟悉的意象出发，为它们构想另一种未来。对他们而言，美学不仅仅是游戏体验的锦上添花，而是游戏的核心基础系统之一。更多采访内容，见纪录片《科隆在场》。\n《科隆在场》：变",
+          "source": "机核",
+          "meta": "14 小时前",
+          "score": 455,
+          "titleZh": "《原子之心：The CUBE》实机演示公布，Mundfish谈视觉特色",
+          "summary": "《原子之心：The CUBE》公布实机演示，Mundfish联合创始人分享视觉设计理念。"
         },
         {
-          "title": "《科隆在场》：变局中的游戏创作者｜下集",
-          "url": "https://www.gcores.com/videos/224117",
-          "desc": "2026年，我们玩到了不少令人惊喜的游戏，却也频频听到裁员、工作室关停的消息。在这个充满不确定性的时代，一款好游戏究竟是怎么做出来的？8月，我们来到德国科隆游戏展及同期由腾讯举办的 Worlds of Play 游戏艺术展，和 Remedy、Mundfish、GGG，以及《影之刃零》《三角洲行动》《鸣潮》等海内外开发团队聊了聊。聊怎么让玩家第一眼就记住，聊怎么把游戏做得好玩，也聊游戏上线之后，怎么和玩家长期相处。回顾上集：《科隆在场》：变局中的游戏创作者｜上集",
+          "title": "南方哥特入门指南：从《生化危机7》到《真探》 | 玩的核WonderCores",
+          "url": "https://www.gcores.com/videos/224169",
+          "desc": "记得《生化危机7》里贝克一家请你吃的那顿饭吗？还有《锈湖》里剪不断理还乱的家族关系，《猎杀：对决》里危机四伏的沼泽，以及《真探》第一季里那片仿佛永远笼罩着不祥气息的路易斯安那。这些作品里那股说不清道不明的邪门，其实有一个共同的文化源头——南方哥特（Southern Gothic）！如果你喜欢我们视频，欢迎关注我们和我们互动！一键三连！",
           "source": "机核",
           "meta": "15 小时前",
-          "score": 450,
-          "titleZh": "科隆游戏展游戏创作者访谈",
-          "summary": "《科隆在场》下集：探讨游戏创作在变局中的挑战与机遇。"
+          "score": 452,
+          "titleZh": "南方哥特文化入门：从《生化危机7》到《真探》",
+          "summary": "WonderCores介绍南方哥特文化，分析相关游戏和影视作品。"
+        },
+        {
+          "title": "儿童版安利之王，录音笔VOL.857",
+          "url": "https://www.gcores.com/radios/224109",
+          "desc": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
+          "source": "机核",
+          "meta": "15 小时前",
+          "score": 445,
+          "titleZh": "《录音笔》VOL.857：GPASS会员专享节目，记录办公室生活",
+          "summary": "GPASS推出会员专享节目《录音笔》，记录办公室日常。"
+        },
+        {
+          "title": "《影之刃零》音乐会上海站定档！12月31日开票！",
+          "url": "https://www.gcores.com/articles/224161",
+          "desc": "灵游坊（S-GAME）官方宣布，将与保利演艺携手共献——「爱恨纵横·听音寻心 《影之刃零》音乐会」。2027年开启广州、上海、北京三城巡演。首站广州场正在售票中，上海场将于12月31日12:15时正式开票！后续更多演出情报，官方也将陆续公开。本次《影之刃零》音乐会将是全球首个双幕式游戏音乐会，融汇古今中外多元音乐语言，现场声情并茂地演绎游戏原声，以音乐诠释独树一帜的“功夫朋克”美学。\n📍 上海站演出信息\n\n演出时间：2027年1月15日、16日 19:30\n\n演出地点：交通银行前滩31演艺中心·大剧场\n\n演出时长：不少于90分钟\n\n前厅活动开始时间：17:00\n\n舞狮快闪开始时间：17:45",
+          "source": "机核",
+          "meta": "16 小时前",
+          "score": 438,
+          "titleZh": "《影之刃零》音乐会上海站开票，全球首个双幕式游戏音乐会即将上演",
+          "summary": "灵游坊宣布《影之刃零》音乐会上海站将于12月31日开票，全球首个双幕式游戏音乐会即将上演。"
+        },
+        {
+          "title": "悬疑恋爱二次元互动影游《NOIA-伊始之梦与终焉之境》首曝PV",
+          "url": "https://www.gcores.com/articles/224147",
+          "desc": "近日，由内容创作工作室-空想企划部开发的二次元互动影游《NOIA-伊始之梦与终焉之境》正式首曝，首曝PV同步公开，Steam商店页已正式上线，愿望单同步开放。作为一部“可玩的番剧”，《NOIA-伊始之梦与终焉之境》以番剧级动画演出结合沉浸式交互，让玩家不再只是观看故事，而是以女主角夏伊的身份进入剧情——在一连串扑朔迷离的危机与自杀事件中追查真相：每一次对话、每一个选择，都会推动故事走向只属于你的结局。\n<内嵌内容，请前往机核查看>\n\n由你主演的悬疑故事：AI苏醒，警报响起在《NOIA-伊始之梦与终焉之境》中，你将扮演女主角夏伊—— 一名AI工程师，然而你开发的程序「NOIA」却与一系列的用户自",
+          "source": "机核",
+          "meta": "21 小时前",
+          "score": 386,
+          "titleZh": "悬疑恋爱互动影游《NOIA-伊始之梦与终焉之境》首曝PV，Steam商店上线",
+          "summary": "二次元互动影游《NOIA-伊始之梦与终焉之境》首曝PV，Steam商店页已上线。"
         }
       ]
     },
@@ -330,104 +300,44 @@
       "short": "时政",
       "items": [
         {
-          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-          "desc": "<p>President refuses to rule out further action, signalling possible push to topple island’s government</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates\">US attacks Cuba – live updates</a></p></li><li><p><a href=\"http",
+          "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – ",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+          "desc": "<p>Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law</p><ul><li><p>Full report: <a href=\"https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump\">US isolated as UN sec",
           "source": "卫报世界",
           "meta": "1 小时内",
-          "score": 597,
-          "titleZh": "特朗普称美或对古巴采取进一步行动",
-          "summary": "特朗普拒绝排除进一步行动，暗示可能推翻古巴政府"
+          "score": 598,
+          "titleZh": "美古在联合国安理会激烈交锋",
+          "summary": "美国在联合国安理会遭广泛谴责，美驻古巴使馆遭袭击被指违反国际法"
         },
         {
-          "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
-          "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-          "desc": "<p>Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilso",
-          "source": "卫报世界",
-          "meta": "1 小时内",
-          "score": 597,
-          "titleZh": "澳大利亚维多利亚州和南澳大利亚州火灾风险极高",
-          "summary": "总火禁令生效，气象局称高温、风大、干燥空气和高燃料负荷导致两州极端至灾难性条件"
-        },
-        {
-          "title": "One person killed and others injured in California Sikh temple shooting",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
-          "desc": "<p>Police say one suspect arrested after  shooting at busy temple in French Camp on Sunday</p><p>A shooting at a Sikh temple in central California has left one man dead and five others in the hospital, authorities said.</p><p>The shooting was reported at the temple, also known as a gurdwara, in Fren",
-          "source": "卫报世界",
-          "meta": "1 小时内",
-          "score": 596,
-          "titleZh": "null",
-          "summary": "<p>Police say one suspect arrested after  shooting at busy temple in French Camp on Sunday</p><p>A shooting at a Sikh temple in central California has left one man dead and five others in the hospital, authorities said.</p><p>The shooting was reported at the temple, also known as a gurdwara, in Fren"
-        },
-        {
-          "title": "How Canada is turning its cultural hits into a soft power play",
-          "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-          "desc": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
-          "source": "BBC 世界",
-          "meta": "1 小时内",
-          "score": 592,
-          "titleZh": "加拿大如何将文化热点转化为软实力",
-          "summary": "加拿大故事讲述者在2026年统治了文化热点，国家利用文化来主张主权"
-        },
-        {
-          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-          "desc": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-          "source": "BBC 世界",
-          "meta": "1 小时内",
-          "score": 591,
-          "titleZh": "哈西娜未能归国考验印度对孟加拉国的赌注",
-          "summary": "哈西娜的归国失败暴露了印度对人民联盟的冒险赌注，并加剧了与达卡的紧张关系"
-        },
-        {
-          "title": "Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-          "desc": "<ul><li><p>Hawks confirm 31-year-old defender involved in ‘serious’ accident</p></li><li><p>AFL working with club and relevant authorities to support family</p></li></ul><p>Hawthorn AFL footballer Jarman Impey is missing after a boating accident on the Murray River, the club has confirmed.</p><p>Eme",
-          "source": "卫报世界",
-          "meta": "2 小时前",
-          "score": 583,
-          "titleZh": "null",
-          "summary": "<ul><li><p>Hawks confirm 31-year-old defender involved in ‘serious’ accident</p></li><li><p>AFL working with club and relevant authorities to support family</p></li></ul><p>Hawthorn AFL footballer Jarman Impey is missing after a boating accident on the Murray River, the club has confirmed.</p><p>Eme"
-        },
-        {
-          "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
-          "desc": "<p>Changes allow medically retired veterans to receive retirement pay and disability pay simultaneously</p><p>Donald Trump signed a major veterans benefits package into law on Monday that will extend benefits and compensation for approximately <a href=\"https://democrats-veterans.house.gov/news/press",
-          "source": "卫报世界",
-          "meta": "2 小时前",
-          "score": 580,
-          "titleZh": "特朗普签署法案提高战斗受伤退伍军人的退休福利",
-          "summary": "变化允许医疗退休的退伍军人同时领取退休金和残疾福利"
-        },
-        {
-          "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-          "desc": "<p>Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https:",
-          "source": "卫报世界",
-          "meta": "2 小时前",
-          "score": 577,
-          "titleZh": "null",
-          "summary": "<p>Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https:"
-        },
-        {
-          "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
-          "desc": "<p>PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app",
+          "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+          "desc": "<p>President rebuked over service giving firms access to market-moving information sooner than general public</p><p>Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general ",
           "source": "卫报世界",
           "meta": "3 小时前",
           "score": 575,
-          "titleZh": "阿尔班塞表示澳大利亚不支持特朗普对古巴的打击",
-          "summary": "总理拒绝‘谴责’美国对哈瓦那造船厂的军事攻击，但表示‘我们不希望看到战争后果影响全球’"
+          "titleZh": "特朗普Truth Social平台涉嫌违宪",
+          "summary": "法官认为特朗普让华尔街公司提前获取市场信息可能违反宪法"
         },
         {
-          "title": "US family killed in crash while driving wrongfully accused son home from jail",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
-          "desc": "<p>New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case</p><p>A community in Brooklyn, <a href=\"https://www.theguardian.com/us-news/new-york\">New York</a>, is mourning after a car crash killed a man who had been wrongfully accused",
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "desc": "<p>Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting\">US attack on Cuba – latest updates</a></p></li></u",
           "source": "卫报世界",
           "meta": "3 小时前",
-          "score": 568,
-          "titleZh": "null",
-          "summary": "<p>New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case</p><p>A community in Brooklyn, <a href=\"https://www.theguardian.com/us-news/new-york\">New York</a>, is mourning after a car crash killed a man who had been wrongfully accused"
+          "score": 572,
+          "titleZh": "美国在联合国安理会遭谴责攻击古巴",
+          "summary": "盟友和其他世界大国在紧急会议上谴责哈瓦那袭击，指其为违反国际法"
+        },
+        {
+          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+          "desc": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+          "source": "BBC 世界",
+          "meta": "3 小时前",
+          "score": 571,
+          "titleZh": "古巴民众担忧美国袭击后的局势",
+          "summary": "美国对哈瓦那造船厂的袭击让古巴民众对未来感到不安"
         }
       ]
     }
