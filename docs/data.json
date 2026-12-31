@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T00:30:24.557Z",
-  "date": "2026年12月30日星期三",
-  "total": 31,
+  "generatedAt": "2026-12-31T00:30:42.062Z",
+  "date": "2026年12月31日星期四",
+  "total": 32,
   "sections": [
     {
       "name": "AI 资讯",
@@ -9,104 +9,104 @@
       "short": "AI",
       "items": [
         {
-          "title": "BitterSecurity/Decepticon",
-          "url": "https://github.com/BitterSecurity/Decepticon",
-          "desc": "Autonomous Hacking Agent for Red Team",
-          "source": "GitHub Trending",
-          "meta": "2,508 stars today",
-          "score": 2606,
-          "titleZh": "自主黑客代理工具发布",
-          "summary": "BitterSecurity发布自主黑客代理工具，用于红队测试"
-        },
-        {
           "title": "0x0funky/agent-sprite-forge",
           "url": "https://github.com/0x0funky/agent-sprite-forge",
           "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
           "source": "GitHub Trending",
-          "meta": "2,086 stars today",
-          "score": 2186,
-          "titleZh": "2D游戏艺术生成工具",
-          "summary": "agent-sprite-forge将请求转换为2D游戏艺术，可在浏览器中游玩"
+          "meta": "2,326 stars today",
+          "score": 2424,
+          "titleZh": "Agent技能转2D游戏艺术开源助手发布",
+          "summary": "将请求转换为2D游戏艺术，可在浏览器中玩游戏"
         },
         {
-          "title": "thisnick/agent-wechat",
-          "url": "https://github.com/thisnick/agent-wechat",
-          "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+          "title": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "desc": "Autonomous Hacking Agent for Red Team",
           "source": "GitHub Trending",
-          "meta": "1,877 stars today",
-          "score": 1971,
-          "titleZh": "开源微信客户端替代品",
-          "summary": "thisnick发布开源微信客户端替代品，支持桌面、命令行、API和AI代理"
-        },
-        {
-          "title": "Panniantong/Agent-Reach",
-          "url": "https://github.com/Panniantong/Agent-Reach",
-          "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-          "source": "GitHub Trending",
-          "meta": "1,676 stars today",
-          "score": 1764,
-          "titleZh": "AI代理互联网搜索引擎",
-          "summary": "Panniantong发布Agent-Reach，AI代理可查看整个互联网，支持多平台搜索"
-        },
-        {
-          "title": "Thysrael/Horizon",
-          "url": "https://github.com/Thysrael/Horizon",
-          "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-          "source": "GitHub Trending",
-          "meta": "1,197 stars today",
-          "score": 1293,
-          "titleZh": "AI新闻雷达工具",
-          "summary": "Thysrael的Horizon，用AI构建个人新闻雷达，减少噪音，增加信号"
+          "meta": "2,052 stars today",
+          "score": 2142,
+          "titleZh": "自主黑客代理Decepticon发布",
+          "summary": "为红队设计的自主黑客代理工具"
         },
         {
           "title": "mattpocock/skills",
           "url": "https://github.com/mattpocock/skills",
           "desc": "Skills for Real Engineers. Straight from my .agents directory.",
           "source": "GitHub Trending",
-          "meta": "1,134 stars today",
-          "score": 1220,
-          "titleZh": "工程师技能库发布",
-          "summary": "mattpocock发布工程师技能库，来自个人代理目录"
+          "meta": "1,689 stars today",
+          "score": 1785,
+          "titleZh": "工程师技能开源目录发布",
+          "summary": "分享真实工程师的技能目录，来自作者的.agents目录"
+        },
+        {
+          "title": "togg53192-cmd/jailbreaks",
+          "url": "https://github.com/togg53192-cmd/jailbreaks",
+          "desc": "LIST OF ALL MY JAILBREAKS",
+          "source": "GitHub Trending",
+          "meta": "1,164 stars today",
+          "score": 1234,
+          "titleZh": "Jailbreaks列表发布",
+          "summary": "发布所有Jailbreaks列表"
         },
         {
           "title": "pbakaus/impeccable",
           "url": "https://github.com/pbakaus/impeccable",
           "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
           "source": "GitHub Trending",
-          "meta": "561 stars today",
-          "score": 645,
-          "titleZh": "编码代理设计词汇库",
-          "summary": "pbakaus发布impeccable，为编码代理提供设计词汇和审查工具"
+          "meta": "1,065 stars today",
+          "score": 1157,
+          "titleZh": "编码代理设计词汇库发布",
+          "summary": "为编码代理提供设计词汇，提高代码质量"
+        },
+        {
+          "title": "thisnick/agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "desc": "Paused. Updates: thisnick.me/updates",
+          "source": "GitHub Trending",
+          "meta": "1,024 stars today",
+          "score": 1110,
+          "titleZh": "Agent-Wechat项目暂停更新",
+          "summary": "Agent-Wechat项目暂停更新，查看最新动态"
         },
         {
           "title": "NousResearch/hermes-agent",
           "url": "https://github.com/NousResearch/hermes-agent",
           "desc": "The agent that grows with you",
           "source": "GitHub Trending",
-          "meta": "390 stars today",
-          "score": 470,
-          "titleZh": "成长型AI代理工具",
-          "summary": "NousResearch发布hermes-agent，AI代理随你成长"
+          "meta": "776 stars today",
+          "score": 848,
+          "titleZh": "与用户共同成长的代理Hermes发布",
+          "summary": "Hermes代理与用户共同成长，提供个性化服务"
         },
         {
-          "title": "alesha-pro/Tundra",
-          "url": "https://github.com/alesha-pro/Tundra",
-          "desc": "Ampere-first LLM inference engine.",
-          "source": "GitHub 新星",
-          "meta": "389★（7 日内新建）",
-          "score": 389,
-          "titleZh": "Ampere-first LLM推理引擎",
-          "summary": "alesha-pro发布Tundra，Ampere-first LLM推理引擎"
-        },
-        {
-          "title": "shinyobjectz/raea",
-          "url": "https://github.com/shinyobjectz/raea",
-          "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "title": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
           "source": "GitHub Trending",
-          "meta": "295 stars today",
-          "score": 387,
-          "titleZh": "渲染任何内容的引擎",
-          "summary": "shinyobjectz发布raea，AI渲染引擎，支持多种内容渲染"
+          "meta": "635 stars today",
+          "score": 723,
+          "titleZh": "RAGFlow数据库发布",
+          "summary": "RAGFlow是针对代理的数据库，提供检索增强生成引擎"
+        },
+        {
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "desc": "An agentic skills framework & software development methodology that works.",
+          "source": "GitHub Trending",
+          "meta": "541 stars today",
+          "score": 619,
+          "titleZh": "Superpowers代理技能框架发布",
+          "summary": "发布代理技能框架和软件开发方法论"
+        },
+        {
+          "title": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "source": "GitHub Trending",
+          "meta": "515 stars today",
+          "score": 595,
+          "titleZh": "Firecrawl知识基础设施发布",
+          "summary": "Firecrawl连接代理到网络和知识库，提升智能"
         }
       ]
     },
@@ -116,74 +116,64 @@
       "short": "大佬言论",
       "items": [
         {
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "desc": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the",
+          "source": "The Verge AI",
+          "meta": "8 小时前",
+          "score": 516,
+          "titleZh": "Claude的观点",
+          "summary": "Claude的办公套件逻辑合理，但令人不安。"
+        },
+        {
           "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
           "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
           "desc": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
           "source": "TechCrunch AI",
-          "meta": "1 小时内",
-          "score": 595,
-          "titleZh": "Alexandr Wang 观点",
-          "summary": "Meta AI主管Alexandr Wang认为AI将超越人类能力，预测未来AI社会人类不再工作。"
+          "meta": "24 小时前",
+          "score": 355,
+          "titleZh": "Alexandr Wang的观点",
+          "summary": "Meta首席AI官Alexandr Wang对AI的看法与公开宣传不同。"
+        },
+        {
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "desc": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such",
+          "source": "The Verge AI",
+          "meta": "25 小时前",
+          "score": 345,
+          "titleZh": "Alexandr Wang的观点",
+          "summary": "Meta首席AI官Alexandr Wang预测AI将超越人类能力，并认为人类将不再工作。"
         },
         {
           "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
           "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
           "desc": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
           "source": "TechCrunch AI",
-          "meta": "4 小时前",
-          "score": 558,
-          "titleZh": "He Xiaopeng 观点",
-          "summary": "小鹏汽车CEO何小鹏预计，公司的人形机器人业务在未来三到四年内可能比汽车业务更有利可图。"
+          "meta": "28 小时前",
+          "score": 317,
+          "titleZh": "He Xiaopeng的观点",
+          "summary": "XPeng CEO He Xiaopeng认为人形机器人可能比汽车更有利可图。"
         },
         {
           "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
           "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
           "desc": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
           "source": "TechCrunch AI",
-          "meta": "8 小时前",
-          "score": 516,
-          "titleZh": "Nvidia 投资观点",
-          "summary": "英伟达自2023年以来在AI初创公司上的最大投资，从AI实验室到机器人。"
+          "meta": "32 小时前",
+          "score": 276,
+          "titleZh": "Nvidia的投资",
+          "summary": "Nvidia自2023年以来在AI初创公司上的最大投资。"
         },
         {
           "title": "AI will get cheaper to use, and pricier to build, in 2027",
           "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
           "desc": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
           "source": "TechCrunch AI",
-          "meta": "9 小时前",
-          "score": 513,
+          "meta": "33 小时前",
+          "score": 272,
           "titleZh": "AI行业预测",
-          "summary": "AI投资者和创始人预测，到2027年，AI将更便宜使用，但构建成本更高。"
-        },
-        {
-          "title": "PlayStation has been training AI on your personal data for months",
-          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-          "desc": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 2",
-          "source": "The Verge AI",
-          "meta": "10 小时前",
-          "score": 497,
-          "titleZh": "PlayStation AI观点",
-          "summary": "PlayStation可能一直在使用从PlayStation账户自动收集的个人数据来训练其AI系统。"
-        },
-        {
-          "title": "Anthropic removes Claude feature that silently scanned your devices",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-          "desc": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, w",
-          "source": "The Verge AI",
-          "meta": "13 小时前",
-          "score": 467,
-          "titleZh": "Anthropic AI观点",
-          "summary": "Anthropic从Claude桌面应用程序中移除了一个侵入性模块，该模块被用来无声地收集一些用户设备的信息。"
-        },
-        {
-          "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
-          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-          "desc": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-          "source": "TechCrunch AI",
-          "meta": "26 小时前",
-          "score": 340,
-          "titleZh": "AI对工作影响观点",
-          "summary": "AI尚未带来就业末日，但它在挤压初级程序员的同时，创造了建筑工作，并可能增加对防御网络威胁人员的需求。"
+          "summary": "AI投资者和创始人预测2027年AI将更便宜使用，但建造成本更高。"
         }
       ]
     },
@@ -193,104 +183,104 @@
       "short": "游戏",
       "items": [
         {
-          "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
-          "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
-          "desc": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI. Read more",
+          "title": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+          "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+          "desc": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks. Read more",
           "source": "Eurogamer",
-          "meta": "9 小时前",
-          "score": 514,
-          "titleZh": "Marbles on Stream开发者坚持使用AI工具",
-          "summary": "尽管面临玩家和主播的抵制，开发者Pixel by Pixel Studios表示不会放弃使用AI工具。"
+          "meta": "7 小时前",
+          "score": 527,
+          "titleZh": "《战锤40K：暗黑修会》延迟四周发布",
+          "summary": "Owlcat Games宣布游戏发布日期推迟，以完善游戏质量。"
         },
         {
-          "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-          "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-          "desc": "An actor who worked on GTA 6 is suing Rockstar Games, claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor. Read more",
+          "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+          "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+          "desc": "If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out. Read more",
           "source": "Eurogamer",
-          "meta": "9 小时前",
-          "score": 507,
-          "titleZh": "GTA 6演员起诉Rockstar Games，称角色形象被误用",
-          "summary": "一名参与GTA 6制作的演员起诉Rockstar Games，称其使用了他的形象。"
+          "meta": "8 小时前",
+          "score": 517,
+          "titleZh": "PlayStation新隐私政策：数据用于AI训练，无退出选项",
+          "summary": "索尼新隐私政策允许使用PlayStation账户数据训练AI，且无专门退出选项。"
         },
         {
-          "title": "我们的年度游戏2026",
-          "url": "https://www.gcores.com/radios/224005",
-          "desc": "本期时间轴制作：猪猪米欢迎来到一年一度的《我们的年度游戏》！2026 年注定是一个不平凡的年份：有人说这是一个游戏大作交汇的时间，是一个电子游戏的大年；也有人说相比起时代的变革，游戏的事情都算不上大。总之，这是个很多人兴奋、也让很多人迷茫、让很多人焦躁、也让很多人玩得非常开心的一年。在 2026 的最后几天，各位请收下来自机核编辑部「真诚」「激动」又「温暖」的一击！",
-          "source": "机核",
+          "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+          "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+          "desc": "Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games. Read more",
+          "source": "Eurogamer",
           "meta": "9 小时前",
           "score": 505,
-          "titleZh": "2026年度游戏盘点：猪猪米带你回顾游戏大年",
-          "summary": "机核编辑部回顾2026年游戏界的重要事件和作品。"
+          "titleZh": "Steam2026年最受欢迎游戏：大多是老游戏",
+          "summary": "Valve发布的2026年最受欢迎游戏榜单显示，玩家更倾向于玩老游戏。"
         },
         {
-          "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
-          "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
-          "desc": "Konami has confirmed it hopes to extend its Silent Hill revival with \"second and third waves\" of games. Read more",
-          "source": "Eurogamer",
-          "meta": "10 小时前",
-          "score": 500,
-          "titleZh": "Konami计划推出更多《寂静岭》游戏，包括1代重制消息",
-          "summary": "Konami确认将推出《寂静岭》系列的更多游戏，包括1代重制计划。"
+          "title": "“神鹰”振翅之前，中国的孩子们都在玩什么游戏？| 中国单机游戏30年 Vol.01",
+          "url": "https://www.gcores.com/radios/221877",
+          "desc": "本期时间轴制作：雏雏 金盘电子与杨南征老师用《神鹰突击队》创造了中国游戏发展的里程碑。但在此之前，我们有必要再回顾一下从上世纪80年代开始的“游戏征程”。当整个国家的科技与现代认识尚处于起步阶段，当“计算机要从娃娃抓起”终于成为一句时代口号的时候，我们在玩什么？又是哪些人，通过不断的模仿、跟随，试图做出属于中国人的游戏？中国单机游戏30年的历程由此开启，听狼叔说说这里面的故事与时代细节",
+          "source": "机核",
+          "meta": "12 小时前",
+          "score": 485,
+          "titleZh": "中国单机游戏30年：回顾《神鹰突击队》之前的故事",
+          "summary": "回顾中国单机游戏30年历程，探讨《神鹰突击队》之前的发展与时代细节。"
         },
         {
-          "title": "My favourite moment of the year was the worst part of GTA 6",
-          "url": "https://www.eurogamer.net/gta-6-best-of-2026",
-          "desc": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris defends an aftergame that made him wonderfully miserable. Read more",
+          "title": "米哈游《雨之城》过审：2026年12月份网络游戏审批信息公布",
+          "url": "https://www.gcores.com/articles/224214",
+          "desc": "国家新闻出版署于今日公布了2026年12月份国产及进口网络游戏审批信息米哈游《雨之城》以及莉莉丝《火线黎明》在内的233款游戏作品（226款国产游戏、7款进口游戏）获发版号。汇总如下：",
+          "source": "机核",
+          "meta": "13 小时前",
+          "score": 468,
+          "titleZh": "《雨之城》过审：2026年12月网络游戏审批信息公布",
+          "summary": "米哈游《雨之城》等233款游戏获版号，其中包括《雨之城》。"
+        },
+        {
+          "title": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
+          "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
+          "desc": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Matt explores an island and finds a hole that flips everything on its head in Queen's Domain. Read more",
           "source": "Eurogamer",
           "meta": "14 小时前",
-          "score": 455,
-          "titleZh": "回顾2026年GTA 6最佳时刻：Eurogamer评选年度游戏瞬间",
-          "summary": "Eurogamer回顾2026年最受欢迎的游戏瞬间，其中包括GTA 6的某些时刻。"
+          "score": 457,
+          "titleZh": "《皇后领域》中的大洞与改变一切的瞬间",
+          "summary": "回顾2026年游戏中的精彩瞬间，探索《皇后领域》中的独特体验。"
         },
         {
-          "title": "《原子之心：The CUBE》首支实机公布，Mundfish联合创始人谈《原子之心》的视觉特色",
-          "url": "https://www.gcores.com/videos/224163",
-          "desc": "《原子之心：The CUBE》近期公布了首支实机演示。这是一款以PvE体验优先的RPG射击游戏：不断旋转的世界、多人协作探索，以及远征之外的社交生活，让玩家看到了《原子之心》宇宙的全新玩法方向。 而这份新鲜感的底色，依然是Mundfish团队一以贯之的独特风格——那股一眼就能认出的苏联复古未来主义，曾让全球千万玩家记住了初代《原子之心》。这份特别视觉风格从何而来？Mundfish联合创始人在纪录片《科隆在场》中给出了答案：团队从童年熟悉的意象出发，为它们构想另一种未来。对他们而言，美学不仅仅是游戏体验的锦上添花，而是游戏的核心基础系统之一。更多采访内容，见纪录片《科隆在场》。\n《科隆在场》：变",
-          "source": "机核",
-          "meta": "14 小时前",
-          "score": 455,
-          "titleZh": "《原子之心：The CUBE》实机演示公布，Mundfish谈视觉特色",
-          "summary": "《原子之心：The CUBE》公布实机演示，Mundfish联合创始人分享视觉设计理念。"
-        },
-        {
-          "title": "南方哥特入门指南：从《生化危机7》到《真探》 | 玩的核WonderCores",
-          "url": "https://www.gcores.com/videos/224169",
-          "desc": "记得《生化危机7》里贝克一家请你吃的那顿饭吗？还有《锈湖》里剪不断理还乱的家族关系，《猎杀：对决》里危机四伏的沼泽，以及《真探》第一季里那片仿佛永远笼罩着不祥气息的路易斯安那。这些作品里那股说不清道不明的邪门，其实有一个共同的文化源头——南方哥特（Southern Gothic）！如果你喜欢我们视频，欢迎关注我们和我们互动！一键三连！",
-          "source": "机核",
-          "meta": "15 小时前",
-          "score": 452,
-          "titleZh": "南方哥特文化入门：从《生化危机7》到《真探》",
-          "summary": "WonderCores介绍南方哥特文化，分析相关游戏和影视作品。"
-        },
-        {
-          "title": "儿童版安利之王，录音笔VOL.857",
-          "url": "https://www.gcores.com/radios/224109",
+          "title": "今年再也不录酒桌会了，《真是购了》第三期，录音笔VOL.858",
+          "url": "https://www.gcores.com/radios/224198",
           "desc": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
           "source": "机核",
-          "meta": "15 小时前",
+          "meta": "16 小时前",
           "score": 445,
-          "titleZh": "《录音笔》VOL.857：GPASS会员专享节目，记录办公室生活",
-          "summary": "GPASS推出会员专享节目《录音笔》，记录办公室日常。"
+          "titleZh": "《真是购了》第三期：录音笔VOL.858发布",
+          "summary": "GPASS的会员专享节目《录音笔》第三期发布，内容涉及办公室生活。"
         },
         {
-          "title": "《影之刃零》音乐会上海站定档！12月31日开票！",
-          "url": "https://www.gcores.com/articles/224161",
-          "desc": "灵游坊（S-GAME）官方宣布，将与保利演艺携手共献——「爱恨纵横·听音寻心 《影之刃零》音乐会」。2027年开启广州、上海、北京三城巡演。首站广州场正在售票中，上海场将于12月31日12:15时正式开票！后续更多演出情报，官方也将陆续公开。本次《影之刃零》音乐会将是全球首个双幕式游戏音乐会，融汇古今中外多元音乐语言，现场声情并茂地演绎游戏原声，以音乐诠释独树一帜的“功夫朋克”美学。\n📍 上海站演出信息\n\n演出时间：2027年1月15日、16日 19:30\n\n演出地点：交通银行前滩31演艺中心·大剧场\n\n演出时长：不少于90分钟\n\n前厅活动开始时间：17:00\n\n舞狮快闪开始时间：17:45",
+          "title": "成都IF游戏展将于1月2日开幕",
+          "url": "https://www.gcores.com/articles/224205",
+          "desc": "2027年1月2日，由游戏茶馆主办、Uneoon协办的首届InfiniteFest游戏展（以下简称IF游戏展）将在成都天府五街中国—欧洲中心云端剧场正式开启！约2000㎡的展会空间、90余个参展展位，来自全国各地的游戏开发者将携各自的作品来到成都，与玩家展开一场别开生面的线下游戏聚会。国产游戏新作抢先试玩、与游戏制作人进行深度面对面交流、经典游戏BOSS挑战以及音游体验、游戏音乐Live、集章抽奖……我们IF游戏展应有尽有。各位西南玩家，准备好迎接2027年的第一场游戏展了吗？\n参展阵容全面解锁，快来看看有没有你期待的游戏《猿公剑》《一盏秋声：锦衣卫》《原罪猎手》《守墓人2》等游戏作品，以及9",
           "source": "机核",
           "meta": "16 小时前",
-          "score": 438,
-          "titleZh": "《影之刃零》音乐会上海站开票，全球首个双幕式游戏音乐会即将上演",
-          "summary": "灵游坊宣布《影之刃零》音乐会上海站将于12月31日开票，全球首个双幕式游戏音乐会即将上演。"
+          "score": 436,
+          "titleZh": "成都IF游戏展1月2日开幕：众多游戏作品亮相",
+          "summary": "成都IF游戏展将于1月2日开幕，带来众多游戏作品和活动。"
         },
         {
-          "title": "悬疑恋爱二次元互动影游《NOIA-伊始之梦与终焉之境》首曝PV",
-          "url": "https://www.gcores.com/articles/224147",
-          "desc": "近日，由内容创作工作室-空想企划部开发的二次元互动影游《NOIA-伊始之梦与终焉之境》正式首曝，首曝PV同步公开，Steam商店页已正式上线，愿望单同步开放。作为一部“可玩的番剧”，《NOIA-伊始之梦与终焉之境》以番剧级动画演出结合沉浸式交互，让玩家不再只是观看故事，而是以女主角夏伊的身份进入剧情——在一连串扑朔迷离的危机与自杀事件中追查真相：每一次对话、每一个选择，都会推动故事走向只属于你的结局。\n<内嵌内容，请前往机核查看>\n\n由你主演的悬疑故事：AI苏醒，警报响起在《NOIA-伊始之梦与终焉之境》中，你将扮演女主角夏伊—— 一名AI工程师，然而你开发的程序「NOIA」却与一系列的用户自",
+          "title": "《明日方舟：终末地》2.0 试玩会小记：破碎协议是好玩的",
+          "url": "https://www.gcores.com/articles/224204",
+          "desc": "作者：萝卜感谢鹰角网络的邀请，我于12月10日参加了《明日方舟：终末地》2.0版本线下试玩会，虽然已经连续一整年都在参加鹰角网络的线下试玩，但接下来毕竟是一次重大版本更新，试玩会办的相当隆重，正式，体贴，同时参加试玩的人数也很多。大家对于能互相见上一面，找个机会聊聊天，也都表现得热情满满。尤其是看见魔法ZC目录和羽毛站在一起的时候只觉得非常养眼。人到底该怎么把游戏玩的很好同时还长得非常帅呢，不由得发出了感叹，我这也算是公费追星成功了。当天提供了大约6小时的试玩总时长，我们可以自由体验2.0新的主线故事，地图探索，新角色的战斗方式和动作设计，以及新的玩法模块。但由于内容量实在丰富，只用6个小时就",
           "source": "机核",
-          "meta": "21 小时前",
-          "score": 386,
-          "titleZh": "悬疑恋爱互动影游《NOIA-伊始之梦与终焉之境》首曝PV，Steam商店上线",
-          "summary": "二次元互动影游《NOIA-伊始之梦与终焉之境》首曝PV，Steam商店页已上线。"
+          "meta": "16 小时前",
+          "score": 436,
+          "titleZh": "《明日方舟：终末地》2.0试玩会：破碎协议体验记",
+          "summary": "参加《明日方舟：终末地》2.0版本线下试玩会，体验新内容。"
+        },
+        {
+          "title": "Vol.151 只有看懂了喜人奇妙夜第三季的这几个节目，这几个节目才能被你看懂",
+          "url": "https://www.gcores.com/radios/224191",
+          "desc": "嘉宾：烤叽封面/剪辑/后期：Ac日子就怕算，《喜人》系列都办到第五年了。好不好笑放一边儿，节目是认真做的，这群人我们也挺喜欢，该看就看，该论就论，毕竟市面上也没有比它更好的喜剧节目了。第一赛段一共20个节目，缺东西的不少，结尾煽情的也不少，但真正好看的总归还是有几个。尽管质量参差不齐，每个节目都还蛮有得说，两期下来舞台上也没有辣眼睛的脏东西出现(喵喵兽除外)，所以我们就叫上烤叽一块儿，掐着第一赛段这20个节目，聊聊我们喜欢的几个演员，聊聊一些熟悉的喜剧创作技法，也聊聊我们第五年打开喜人节目，戏里戏外的一些观察。本期时间轴：00:02:29 各选3个最差\n00:06:09 各选1个最好\n00:0",
+          "source": "机核",
+          "meta": "22 小时前",
+          "score": 385,
+          "titleZh": "《喜人奇妙夜》第三季节目解析：探讨喜剧创作与演员",
+          "summary": "解析《喜人奇妙夜》第三季节目，讨论喜剧创作和演员表现。"
         }
       ]
     },
@@ -300,44 +290,64 @@
       "short": "时政",
       "items": [
         {
-          "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – ",
-          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-          "desc": "<p>Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law</p><ul><li><p>Full report: <a href=\"https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump\">US isolated as UN sec",
+          "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+          "desc": "<p>Pasadena organizers say they hope famed New Year’s Day parade can go ahead a day later on Saturday</p><p>California’s annual Rose Parade has been postponed as a potentially “life-threatening” storm is predicted to hit the Los Angeles area on New Year’s Day.</p><p>Organizers announced on Wednesday",
           "source": "卫报世界",
           "meta": "1 小时内",
-          "score": 598,
-          "titleZh": "美古在联合国安理会激烈交锋",
-          "summary": "美国在联合国安理会遭广泛谴责，美驻古巴使馆遭袭击被指违反国际法"
+          "score": 597,
+          "titleZh": "Rose Parade推迟",
+          "summary": "因风暴预测，加州玫瑰游行推迟举行"
         },
         {
-          "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-          "desc": "<p>President rebuked over service giving firms access to market-moving information sooner than general public</p><p>Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general ",
+          "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+          "desc": "<p>Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war</p><p>Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednes",
+          "source": "卫报世界",
+          "meta": "1 小时前",
+          "score": 588,
+          "titleZh": "乌克兰遭导弹和无人机袭击",
+          "summary": "在停火开始前，俄罗斯对乌克兰发动大规模袭击"
+        },
+        {
+          "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+          "desc": "<p>This live blog is now closed. You can read our latest full report here:</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike\">Cuban president vows never to surrender</a></p></li><li><p><a href=\"https",
+          "source": "卫报世界",
+          "meta": "2 小时前",
+          "score": 580,
+          "titleZh": "古巴外长批评特朗普的‘美洲盾牌’会议",
+          "summary": "批评会议为‘购买共谋’"
+        },
+        {
+          "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+          "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+          "desc": "<p>British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast</p><p>Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British maritime agency reported a tanker had been struck by a",
+          "source": "卫报世界",
+          "meta": "2 小时前",
+          "score": 580,
+          "titleZh": "也门胡塞武装声称袭击沙特港口和机场",
+          "summary": "胡塞武装声称袭击沙特四个目标，包括两个港口"
+        },
+        {
+          "title": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
+          "desc": "<p>Roadway that inspired songs and road trips becomes a national historic trail, as supporters say designation will boost diverse communities along the route</p><p>Federal legislation aimed at recognizing and preserving Route 66 – one of America’s most enduring roadways – has finally crossed the fin",
+          "source": "卫报世界",
+          "meta": "2 小时前",
+          "score": 577,
+          "titleZh": "美国著名的66号公路获得历史性认定",
+          "summary": "这条启发了无数歌曲和公路旅行的道路成为国家历史性通道"
+        },
+        {
+          "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+          "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+          "desc": "<p>‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises</p><p>Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the e",
           "source": "卫报世界",
           "meta": "3 小时前",
-          "score": 575,
-          "titleZh": "特朗普Truth Social平台涉嫌违宪",
-          "summary": "法官认为特朗普让华尔街公司提前获取市场信息可能违反宪法"
-        },
-        {
-          "title": "US isolated as UN security council members condemn attack on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-          "desc": "<p>Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting\">US attack on Cuba – latest updates</a></p></li></u",
-          "source": "卫报世界",
-          "meta": "3 小时前",
-          "score": 572,
-          "titleZh": "美国在联合国安理会遭谴责攻击古巴",
-          "summary": "盟友和其他世界大国在紧急会议上谴责哈瓦那袭击，指其为违反国际法"
-        },
-        {
-          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-          "desc": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-          "source": "BBC 世界",
-          "meta": "3 小时前",
-          "score": 571,
-          "titleZh": "古巴民众担忧美国袭击后的局势",
-          "summary": "美国对哈瓦那造船厂的袭击让古巴民众对未来感到不安"
+          "score": 568,
+          "titleZh": "美联储官员预计将进一步加息",
+          "summary": "几乎所有政策制定者认为需要进一步加息以应对通胀"
         }
       ]
     }
