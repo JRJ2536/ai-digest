@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T00:32:17.344Z",
-  "date": "2027年1月1日星期五",
-  "total": 30,
+  "generatedAt": "2027-01-02T00:29:33.526Z",
+  "date": "2027年1月2日星期六",
+  "total": 32,
   "sections": [
     {
       "name": "AI 资讯",
@@ -13,100 +13,100 @@
           "url": "https://github.com/mattpocock/skills",
           "desc": "Skills for Real Engineers. Straight from my .agents directory.",
           "source": "GitHub Trending",
-          "meta": "1,489 stars today",
-          "score": 1587,
+          "meta": "1,051 stars today",
+          "score": 1149,
           "titleZh": "工程师技能库发布",
           "summary": "开源项目提供工程师技能资源"
-        },
-        {
-          "title": "0x0funky/agent-sprite-forge",
-          "url": "https://github.com/0x0funky/agent-sprite-forge",
-          "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-          "source": "GitHub Trending",
-          "meta": "1,260 stars today",
-          "score": 1360,
-          "titleZh": "游戏艺术生成工具发布",
-          "summary": "将请求转换为2D游戏艺术，包括角色、动作、地图和游戏"
         },
         {
           "title": "firecrawl/firecrawl",
           "url": "https://github.com/firecrawl/firecrawl",
           "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
           "source": "GitHub Trending",
-          "meta": "1,189 stars today",
-          "score": 1279,
-          "titleZh": "智能代理知识库推出",
-          "summary": "连接代理到网络和知识库，提升智能代理能力"
-        },
-        {
-          "title": "opendatalab/MinerU",
-          "url": "https://github.com/opendatalab/MinerU",
-          "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-          "source": "GitHub Trending",
-          "meta": "968 stars today",
-          "score": 1062,
-          "titleZh": "文档转换工具开源",
-          "summary": "将PDF和Office文档转换为LLM准备好的格式"
-        },
-        {
-          "title": "alesha-pro/Tundra",
-          "url": "https://github.com/alesha-pro/Tundra",
-          "desc": "Ampere-first LLM inference engine.",
-          "source": "GitHub 新星",
-          "meta": "472★（7 日内新建）",
-          "score": 472,
-          "titleZh": "LLM推理引擎发布",
-          "summary": "Ampere-first的LLM推理引擎"
-        },
-        {
-          "title": "bytedance/deer-flow",
-          "url": "https://github.com/bytedance/deer-flow",
-          "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-          "source": "GitHub Trending",
-          "meta": "376 stars today",
-          "score": 460,
-          "titleZh": "开源SuperAgent工具包发布",
-          "summary": "用于研究、编码和创建的开源工具包，支持不同任务"
-        },
-        {
-          "title": "shinyobjectz/raea",
-          "url": "https://github.com/shinyobjectz/raea",
-          "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-          "source": "GitHub Trending",
-          "meta": "318 stars today",
-          "score": 406,
-          "titleZh": "渲染引擎开源",
-          "summary": "使用TypeScript、Solid和Three.js渲染视频、动画、3D和游戏"
-        },
-        {
-          "title": "KeygraphHQ/shannon",
-          "url": "https://github.com/KeygraphHQ/shannon",
-          "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-          "source": "GitHub Trending",
-          "meta": "207 stars today",
-          "score": 303,
-          "titleZh": "AI渗透测试工具开源",
-          "summary": "分析源代码，识别攻击向量，执行真实攻击以证明漏洞"
+          "meta": "909 stars today",
+          "score": 1005,
+          "titleZh": "智能代理知识库Firecrawl发布",
+          "summary": "连接智能代理与网络和知识库，提升智能"
         },
         {
           "title": "soxoj/maigret",
           "url": "https://github.com/soxoj/maigret",
           "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
           "source": "GitHub Trending",
-          "meta": "152 stars today",
-          "score": 244,
-          "titleZh": "人脉信息收集工具开源",
-          "summary": "从30K个网站收集个人用户名信息"
+          "meta": "684 stars today",
+          "score": 770,
+          "titleZh": "从30K网站收集个人信息工具maigret发布",
+          "summary": "通过用户名收集来自大量网站的个人信息"
         },
         {
-          "title": "binkljinokef/anthropics-skills",
-          "url": "https://github.com/binkljinokef/anthropics-skills",
-          "desc": "What are Agent Skills?",
+          "title": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "source": "GitHub Trending",
+          "meta": "444 stars today",
+          "score": 532,
+          "titleZh": "AI渗透测试工具Shannon发布",
+          "summary": "分析代码，识别漏洞并执行攻击验证"
+        },
+        {
+          "title": "DavidHDev/react-bits",
+          "url": "https://github.com/DavidHDev/react-bits",
+          "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+          "source": "GitHub Trending",
+          "meta": "397 stars today",
+          "score": 469,
+          "titleZh": "React动画组件库react-bits发布",
+          "summary": "提供丰富的React和Next.js动画组件"
+        },
+        {
+          "title": "hatchet-dev/hatchet",
+          "url": "https://github.com/hatchet-dev/hatchet",
+          "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+          "source": "GitHub Trending",
+          "meta": "309 stars today",
+          "score": 385,
+          "titleZh": "背景任务编排引擎hatchet发布",
+          "summary": "用于背景任务、AI代理和持久工作流"
+        },
+        {
+          "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+          "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+          "desc": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack",
           "source": "GitHub 新星",
-          "meta": "206★（7 日内新建）",
-          "score": 206,
-          "titleZh": "智能代理技能介绍",
-          "summary": "介绍智能代理技能及其应用"
+          "meta": "376★（7 日内新建）",
+          "score": 376,
+          "titleZh": "免费AI API集合awesome-free-ai-apis发布",
+          "summary": "包含多个部门的AI工具和资源"
+        },
+        {
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+          "source": "GitHub Trending",
+          "meta": "200 stars today",
+          "score": 280,
+          "titleZh": "本地运行和训练LLM和扩散模型工具unsloth发布",
+          "summary": "支持多种模型和本地训练"
+        },
+        {
+          "title": "huggingface/speech-to-speech",
+          "url": "https://github.com/huggingface/speech-to-speech",
+          "desc": "Build voice agents with open-source models",
+          "source": "GitHub Trending",
+          "meta": "195 stars today",
+          "score": 273,
+          "titleZh": "开源语音代理模型speech-to-speech发布",
+          "summary": "构建基于开源模型的语音代理"
+        },
+        {
+          "title": "NVIDIA/SkillEvaluator",
+          "url": "https://github.com/NVIDIA/SkillEvaluator",
+          "desc": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+          "source": "GitHub Trending",
+          "meta": "177 stars today",
+          "score": 251,
+          "titleZh": "AI技能评估框架SkillEvaluator发布",
+          "summary": "评估AI技能和插件，提供质量门和安全扫描"
         }
       ]
     },
@@ -116,44 +116,54 @@
       "short": "大佬言论",
       "items": [
         {
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "desc": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of",
+          "source": "The Verge AI",
+          "meta": "3 小时前",
+          "score": 574,
+          "titleZh": "Plaud CEO 观点",
+          "summary": "Plaud宣布数据泄露，黑客可能获取了用户隐私录音和对话。"
+        },
+        {
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "desc": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and B",
+          "source": "The Verge AI",
+          "meta": "8 小时前",
+          "score": 525,
+          "titleZh": "Anthropic CEO 观点",
+          "summary": "Anthropic承认无意中将聊天和位置数据发送给第三方Sift平台。"
+        },
+        {
           "title": "AI is coming up with math that even experts find strange",
           "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
           "desc": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
           "source": "TechCrunch AI",
-          "meta": "5 小时前",
-          "score": 549,
-          "titleZh": "AI生成新数学观点",
-          "summary": "AI正在生成专家也觉得奇怪的数学新想法"
+          "meta": "29 小时前",
+          "score": 310,
+          "titleZh": "Meta CEO 观点",
+          "summary": "Meta在路易斯安那州的新AI数据中心预计每年耗电量是新奥尔良市的三倍。"
         },
         {
           "title": "Google’s Gemini AI code breach is being investigated by the FBI",
           "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
           "desc": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent",
           "source": "The Verge AI",
-          "meta": "34 小时前",
-          "score": 260,
-          "titleZh": "Google Gemini AI代码泄露调查",
-          "summary": "FBI正在调查针对Google的网络安全攻击，黑客窃取了Gemini AI模型的代码"
+          "meta": "2 天前",
+          "score": 20,
+          "titleZh": "Google CEO 观点",
+          "summary": "FBI正在调查Google的Gemini AI代码泄露事件。"
         },
         {
           "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
           "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
           "desc": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
           "source": "TechCrunch AI",
-          "meta": "2 天前",
-          "score": 115,
-          "titleZh": "Meta AI首席官私下不同观点",
-          "summary": "Meta首席AI官Alexandr Wang私下对AI的看法与公开宣传不同"
-        },
-        {
-          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "desc": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such",
-          "source": "The Verge AI",
-          "meta": "2 天前",
-          "score": 105,
-          "titleZh": "Meta AI首席官惊人言论",
-          "summary": "Meta 29岁AI首席官Alexandr Wang预测AI将超越人类能力，并认为人类在AI社会将不再工作"
+          "meta": "3 天前",
+          "score": 1,
+          "titleZh": "Meta首席AI官观点",
+          "summary": "Meta首席AI官私下对AI的前景描绘了一幅不同的画面。"
         }
       ]
     },
@@ -163,104 +173,104 @@
       "short": "游戏",
       "items": [
         {
+          "title": "《哈利·波特》新剧观后闲聊，核市奇谭Vol.133",
+          "url": "https://www.gcores.com/radios/224007",
+          "desc": "本期时间轴制作：老斧子本期我们聊了《哈利·波特》新剧的观后感（有前两集剧情剧透），以及自己印象深刻的改编作品！最后也推荐了最近看的其他作品。祝大家新年快乐！",
+          "source": "机核",
+          "meta": "9 小时前",
+          "score": 505,
+          "titleZh": "《哈利·波特》新剧观后感",
+          "summary": "本期节目讨论了《哈利·波特》新剧的观后感，包含剧情剧透和改编作品推荐。"
+        },
+        {
+          "title": "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\"",
+          "url": "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
+          "desc": "That's it, the year is done, and another new one begins. Happy New Year! May 2027 bring you many pleasant surprises and the time you need to clear your gaming backlogs. Read more",
+          "source": "Eurogamer",
+          "meta": "14 小时前",
+          "score": 455,
+          "titleZh": "2026年Eurogamer读者最佳游戏榜",
+          "summary": "回顾2026年Eurogamer读者评选出的最佳50款游戏，迎接新年的惊喜。"
+        },
+        {
+          "title": "Epic喜加一：《收获日3》免费领",
+          "url": "https://www.gcores.com/articles/224279",
+          "desc": "Epic 游戏商城为玩家带来了最新的福利喜加一活动。即日起至1月8日凌晨12时，玩家可领取《收获日3》。\n<《收获日3》免费领>《收获日3》是一款支持1至4人合作的第一人称射击游戏，也是终极的抢劫幻想，故事发生在世界上最具标志性的城市。悄无声息地消失，或在枪林弹雨中杀出重围，无论哪种方式，你都能带着战利品全身而退。",
+          "source": "机核",
+          "meta": "22 小时前",
+          "score": 376,
+          "titleZh": "Epic喜加一：《收获日3》免费领",
+          "summary": "Epic游戏商城提供《收获日3》免费领取活动，支持1至4人合作的第一人称射击游戏。"
+        },
+        {
+          "title": "Take-Two申请《GTA 6》“SixM”商标",
+          "url": "https://www.gcores.com/articles/224270",
+          "desc": "据 Dexerto 报道，Take-Two 已在美国和英国申请“SixM”商标，内容涉及《GTA 6》中的 GTA 角色扮演服务，包括多人服务器托管、模组工具和用户生成内容。申请文件表示，SixM 可提供“零售服务和在线零售服务”，允许玩家购买“扩展包和软件捆绑包”、虚拟商品及虚拟环境。\n业内人士指出，相关内容与 GTA RP 主平台 FiveM 现有的服务器托管、模组和用户生成内容服务相似。R星母公司 Take-Two 首席执行官 Strauss Zelnick 此前曾表示，公司在玩家群体中的商业化探索「还只是触及表面」。GTA 角色扮演社区自《侠盗猎车手4》时期便以不同形式存在，后来随着《",
+          "source": "机核",
+          "meta": "23 小时前",
+          "score": 368,
+          "titleZh": "Take-Two申请《GTA 6》“SixM”商标",
+          "summary": "Take-Two申请了《GTA 6》相关商标，涉及角色扮演服务，包括多人服务器托管和用户生成内容。"
+        },
+        {
           "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
           "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
           "desc": "GTA 6 has reportedly sold more than 65 million copies since launch. Read more",
           "source": "Eurogamer",
-          "meta": "7 小时前",
-          "score": 529,
-          "titleZh": "GTA 6销量超6500万份",
-          "summary": "新分析师估计GTA 6自发售以来已售出超过6500万份"
+          "meta": "31 小时前",
+          "score": 289,
+          "titleZh": "《GTA 6》销量突破6500万份",
+          "summary": "据分析师估计，《GTA 6》自发售以来销量已超过6500万份。"
         },
         {
           "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
           "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
           "desc": "Russia has declared Metro 2039 developer 4A Games an \"undesirable\" organisation. Read more",
           "source": "Eurogamer",
-          "meta": "8 小时前",
-          "score": 524,
-          "titleZh": "《地铁2039》开发商被俄罗斯列为不受欢迎组织",
-          "summary": "俄罗斯宣布《地铁2039》开发商4A Games为不受欢迎组织，发布前夕"
+          "meta": "32 小时前",
+          "score": 285,
+          "titleZh": "《地铁2039》开发商4A Games被俄罗斯列为不受欢迎组织",
+          "summary": "俄罗斯宣布《地铁2039》开发商4A Games为不受欢迎组织，临近游戏发布。"
         },
         {
           "title": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
           "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
           "desc": "GSC Game World has released a cryptic New Year teaser for Stalker 2: Heart of Chornobyl, offering a glimpse of the game's next chapter. Read more",
           "source": "Eurogamer",
-          "meta": "9 小时前",
-          "score": 512,
+          "meta": "33 小时前",
+          "score": 272,
           "titleZh": "《辐射2》新章节预告指向2027年",
-          "summary": "GSC Game World发布《辐射2：切尔诺贝利之心》的新年预告，暗示游戏下一章节"
-        },
-        {
-          "title": "萝卜空手而来，西蒙独揽安利之王！｜《安利之王》第7期",
-          "url": "https://www.gcores.com/radios/224006",
-          "desc": "本期时间轴制作：天行安无可利，新年快乐",
-          "source": "机核",
-          "meta": "10 小时前",
-          "score": 505,
-          "titleZh": "《安利之王》第7期发布",
-          "summary": "本期《安利之王》时间轴制作：天行安无可利，新年快乐"
+          "summary": "GSC Game World发布《辐射2》新章节的神秘预告，暗示2027年将有新内容。"
         },
         {
           "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
           "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
           "desc": "Warren Spector's stealth heist game Thick as Thieves has gone open source now developer OtherSide Entertainment has ended active development. Read more",
           "source": "Eurogamer",
-          "meta": "10 小时前",
-          "score": 504,
-          "titleZh": "《厚颜无耻的盗贼》开源发布",
-          "summary": "Warren Spector的潜行盗窃游戏《厚颜无耻的盗贼》现已开源，开发结束"
+          "meta": "34 小时前",
+          "score": 265,
+          "titleZh": "《厚颜无耻》游戏开源",
+          "summary": "Warren Spector的潜行盗窃游戏《厚颜无耻》现已开源，开发结束。"
+        },
+        {
+          "title": "萝卜空手而来，西蒙独揽安利之王！｜《安利之王》第7期",
+          "url": "https://www.gcores.com/radios/224006",
+          "desc": "本期时间轴制作：天行安无可利，新年快乐",
+          "source": "机核",
+          "meta": "33 小时前",
+          "score": 265,
+          "titleZh": "《安利之王》第7期：萝卜空手而来，西蒙独揽安利之王",
+          "summary": "《安利之王》第7期节目，新年快乐，萝卜和西蒙的安利分享。"
         },
         {
           "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
           "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
           "desc": "Kingdom Come: Deliverance 2 director Daniel V&aacute;vra is building an open-world RPG prototype on his own using AI and Unreal Engine. Read more",
           "source": "Eurogamer",
-          "meta": "10 小时前",
-          "score": 497,
+          "meta": "34 小时前",
+          "score": 257,
           "titleZh": "《王国：救赎2》导演独立开发开放世界RPG",
-          "summary": "《王国：救赎2》导演Daniel Vávra使用AI和虚幻引擎独立开发开放世界RPG原型"
-        },
-        {
-          "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
-          "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
-          "desc": "So there you have it! GTA 6 is Eurogamer's game of the year. It's a stellar achievement: a video game as impossibly vast and deep as it is brilliant. Or as we wrote when it took the top spot on our 2026 list, \"GTA 6 is astounding because it's so many separate things, executed so surprisingly well, t",
-          "source": "Eurogamer",
-          "meta": "13 小时前",
-          "score": 470,
-          "titleZh": "GTA 6获2026年Eurogamer年度游戏",
-          "summary": "GTA 6被评为Eurogamer 2026年度游戏，业界开发者分享其独特之处"
-        },
-        {
-          "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
-          "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
-          "desc": "Here's a Grand Theft Auto 6 anecdote that never made it into the review: at some point, deep into the game's fourth chapter, I successfully robbed a bank vault &ndash; although this was a very temporary kind of success. After tailing the armoured van to the bank, following its couriers inside and cl",
-          "source": "Eurogamer",
-          "meta": "15 小时前",
-          "score": 455,
-          "titleZh": "不能让GTA 6成为最后一款同类游戏",
-          "summary": "GTA 6的一个未被提及的故事：在游戏的第四章中成功抢劫了银行保险库"
-        },
-        {
-          "title": "3GA颁奖典礼已盛大开启",
-          "url": "https://www.gcores.com/videos/224203",
-          "desc": "【前置叠甲 / 非正式组委会声明】\n本活动由一群普通玩家自建、非盈利、纯用爱发电，与机核官方无任何隶属或合作关系；文中涉及的社区文化、电台名言与“金机奖”等称呼，仅作同好之间的玩梗与致敬。\n我们长期坚持“不权威、不专业、不客观”的三不原则，最终结果仅代表参与玩家的个人喜好，不具备任何行业参考价值。\n网站与影片中涉及的素材版权均归原作者及厂商所有，仅作交流分享；如涉不妥，请联系我们立即修改或下架。\n网页是业余选手现学现卖搓的，片子是草台班子下班使用AI硬肝的，如有Bug或粗糙之处，先给各位老哥滑跪磕一个。\n\n一、颁奖概况：几个月前，我们在机组发过一个帖子，做出了自己搭的网站——「3GA·2026",
-          "source": "机核",
-          "meta": "15 小时前",
-          "score": 455,
-          "titleZh": "3GA颁奖典礼盛大开启",
-          "summary": "由玩家自建的3GA颁奖典礼盛大开启，非盈利、非权威、非专业"
-        },
-        {
-          "title": "2027年了是谁还在玩黑夜君临 再荐茶社47",
-          "url": "https://www.gcores.com/radios/224265",
-          "desc": "🐧👉《再荐茶社》更新通知QQ群：1055561149感谢大家一直以来的赞赏、订阅和支持，欢迎朋友们在评论中和我们一起分享游戏体验！BGM: 《monomoon 幻月迷踪》 OST Gentle Wind-----------------01:16 近期新闻雏选TGA颁奖结果以及各种饼27:37 monomoon幻月迷踪38:02 银松镇51:28 The Thief, the Witch, the Toad, and the Mushroom.1:04:16 艾尔登法环 黑夜君临 - 基米包1:16:18 梅尔沃放置2：符文世界之旅",
-          "source": "机核",
-          "meta": "15 小时前",
-          "score": 449,
-          "titleZh": "《再荐茶社》更新通知",
-          "summary": "《再荐茶社》更新，推荐《黑夜君临》，欢迎分享游戏体验"
+          "summary": "《王国：救赎2》导演Daniel Vávra使用AI和虚幻引擎独立开发开放世界RPG原型。"
         }
       ]
     },
@@ -270,64 +280,74 @@
       "short": "时政",
       "items": [
         {
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "desc": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+          "desc": "<p>President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack</p><ul><li><p><a href=\"https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump\">US and Israel launch airstrikes against Iran as Trump issues new threat</a></p></li><li><p><a href=\"https://www.",
+          "source": "卫报世界",
+          "meta": "1 小时内",
+          "score": 598,
+          "titleZh": "特朗普称美国对伊朗发动重大打击",
+          "summary": "特朗普称伊朗近期行为导致美以对伊发动空袭"
+        },
+        {
+          "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+          "desc": "<p>Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations\">Middle East crisis live</a></p></li></ul><p>Reaction to a new round of <a h",
+          "source": "卫报世界",
+          "meta": "1 小时内",
+          "score": 597,
+          "titleZh": "民主党谴责美国对伊朗的最新攻击",
+          "summary": "前特朗普盟友批评称这是政治转移注意力的拙劣行为"
+        },
+        {
+          "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+          "desc": "<p>US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations\">Middle East crisis live</a></p></li></ul><p>The United",
+          "source": "卫报世界",
+          "meta": "1 小时内",
+          "score": 594,
+          "titleZh": "美以对伊朗发动空袭，特朗普发布新威胁",
+          "summary": "美国宣布对伊朗进行导弹、空中和无人机攻击"
+        },
+        {
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "desc": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
           "source": "BBC 世界",
           "meta": "1 小时内",
-          "score": 593,
-          "titleZh": "特朗普提高对加拿大汽车关税引发贸易战升级",
-          "summary": "特朗普将加拿大汽车及零部件关税提高至35%，引发贸易战升级，可能影响北美汽车行业。"
+          "score": 592,
+          "titleZh": "英国敦促特朗普在伊朗空袭中寻求替代方案",
+          "summary": "英国表示周五晚上的美伊空袭未使用英国基地"
         },
         {
-          "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
-          "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
-          "desc": "<p>PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise</p><p>Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart of his plans for 2027.</p><p>In his firs",
-          "source": "卫报世界",
-          "meta": "1 小时前",
-          "score": 590,
-          "titleZh": "Burnham提出2027年计划应对生活成本危机",
-          "summary": "英国首相表示，应对生活成本危机是其2027年计划的核心，但未提及能源价格上限上涨。"
-        },
-        {
-          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-          "desc": "<p>However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports</p><p>⁠<a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White Hou",
-          "source": "卫报世界",
-          "meta": "1 小时前",
-          "score": 588,
-          "titleZh": "特朗普提高加拿大汽车及零部件关税至35%，重燃贸易战",
-          "summary": "特朗普将加拿大汽车及零部件关税从25%提高至35%，但未实现加倍关税的威胁。"
-        },
-        {
-          "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-          "desc": "<p>Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary</p><p>Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations.</p><p>The anno",
+          "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+          "desc": "<p>Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity</p><p>Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal <a href=\"https://www.wsj.com/world",
           "source": "卫报世界",
           "meta": "2 小时前",
           "score": 583,
-          "titleZh": "特朗普任命环保署长Zeldin为联合国临时大使",
-          "summary": "特朗普宣布环保署长Lee Zeldin将担任联合国临时大使，接替即将离职的Mike Waltz。"
+          "titleZh": "特朗普 reportedly 与助手讨论对伊朗新打击的选项",
+          "summary": "英国从德黑兰撤回人员，以色列军队高度戒备"
         },
         {
-          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-          "desc": "<p>With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims</p><p>Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-",
-          "source": "卫报世界",
-          "meta": "2 小时前",
-          "score": 582,
-          "titleZh": "乌克兰新年面临停电和攻击威胁，停火结束",
-          "summary": "乌克兰人将在冲突中迎来第五个新年，面临停电和更多俄罗斯攻击的威胁。"
-        },
-        {
-          "title": "Trump says US working to get stranded Americans out of Cuba",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "desc": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "desc": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
           "source": "BBC 世界",
+          "meta": "2 小时前",
+          "score": 579,
+          "titleZh": "以色列袭击造成加沙20人死亡，医护人员和目击者称",
+          "summary": "自以色列总理加迪·埃因凯特上任以来，袭击几乎每天都在发生"
+        },
+        {
+          "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+          "desc": "<p>Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036</p><p>Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murde",
+          "source": "卫报世界",
           "meta": "3 小时前",
-          "score": 572,
-          "titleZh": "特朗普表示美国正努力将滞留在古巴的美国公民接回家",
-          "summary": "特朗普表示，美国正在努力将滞留在古巴的美国公民接回家，尽管以色列前总理否认了这一情报。"
+          "score": 574,
+          "titleZh": "威斯康星州州长减刑，《制作谋杀者》主角布伦丹·达西的终身监禁被减刑",
+          "summary": "达西，37岁，曾是Netflix犯罪系列的主角，将被减刑并于2036年出狱"
         }
       ]
     }
